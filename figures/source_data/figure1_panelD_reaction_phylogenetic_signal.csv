@@ -1,0 +1,41 @@
+reaction,n_pos,n_neg,D,p_random,p_brownian,reaction_name,direction,diff_pct
+meta_R_NOX,2068,1631,-0.1855952,0,0.99,NADH oxidase,MRSA-enriched,37.57130665097115
+meta_R_NADH10,1917,1782,-0.2161791,0,1.0,NADH dehydrogenase (menaquinone-8 & 0 protons),MRSA-enriched,31.622895821071218
+meta_R_NADH5,1915,1784,-0.2148612,0,1.0,NADH dehydrogenase (ubiquinone-8 ),MRSA-enriched,31.505179517363157
+meta_R_NADH9,1905,1794,-0.1956832,0,1.0,NADH dehydrogenase (demethylmenaquinone-8 & 0 protons),MRSA-enriched,30.916597998822837
+meta_R_PCNO,1009,2690,0.07011459,0,0.17,Propanoyl-CoA:NADP+ 2-oxidoreductase,MRSA-enriched,29.66959976456739
+meta_R_QMO2,1478,2221,0.09769738,0,0.08,Quinol monooxygenase (Ubiquinol-8),MRSA-enriched,27.44693937610359
+meta_R_PPNDH2,927,2772,0.1295336,0,0.02,meta_R_PPNDH2,MRSA-enriched,26.802678045909357
+meta_R_PPNCL2,1071,2628,-0.2498256,0,1.0,Phosphopantothenate-cysteine ligase,MRSA-enriched,24.719011183048856
+meta_R_PPNCL3,1072,2627,-0.2653269,0,1.0,4'-Phosphopantothenate:L-cysteine ligase,MRSA-enriched,24.669011183048855
+meta_R_DUTPDP_1,1964,1735,0.2759505,0,0.0,DUTP diphosphatase,MRSA-enriched,23.938846380223662
+meta_R_CITt7pp,1001,2698,-0.1679859,0,0.99,Citrate transport via succinate antiport (periplasm),MRSA-enriched,20.381224249558567
+meta_R_CMCBTFL,3058,641,-0.171064,0,1.0,CMCBTFL,MRSA-enriched,19.42245438493231
+meta_R_CMCBTFU,3058,641,-0.1936398,0,0.98,CMCBTFU,MRSA-enriched,19.42245438493231
+meta_R_SELt,2270,1429,0.01184121,0,0.4,meta_R_SELt,MRSA-enriched,19.198087110064744
+meta_R_LALDO3,3124,575,-0.2850723,0,1.0,L-Lactaldehyde:NADP+ 1-oxidoreductase,MRSA-enriched,16.12245438493232
+meta_R_AMMQLT8_2,983,2716,0.5244822,0,0.0,meta_R_AMMQLT8_2,MRSA-enriched,16.056032960565037
+meta_R_CITt3pp,731,2968,0.1753339,0,0.0,Citrate transport out via proton antiport (periplasm),MRSA-enriched,16.02848734549735
+meta_R_GTHOr,2471,1228,0.6973631,0,0.0,Glutathione oxidoreductase,MRSA-enriched,15.026427310182466
+meta_R_FOLR2,471,3228,0.175991,0,0.01,Folate reductase,MRSA-enriched,14.441494997057092
+meta_R_GLYBt3pp,882,2817,0.6039117,0,0.0,Glycine betaine transport via proton antiport (periplasm),MRSA-enriched,14.24796939376104
+meta_R_FE2t2pp,882,2817,-0.2315295,0,1.0,Iron (II) transport in via proton symport (periplasm),MSSA-enriched,-30.16615656268393
+meta_R_QMO3,2119,1580,0.3178082,0,0.0,Quinol monooxygenase (menaquinol 8),MSSA-enriched,-27.789846968805183
+meta_R_PPPGO2,1133,2566,0.0153018,0,0.39,"Protoporphyrinogen oxidase (anaerobic, menaquinone)",MSSA-enriched,-24.42798705120659
+meta_R_MALLAC,1245,2454,-0.2737945,0,1.0,Malolactic enzyme,MSSA-enriched,-23.06106533254856
+meta_R_PUNP1,1003,2696,-0.2755392,0,1.0,Purine-nucleoside phosphorylase (Adenosine),MSSA-enriched,-22.71774573278399
+meta_R_PIt7ipp,1117,2582,0.2820272,0,0.0,Phosphate transport in via three Na+ symporter (periplasm),MSSA-enriched,-22.21283107710418
+meta_R_MNt2pp,2077,1622,0.4979728,0,0.0,Manganese (Mn+2) transport in via proton symport (periplasm),MSSA-enriched,-19.593790464979392
+meta_R_ZN2t6,2406,1293,0.5070121,0,0.0,Zinc  Zn2  transport out via proton antiport  periplasmexternal ,MSSA-enriched,-18.844202472042383
+meta_R_ATPS4rpp,1719,1980,0.21653,0,0.0,ATP synthase (four protons for one ATP) (periplasm),MSSA-enriched,-16.17192466156563
+meta_R_DHNAOT4,1728,1971,0.4344015,0,0.0,"1,4-dihydroxy-2-naphthoate octaprenyltransferase",MSSA-enriched,-15.642201294879342
+meta_R_LEULEULAPc,441,3258,-0.04263608,0,0.66,Hydrolysis of Leucylleucine in the small intestine for cellular uptake,MSSA-enriched,-15.40965273690406
+meta_R_LCARS,958,2741,0.3526804,0,0.0,"Lacaldehyde reductase (S-propane-1,2-diol forming)",MSSA-enriched,-13.718540317834021
+meta_R_PNP,884,2815,0.477873,0,0.0,Purine nucleoside phosphorylase,MSSA-enriched,-13.284284873454972
+meta_R_GMPS,1094,2605,-0.3050329,0,1.0,GMP synthase,MSSA-enriched,-13.22504414361389
+meta_R_CAt6,2690,1009,0.7630812,0,0.0,CAt6,MSSA-enriched,-13.014302530900535
+meta_R_DARBt3ipp,397,3302,-0.1874004,0,0.93,D-arabinose transport via proton antiport (periplasm),MSSA-enriched,-12.991936433195999
+meta_R_PAPA160,299,3400,-0.2712508,0,1.0,Phosphatidate phosphatase (n-C16:0),MSSA-enriched,-12.99055326662743
+meta_R_PAPA161,299,3400,-0.2947926,0,1.0,Phosphatidate phosphatase (n-C16:1),MSSA-enriched,-12.99055326662743
+meta_R_PAPA180,299,3400,-0.2752482,0,1.0,Phosphatidate phosphatase (n-C18:0),MSSA-enriched,-12.99055326662743
+meta_R_PAPA181,299,3400,-0.301245,0,0.99,Phosphatidate phosphatase (n-C18:1),MSSA-enriched,-12.99055326662743

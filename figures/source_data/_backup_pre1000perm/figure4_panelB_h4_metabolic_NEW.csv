@@ -1,0 +1,487 @@
+panel_rank,reaction,MRSA_present,MRSA_absent,MRSA_prevalence,MSSA_present,MSSA_absent,MSSA_prevalence,odds_ratio,p_value,p_adjusted,is_metabolic,diff_pct,direction,reaction_name,D,p_random,p_brownian,n_pos,n_neg,brownian_compatible
+1,meta_R_RBTDG,,,,,,,,,,,,MRSA-enriched,Ribitol dehydrogenase,-0.638616595362055,0.0,0.996,20.0,,Brownian-compatible
+2,meta_R_Rbtt2,,,,,,,,,,,,MRSA-enriched,Ribitol transport in via proton symporter,-0.607576693003793,0.0,0.996,20.0,,Brownian-compatible
+3,meta_R_CBMK4,,,,,,,,,,,,MSSA-enriched,Carbamate kinase,-0.446997141006193,0.0,0.99,34.0,,Brownian-compatible
+4,meta_R_D_LACt2,,,,,,,,,,,,MRSA-enriched,D lactate transport via proton symport,-0.44635448358121,0.0,0.981,33.0,,Brownian-compatible
+5,meta_R_GLYCLTt2r,,,,,,,,,,,,MRSA-enriched,"Glycolate transport via proton symport, reversible",-0.440470611363047,0.0,0.986,33.0,,Brownian-compatible
+6,meta_R_NTP7,,,,,,,,,,,,MRSA-enriched,Nucleoside-triphosphatase (UTP),-0.410666343855865,0.0,0.955,22.0,,Brownian-compatible
+7,meta_R_L_LACt2rpp,,,,,,,,,,,,MRSA-enriched,L-lactate reversible transport via proton symport (periplasm),-0.338558451752736,0.0,0.935,28.0,,Brownian-compatible
+8,meta_R_D_LACt2pp,,,,,,,,,,,,MRSA-enriched,D-lactate transport via proton symport (periplasm),-0.329974020435632,0.0,0.934,28.0,,Brownian-compatible
+9,meta_R_GLYCLTt2rpp,,,,,,,,,,,,MRSA-enriched,"Glycolate transport via proton symport, reversible (periplasm)",-0.326459299018971,0.0,0.918,28.0,,Brownian-compatible
+10,meta_R_PAPA160,,,,,,,,,,,,MSSA-enriched,Phosphatidate phosphatase (n-C16:0),-0.286323271373932,0.0,0.997,299.0,,Brownian-compatible
+11,meta_R_GMPS,,,,,,,,,,,,MRSA-enriched,GMP synthase,-0.283953440024108,0.0,1.0,1094.0,,Brownian-compatible
+12,meta_R_PAPA161,,,,,,,,,,,,MSSA-enriched,Phosphatidate phosphatase (n-C16:1),-0.282073186329412,0.0,0.999,299.0,,Brownian-compatible
+13,meta_R_PAPA181,,,,,,,,,,,,MSSA-enriched,Phosphatidate phosphatase (n-C18:1),-0.280762048098946,0.0,0.998,299.0,,Brownian-compatible
+14,meta_R_PAPA180,,,,,,,,,,,,MSSA-enriched,Phosphatidate phosphatase (n-C18:0),-0.280570651246752,0.0,0.995,299.0,,Brownian-compatible
+15,meta_R_PPNCL2,,,,,,,,,,,,MRSA-enriched,Phosphopantothenate-cysteine ligase,-0.259060686089053,0.0,1.0,1071.0,,Brownian-compatible
+16,meta_R_GLNS_1,,,,,,,,,,,,MSSA-enriched,Glutamine synthetase,-0.255898649119098,0.0,0.904,35.0,,Brownian-compatible
+17,meta_R_PPNCL3,,,,,,,,,,,,MRSA-enriched,4'-Phosphopantothenate:L-cysteine ligase,-0.252793871914092,0.0,1.0,1072.0,,Brownian-compatible
+18,meta_R_VPAMTr,,,,,,,,,,,,MSSA-enriched,Valine-pyruvate aminotransferase,-0.239391604659546,0.0,1.0,2694.0,,Brownian-compatible
+19,meta_R_FE2t2pp,,,,,,,,,,,,MSSA-enriched,Iron (II) transport in via proton symport (periplasm),-0.226660910443619,0.0,1.0,882.0,,Brownian-compatible
+20,meta_R_RMN_Et,,,,,,,,,,,,MRSA-enriched,L-Rhamnose transport (transport mechanism unknown - evidence from biolog data),-0.20430222356957,0.0,0.99,3211.0,,Brownian-compatible
+21,meta_R_RMNabc,,,,,,,,,,,,MRSA-enriched,L-rhamnose transport (ATP-dependent),-0.20220427748874,0.0,0.992,3211.0,,Brownian-compatible
+22,meta_R_NORZpp,,,,,,,,,,,,MRSA-enriched,Nitric Oxide reductase (cytochrome b) periplasmic,-0.195615480702421,0.0,0.993,808.0,,Brownian-compatible
+23,meta_R_DADA,,,,,,,,,,,,MRSA-enriched,Deoxyadenosine deaminase,-0.185609675189594,0.0,0.928,112.0,,Brownian-compatible
+24,meta_R_CMCBTFU,,,,,,,,,,,,MRSA-enriched,CMCBTFU,-0.180266082076174,0.0,0.984,3058.0,,Brownian-compatible
+25,meta_R_CMCBTFL,,,,,,,,,,,,MRSA-enriched,CMCBTFL,-0.179936713393908,0.0,0.987,3058.0,,Brownian-compatible
+26,meta_R_NOX,,,,,,,,,,,,MRSA-enriched,NADH oxidase,-0.178708706919103,0.0,0.999,2068.0,,Brownian-compatible
+27,meta_R_ORNCD_1,,,,,,,,,,,,MSSA-enriched,Ornithine cyclodeaminase,-0.155993476501285,0.0,0.87,80.0,,Brownian-compatible
+28,meta_R_4OXPTCOADHy,,,,,,,,,,,,MSSA-enriched,4 Oxopentanoyl CoA 4 dehydrogenase (NADP),-0.112087899681251,0.0,0.632,11.0,,Brownian-compatible
+29,meta_R_4POPCOAM3,,,,,,,,,,,,MSSA-enriched,4 (Phosphooxy pentanoyl CoA mutase,-0.10754976455315,0.0,0.647,11.0,,Brownian-compatible
+30,meta_R_BTS_nadph,,,,,,,,,,,,MRSA-enriched,Butanol synthase (NADPH),-0.107214590339821,0.0,0.683,25.0,,Brownian-compatible
+31,meta_R_4OXPTCOADHx,,,,,,,,,,,,MSSA-enriched,4 Oxopentanoyl CoA 4 dehydrogenase (NAD),-0.106511838147673,0.0,0.63,11.0,,Brownian-compatible
+32,meta_R_BTS,,,,,,,,,,,,MRSA-enriched,Butanol synthase,-0.103962383156558,0.0,0.683,25.0,,Brownian-compatible
+33,meta_R_4POPCOAM,,,,,,,,,,,,MSSA-enriched,4 (Phosphooxy pentanoyl CoA mutase,-0.101810975008,0.0,0.628,11.0,,Brownian-compatible
+34,meta_R_CU1Opp,,,,,,,,,,,,MSSA-enriched,Cuprous Oxidase (Cu+1),-0.0967196725997868,0.0,0.852,374.0,,Brownian-compatible
+35,meta_R_EAR80x,,,,,,,,,,,,MRSA-enriched,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C8:0),-0.0954075603458536,0.0,0.731,67.0,,Brownian-compatible
+36,meta_R_4POPCOAM2,,,,,,,,,,,,MSSA-enriched,4 (Phosphooxy pentanoyl CoA mutase,-0.0953970835806358,0.0,0.613,11.0,,Brownian-compatible
+37,meta_R_4HPTNCOAK,,,,,,,,,,,,MSSA-enriched,4 Hydroxypentanoyl CoA kinase,-0.0838380612225558,0.0,0.634,11.0,,Brownian-compatible
+38,meta_R_LEVUACOAL,,,,,,,,,,,,MSSA-enriched,Levulinate CoA ligase,-0.0781275639198658,0.0,0.599,11.0,,Brownian-compatible
+39,meta_R_2DHGLCK,,,,,,,,,,,,MRSA-enriched,Dehydrogluconokinase,-0.0780081675722865,0.0,0.604,12.0,,Brownian-compatible
+40,meta_R_PGLCNDH,,,,,,,,,,,,MRSA-enriched,Phosphogluconate 2 dehydrogenase,-0.0651415836625993,0.0,0.585,12.0,,Brownian-compatible
+41,meta_R_PYDXNK,,,,,,,,,,,,MRSA-enriched,Pyridoxine kinase,-0.0377802668605235,0.0,0.656,193.0,,Brownian-compatible
+42,meta_R_PDXPP,,,,,,,,,,,,MRSA-enriched,Pyridoxine 5-phosphate phosphatase,-0.0371029757536688,0.0,0.652,193.0,,Brownian-compatible
+43,meta_R_SBTptspp,,,,,,,,,,,,MRSA-enriched,D-sorbitol transport via PEP:Pyr PTS (periplasm),-0.0178075346793544,0.0,0.553,34.0,,Brownian-compatible
+44,meta_R_4PCPpp,,,,,,,,,,,,MRSA-enriched,"Tetrapeptide L,D-carboxypeptidase (periplasm)",-0.0083175579795245,0.0,0.536,211.0,,Brownian-compatible
+45,meta_R_MNLptspp,,,,,,,,,,,,MRSA-enriched,Mannitol transport via PEP:Pyr PTS (periplasm),0.0091427164383983,0.0,0.503,35.0,,Brownian-compatible
+46,meta_R_SELt,,,,,,,,,,,,MSSA-enriched,SELt,0.00947876367401853,0.0,0.445,2270.0,,Brownian-compatible
+47,meta_R_PPPGO2,,,,,,,,,,,,MSSA-enriched,"Protoporphyrinogen oxidase (anaerobic, menaquinone)",0.022069351583668,0.0,0.364,1133.0,,Brownian-compatible
+48,meta_R_BDH,,,,,,,,,,,,MRSA-enriched,3-HYDROXYBUTYRATE-DEHYDROGENASE-RXN,0.0446177507241286,0.0,0.391,71.0,,Brownian-compatible
+49,meta_R_ADA,,,,,,,,,,,,MRSA-enriched,Adenosine deaminase,0.0590128517965218,0.0,0.305,151.0,,Brownian-compatible
+50,meta_R_PCNO,,,,,,,,,,,,MRSA-enriched,Propanoyl-CoA:NADP+ 2-oxidoreductase,0.0745336257239609,0.0,0.128,1009.0,,Brownian-compatible
+51,meta_R_ACALD,,,,,,,,,,,,MRSA-enriched,Acetaldehyde dehydrogenase (acetylating),0.0823778240116005,0.0,0.359,3674.0,,Brownian-compatible
+52,meta_R_QMO2,,,,,,,,,,,,MRSA-enriched,Quinol monooxygenase (Ubiquinol-8),0.0944582085998425,0.0,0.047,1478.0,,Departs
+53,meta_R_RU5PP,,,,,,,,,,,,MSSA-enriched,Ribulose-5-Phosphate Phosphatase,0.106653751842531,0.0,0.301,3662.0,,Brownian-compatible
+54,meta_R_NAt3pp,,,,,,,,,,,,MRSA-enriched,Sodium transport out via proton antiport (cytoplasm to periplasm),0.116447749538935,0.0,0.138,168.0,,Brownian-compatible
+55,meta_R_MDDCP3pp,,,,,,,,,,,,MSSA-enriched,"Murein D,D-carboxypeptidase (murein5p5p) (periplasm)",0.127946828738514,0.0,0.024,2719.0,,Departs
+56,meta_R_3OXCOAT,,,,,,,,,,,,MRSA-enriched,3-oxoadipyl-CoA thiolase,0.136741279230444,0.0,0.105,144.0,,Brownian-compatible
+57,meta_R_4HBZt3pp,,,,,,,,,,,,MRSA-enriched,4-hydroxybenzoate transport out via antiporter,0.137546181748718,0.0,0.119,135.0,,Brownian-compatible
+58,meta_R_3_4DHBZt2,,,,,,,,,,,,MRSA-enriched,Protocatechuate outher membrane transport,0.137712245310564,0.0,0.108,135.0,,Brownian-compatible
+59,meta_R_ACOAD1,,,,,,,,,,,,MSSA-enriched,Acyl-CoA dehydrogenase (butanoyl-CoA),0.138285462833012,0.0,0.14,3599.0,,Brownian-compatible
+60,meta_R_PCADYOX,,,,,,,,,,,,MRSA-enriched,Protocatechuate 3 4 dioxygenase,0.140275886561378,0.0,0.097,142.0,,Brownian-compatible
+61,meta_R_VALt2rpp,,,,,,,,,,,,MRSA-enriched,L-valine reversible transport via proton symport (periplasm),0.140638546055802,0.0,0.254,3664.0,,Brownian-compatible
+62,meta_R_PPNDH2,,,,,,,,,,,,MRSA-enriched,PPNDH2,0.140759756730142,0.0,0.016,927.0,,Departs
+63,meta_R_3OADPCOAT,,,,,,,,,,,,MRSA-enriched,3-oxoadipate CoA-transferase,0.142766164786333,0.0,0.098,144.0,,Brownian-compatible
+64,meta_R_CMLDC,,,,,,,,,,,,MRSA-enriched,4 carboxymuconolactone decarboxylase,0.143309443304771,0.0,0.101,142.0,,Brownian-compatible
+65,meta_R_AAAN,,,,,,,,,,,,MRSA-enriched,AAAN,0.145697590078501,0.0,0.279,25.0,,Brownian-compatible
+66,meta_R_MUCCY_kt,,,,,,,,,,,,MRSA-enriched,3 carboxy cis cis muconate cycloisomerase,0.146762414181892,0.0,0.079,142.0,,Brownian-compatible
+67,meta_R_OXOAEL,,,,,,,,,,,,MRSA-enriched,3-oxoadipate enol-lactone hydrolase,0.148291685326187,0.0,0.097,144.0,,Brownian-compatible
+68,meta_R_VALt3pp,,,,,,,,,,,,MRSA-enriched,L-valine transport out via proton antiport (periplasm),0.16065057506233,0.0,0.206,3663.0,,Brownian-compatible
+69,meta_R_FOLR2,,,,,,,,,,,,MRSA-enriched,Folate reductase,0.164761273016993,0.0,0.013,471.0,,Departs
+70,meta_R_CITt3pp,,,,,,,,,,,,MRSA-enriched,Citrate transport out via proton antiport (periplasm),0.176551477207043,0.0,0.002,731.0,,Departs
+71,meta_R_DARBt2rpp,,,,,,,,,,,,MRSA-enriched,D-arabinose transport via proton symport (periplasm),0.220655113364732,0.0,0.006,207.0,,Departs
+72,meta_R_GLUt4pp,,,,,,,,,,,,MSSA-enriched,Na+/glutamate symport (periplasm),0.225219555767831,0.0,0.0,1199.0,,Departs
+73,meta_R_AGM4PCPpp,,,,,,,,,,,,MRSA-enriched,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide L,D-carboxypeptidase (periplasmic)",0.237200911043622,0.0,0.004,206.0,,Departs
+74,meta_R_LAAL1,,,,,,,,,,,,MSSA-enriched,L amino acid ligase  L glycine L glycine ,0.239535849416173,0.0,0.0,2939.0,,Departs
+75,meta_R_ACSPHAC40,,,,,,,,,,,,MRSA-enriched,R 3 Hydroxyacid Acyl CoA Synthetase  C40 ,0.260090376015595,0.0,0.079,31.0,,Brownian-compatible
+76,meta_R_PIt7ipp,,,,,,,,,,,,MSSA-enriched,Phosphate transport in via three Na+ symporter (periplasm),0.27792993152848,0.0,0.0,1117.0,,Departs
+77,meta_R_DUTPDP_1,,,,,,,,,,,,MRSA-enriched,DUTP diphosphatase,0.283748771602889,0.0,0.0,1964.0,,Departs
+78,meta_R_CD2abc1,,,,,,,,,,,,MRSA-enriched,Cadmium transport out via ABC system,0.28753881111018,0.0,0.001,146.0,,Departs
+79,meta_R_QMO3,,,,,,,,,,,,MSSA-enriched,Quinol monooxygenase (menaquinol 8),0.313000152391454,0.0,0.0,2119.0,,Departs
+80,meta_R_MLDCP1App,,,,,,,,,,,,MSSA-enriched,"Murein L,D-carboxypeptidase (murein5px4p) (periplasm)",0.327250898408598,0.0,0.026,48.0,,Departs
+81,meta_R_MDDEP2pp,,,,,,,,,,,,MSSA-enriched,"Murein D,D-endopeptidase (murein3px4p) (periplasm)",0.32867940778251,0.0,0.017,48.0,,Departs
+82,meta_R_FE3HOXexs,,,,,,,,,,,,MRSA-enriched,Fe(III) hydroxamate Fe-loading reaction (spontaneaous),0.330795515625955,0.0,0.069,22.0,,Brownian-compatible
+83,meta_R_5DKGR,,,,,,,,,,,,MSSA-enriched,5-keto-D-gluconate 5-reductase,0.347390904281842,0.0,0.14,11.0,,Brownian-compatible
+84,meta_R_CHLt3pp,,,,,,,,,,,,MRSA-enriched,Choline transport via proton antiport (periplasm),0.354801298774147,0.0,0.0,214.0,,Departs
+85,meta_R_ARGORNt3,,,,,,,,,,,,MSSA-enriched,Arginineornithine antiporter,0.357639112906725,0.0,0.156,10.0,,Brownian-compatible
+86,meta_R_RECOAH3,,,,,,,,,,,,MRSA-enriched,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyoctanoyl CoA ,0.363333358650237,0.0,0.0,182.0,,Departs
+87,meta_R_CHOLt4ipp,,,,,,,,,,,,MRSA-enriched,Choline  sodium cotransport,0.372591517687143,0.0,0.0,179.0,,Departs
+88,meta_R_Kt1,,,,,,,,,,,,MSSA-enriched,Potassium transport via uniport (facilitated diffusion),0.401227496370889,0.0,0.001,80.0,,Departs
+89,meta_R_ALAALAD_1,,,,,,,,,,,,MSSA-enriched,D alanine D alanine dipeptidase,0.410643245126404,0.0,0.0,360.0,,Departs
+90,meta_R_COAt,,,,,,,,,,,,MSSA-enriched,COAt,0.417247690458023,0.0,0.047,18.0,,Departs
+91,meta_R_ACOAD1f,,,,,,,,,,,,MSSA-enriched,Acyl-CoA dehydrogenase (butanoyl-CoA),0.434230445492262,0.0,0.0,3571.0,,Departs
+92,meta_R_DHNAOT4,,,,,,,,,,,,MSSA-enriched,"1,4-dihydroxy-2-naphthoate octaprenyltransferase",0.435761961634475,0.0,0.0,1728.0,,Departs
+93,meta_R_LADGMDH,,,,,,,,,,,,MSSA-enriched,L-alanyl-gamma-D-glutamyl-meso-diaminopimelate hydrolase,0.463549388135502,0.0,0.0,2254.0,,Departs
+94,meta_R_ALAGLUE,,,,,,,,,,,,MSSA-enriched,L-alanyl-gamma-glutamate epimerase,0.464126393419022,0.0,0.0,2254.0,,Departs
+95,meta_R_PNP,,,,,,,,,,,,MSSA-enriched,Purine nucleoside phosphorylase,0.472822729729536,0.0,0.0,884.0,,Departs
+96,meta_R_MNt2pp,,,,,,,,,,,,MSSA-enriched,Manganese (Mn+2) transport in via proton symport (periplasm),0.498774964100613,0.0,0.0,2077.0,,Departs
+97,meta_R_ZN2t6,,,,,,,,,,,,MSSA-enriched,Zinc  Zn2  transport out via proton antiport  periplasmexternal ,0.510086918485842,0.0,0.0,2406.0,,Departs
+98,meta_R_AMMQLT8,,,,,,,,,,,,MSSA-enriched,S-adenosylmethione:2-demthylmenaquinole methyltransferase (menaquinone 8),0.511210891192207,0.0,0.0,2189.0,,Departs
+99,meta_R_AMMQLT8_2,,,,,,,,,,,,MRSA-enriched,AMMQLT8_2,0.524363768002214,0.0,0.0,983.0,,Departs
+100,meta_R_Kt3pp,,,,,,,,,,,,MRSA-enriched,Potassium transport out via proton antiport (periplasm),0.527491382236956,0.0,0.0,667.0,,Departs
+101,meta_R_MDDEP3pp,,,,,,,,,,,,MSSA-enriched,"Murein D,D-endopeptidase (murein5px4p) (periplasm)",0.568046077712687,0.0,0.0,3248.0,,Departs
+102,meta_R_ECOAH6,,,,,,,,,,,,MSSA-enriched,3-hydroxyacyl-CoA dehydratase (3-hydroxytetradecanoyl-CoA),0.573296714378007,0.0,0.0,3277.0,,Departs
+103,meta_R_PRDX,,,,,,,,,,,,MRSA-enriched,Peroxidase (multiple substrates),0.573385479386448,0.0,0.0,102.0,,Departs
+104,meta_R_CTECOAI6,,,,,,,,,,,,MSSA-enriched,3-cis-2-trans-enoyl-CoA isomerase,0.576135324002291,0.0,0.0,3273.0,,Departs
+105,meta_R_ECOAH5_1,,,,,,,,,,,,MSSA-enriched,3 hydroxyacyl CoA dehydratase  3 hydroxydodecanoyl CoA ,0.577744993811498,0.0,0.0,3267.0,,Departs
+106,meta_R_ACOAD5_1,,,,,,,,,,,,MSSA-enriched,Acyl CoA dehydrogenase  dodecanoyl CoA ,0.578208563502227,0.0,0.0,3267.0,,Departs
+107,meta_R_ACACT6r_1,,,,,,,,,,,,MSSA-enriched,Acetyl CoA C acyltransferase  dodecanoyl CoA ,0.580564490250229,0.0,0.0,3267.0,,Departs
+108,meta_R_F6Pt6_2,,,,,,,,,,,,MRSA-enriched,Fructose 6 phosphate transport via phosphate antiport,0.585714946113131,0.0,0.0,36.0,,Departs
+109,meta_R_ALCDpp,,,,,,,,,,,,MRSA-enriched,Alcohol dehydrogenase  forward rxn  ethanol   acetaldehyde ,0.597880881674185,0.0,0.0,250.0,,Departs
+110,meta_R_GLYBt3pp,,,,,,,,,,,,MRSA-enriched,Glycine betaine transport via proton antiport (periplasm),0.601171705121188,0.0,0.0,882.0,,Departs
+111,meta_R_AI2K,,,,,,,,,,,,MSSA-enriched,Autoinducer-2 kinase,0.602737569418136,0.0,0.0,112.0,,Departs
+112,meta_R_GLUDy_1,,,,,,,,,,,,MSSA-enriched,Glutamate dehydrogenase (NADP),0.602802714689058,0.0,0.024,11.0,,Departs
+113,meta_R_PAI2T,,,,,,,,,,,,MSSA-enriched,"3-hydroxy-2,4-pentadione 5-phosphate thiolase",0.603566161139739,0.0,0.0,112.0,,Departs
+114,meta_R_PAI2I,,,,,,,,,,,,MSSA-enriched,Phospho-AI-2 isomerase,0.603792220299868,0.0,0.0,112.0,,Departs
+115,meta_R_MEOHtrpp,,,,,,,,,,,,MSSA-enriched,Methanol reversible transport via diffusion (periplasm),0.607945764047502,0.0,0.0,3536.0,,Departs
+116,meta_R_PUNP4,,,,,,,,,,,,MSSA-enriched,Purine-nucleoside phosphorylase (Deoxyguanosine),0.609190597320126,0.0,0.0,1213.0,,Departs
+117,meta_R_DHFOR,,,,,,,,,,,,MSSA-enriched,Dihydrofolate:NAD+ oxidoreductase,0.614706200084842,0.0,0.0,245.0,,Departs
+118,meta_R_ECOAH3,,,,,,,,,,,,MSSA-enriched,3-hydroxyacyl-CoA dehydratase (3-hydroxyoctanoyl-CoA),0.615104810350839,0.0,0.0,3206.0,,Departs
+119,meta_R_PYDXS,,,,,,,,,,,,MRSA-enriched,Pyridoxal 5-phosphate synthase,0.618665784877145,0.0,0.0,73.0,,Departs
+120,meta_R_ACALDt,,,,,,,,,,,,MRSA-enriched,Acetaldehyde reversible transport,0.619715611909416,0.0,0.0,3076.0,,Departs
+121,meta_R_PDBL_4,,,,,,,,,,,,MRSA-enriched,PDBL_4,0.620649190170737,0.0,0.0,73.0,,Departs
+122,meta_R_CPGNtonex,,,,,,,,,,,,MSSA-enriched,Coprogen transport via ton system (extracellular),0.620749254997322,0.0,0.0,2285.0,,Departs
+123,meta_R_CPGNR3,,,,,,,,,,,,MSSA-enriched,Coprogen(Fe(III)) reductase,0.620759918342454,0.0,0.0,2285.0,,Departs
+124,meta_R_araphe3,,,,,,,,,,,,MRSA-enriched,Aromatic amino acid aminotransferase phenylalanine,0.627181318666308,0.0,0.0,427.0,,Departs
+125,meta_R_RHACOAR80,,,,,,,,,,,,MSSA-enriched, 3R  3 Hydroxyacyl CoANADP oxidoreductase,0.628105629856676,0.0,0.0,3219.0,,Departs
+126,meta_R_HBCO_nadp,,,,,,,,,,,,MSSA-enriched,3-Hydroxybutanoyl-CoA:NADP+ oxidoreductase,0.628885390769115,0.0,0.0,3183.0,,Departs
+127,meta_R_ETOHtrpp,,,,,,,,,,,,MRSA-enriched,Ethanol reversible transport via diffusion (periplasm),0.632874510098144,0.0,0.0,380.0,,Departs
+128,meta_R_MLDEP2pp,,,,,,,,,,,,MSSA-enriched,"Murein L,D-endopeptidase (murein5px3p) (periplasm)",0.636908459615889,0.0,0.0,3280.0,,Departs
+129,meta_R_ALR3,,,,,,,,,,,,MSSA-enriched,Aldose reductase (acetol),0.637360155102655,0.0,0.0,1998.0,,Departs
+130,meta_R_4HBAt,,,,,,,,,,,,MSSA-enriched,MNXR68734,0.637692890034647,0.0,0.0,1017.0,,Departs
+131,meta_R_MDDCP5pp,,,,,,,,,,,,MSSA-enriched,"Murein D,D-carboxypeptidase (murein5p3p) (periplasm)",0.638023095784684,0.0,0.0,3281.0,,Departs
+132,meta_R_SR5,,,,,,,,,,,,MSSA-enriched,SR5,0.641165484017969,0.0,0.0,3033.0,,Departs
+133,meta_R_TMAMt,,,,,,,,,,,,MSSA-enriched,TMAMt,0.641431482035603,0.0,0.0,3033.0,,Departs
+134,meta_R_PKETX,,,,,,,,,,,,MSSA-enriched,Phosphoketolase (xylulose-5-phosphate utilizing),0.642329054623919,0.0,0.0,1392.0,,Departs
+135,meta_R_UM4PL,,,,,,,,,,,,MSSA-enriched,UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate-D-alanine ligase,0.646936362108566,0.0,0.0,2530.0,,Departs
+136,meta_R_UM4PCP,,,,,,,,,,,,MSSA-enriched,"UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2,6-diaminopimelate-D-alanine L,D-carboxypeptidase",0.64732181846401,0.0,0.0,2530.0,,Departs
+137,meta_R_CBMKr,,,,,,,,,,,,MRSA-enriched,Carbamate kinase,0.660480180299004,0.0,0.0,35.0,,Departs
+138,meta_R_ARBabc,,,,,,,,,,,,MSSA-enriched,L-arabinose transport via ABC system,0.660720505224992,0.0,0.0,152.0,,Departs
+139,meta_R_4PCP,,,,,,,,,,,,MRSA-enriched,"Tetrapeptide L,D-carboxypeptidase",0.663914657349126,0.0,0.0,671.0,,Departs
+140,meta_R_ADtr,,,,,,,,,,,,MSSA-enriched,"Acetamide transport, extracellular ",0.665562091738815,0.0,0.0,3516.0,,Departs
+141,meta_R_MDDCP4pp,,,,,,,,,,,,MSSA-enriched,"Murein D,D-carboxypeptidase (murein5p4p) (periplasm)",0.665999867364547,0.0,0.0,3323.0,,Departs
+142,meta_R_AMID4,,,,,,,,,,,,MSSA-enriched,Amidase,0.6669118762104,0.0,0.0,3516.0,,Departs
+143,meta_R_MOBDabc_rev,,,,,,,,,,,,MRSA-enriched,T06232b,0.667264788612385,0.0,0.0,713.0,,Departs
+144,meta_R_MLTGY2pp,,,,,,,,,,,,MSSA-enriched,Murein lytic transglycosylase (murein4p3p) (periplasm),0.667696255841466,0.0,0.0,3301.0,,Departs
+145,meta_R_MDDEP1pp,,,,,,,,,,,,MSSA-enriched,"Murein D,D-endopeptidase (murein4px4p) (periplasm)",0.667722779409497,0.0,0.0,3322.0,,Departs
+146,meta_R_4HPROE,,,,,,,,,,,,MSSA-enriched,4 hydroxyproline epimerase,0.669812896933353,0.0,0.0,3344.0,,Departs
+147,meta_R_FDMO7,,,,,,,,,,,,MRSA-enriched,FMNH2 dependent dimethylsulfone monooxygenase,0.670539479270357,0.0,0.0,217.0,,Departs
+148,meta_R_FUMtr,,,,,,,,,,,,MSSA-enriched,Fumarate transport via diffusion (reversible),0.672220470907613,0.0,0.0,536.0,,Departs
+149,meta_R_ID3ACALDt,,,,,,,,,,,,MRSA-enriched,Indoleacetaldehyde transport  extracellular ,0.676075999126608,0.0,0.0,560.0,,Departs
+150,meta_R_PYK2,,,,,,,,,,,,MSSA-enriched,Pyruvate kinase(2),0.676418556196126,0.0,0.0,2524.0,,Departs
+151,meta_R_MLTGY1pp,,,,,,,,,,,,MSSA-enriched,Murein lytic transglycosylase (murein4p4p) (periplasm),0.680732232376943,0.0,0.0,3304.0,,Departs
+152,meta_R_METSR_S1,,,,,,,,,,,,MSSA-enriched,L methionine S oxide reductase  trdrd ,0.682924437381538,0.0,0.0,3337.0,,Departs
+153,meta_R_MCSNAH,,,,,,,,,,,,MSSA-enriched,5-Methylcytosine aminohydrolase,0.683220973342349,0.0,0.0,3410.0,,Departs
+154,meta_R_METSR_R1,,,,,,,,,,,,MSSA-enriched,L methionine R oxide reductase  trdrd ,0.683268918040175,0.0,0.0,3334.0,,Departs
+155,meta_R_METSabc,,,,,,,,,,,,MSSA-enriched,L methionine S oxide transport via ABC system,0.683865560385755,0.0,0.0,3337.0,,Departs
+156,meta_R_METSRabc,,,,,,,,,,,,MSSA-enriched,L methionine R oxide transport via ABC system,0.683914861680461,0.0,0.0,3334.0,,Departs
+157,meta_R_R1PK,,,,,,,,,,,,MSSA-enriched,Ribose 1-phosphokinase,0.68916446990509,0.0,0.0,3147.0,,Departs
+158,meta_R_R15BPK,,,,,,,,,,,,MSSA-enriched,"Ribose-1,5-bisphosphokinase",0.689181488601438,0.0,0.0,3147.0,,Departs
+159,meta_R_PIt2rpp,,,,,,,,,,,,MSSA-enriched,Phosphate reversible transport via symport (periplasm),0.692486488558654,0.0,0.0,361.0,,Departs
+160,meta_R_METOX1s,,,,,,,,,,,,MRSA-enriched,Methionine oxidation (spontaneous),0.693203945217865,0.0,0.0,312.0,,Departs
+161,meta_R_ABTt,,,,,,,,,,,,MSSA-enriched,L arabinitol transport via passive diffusion,0.695429185525175,0.0,0.0,3403.0,,Departs
+162,meta_R_12PPDt,,,,,,,,,,,,MSSA-enriched,"S-Propane-1,2-diol facilitated transport",0.698663533652207,0.0,0.0,881.0,,Departs
+163,meta_R_ARABR,,,,,,,,,,,,MSSA-enriched,Arabinose reductase,0.698715228007076,0.0,0.0,3403.0,,Departs
+164,meta_R_GCALDt,,,,,,,,,,,,MRSA-enriched,Glycoaldehydye reversible transport,0.700198821681864,0.0,0.0,225.0,,Departs
+165,meta_R_PYK4,,,,,,,,,,,,MSSA-enriched,Pyruvate kinase(4),0.701806354892612,0.0,0.0,2325.0,,Departs
+166,meta_R_ARABRr,,,,,,,,,,,,MRSA-enriched,Arabinose reductase,0.702351146618161,0.0,0.0,2436.0,,Departs
+167,meta_R_PLCD,,,,,,,,,,,,MSSA-enriched,PLCD,0.704490135348514,0.0,0.0,3018.0,,Departs
+168,meta_R_G5SADs,,,,,,,,,,,,MRSA-enriched,L-glutamate 5-semialdehyde dehydratase (spontaneous),0.704556005045737,0.0,0.0,328.0,,Departs
+169,meta_R_CDPPT160,,,,,,,,,,,,MSSA-enriched,CDPPT160,0.704926346077719,0.0,0.0,3018.0,,Departs
+170,meta_R_THFOR2,,,,,,,,,,,,MSSA-enriched,"5,6,7,8-Tetrahydrofolate:NADP+ oxidoreductase",0.705662943524621,0.0,0.0,1553.0,,Departs
+171,meta_R_FACOAL140t2pp,,,,,,,,,,,,MRSA-enriched,Fatty-acid-CoA ligase (tetradecanoate transport via vectoral Co-A coupling),0.705887016679995,0.0,0.0,440.0,,Departs
+172,meta_R_ADAPAT,,,,,,,,,,,,MSSA-enriched,"E N-acetyl-L,L-diaminopimelate aminotransferase",0.706604766368878,0.0,0.0,3406.0,,Departs
+173,meta_R_H2SO,,,,,,,,,,,,MRSA-enriched,Hydrogen sulfide oxidation,0.707666348507173,0.0,0.0,341.0,,Departs
+174,meta_R_ARBt2rpp,,,,,,,,,,,,MRSA-enriched,L-arabinose transport via proton symport (periplasm),0.707970427342467,0.0,0.0,400.0,,Departs
+175,meta_R_HDCAt2pp,,,,,,,,,,,,MSSA-enriched,Hexadecanoate transport via proton symport,0.708905291063105,0.0,0.0,3161.0,,Departs
+176,meta_R_ATPX5P,,,,,,,,,,,,MSSA-enriched,ATP pyridoxal 5'-phosphotransferase ,0.711303803480464,0.0,0.0,3559.0,,Departs
+177,meta_R_ALR2,,,,,,,,,,,,MSSA-enriched,Aldose reductase (methylglyoxal),0.711987818352884,0.0,0.0,3362.0,,Departs
+178,meta_R_CD2t3pp,,,,,,,,,,,,MSSA-enriched,Cadmium (Cd+2) transport out via proton antiport (periplasm),0.712153580951362,0.0,0.0,3418.0,,Departs
+179,meta_R_CYANt2pp,,,,,,,,,,,,MSSA-enriched,Cyanate transport via proton symport  periplasm ,0.712661532597733,0.0,0.0,3358.0,,Departs
+180,meta_R_4OT2,,,,,,,,,,,,MSSA-enriched,4 oxalocrotonate tautomerase  pXylene ,0.713074913683879,0.0,0.0,3343.0,,Departs
+181,meta_R_CDAPPA161,,,,,,,,,,,,MSSA-enriched,CDP-Diacylglycerol pyrophostatase (n-C16:1),0.713338582043959,0.0,0.0,3361.0,,Departs
+182,meta_R_CYANST,,,,,,,,,,,,MSSA-enriched,Cyanide sulfurtransferase,0.713536219613964,0.0,0.0,3358.0,,Departs
+183,meta_R_PSCVT,,,,,,,,,,,,MSSA-enriched,3-phosphoshikimate 1-carboxyvinyltransferase,0.713756517635371,0.0,0.0,3361.0,,Departs
+184,meta_R_KG6PDC,,,,,,,,,,,,MSSA-enriched,3-keto-L-gulonate 6-phosphate decarboxylase,0.714022009773281,0.0,0.0,3361.0,,Departs
+185,meta_R_FACOAL161t2pp,,,,,,,,,,,,MSSA-enriched,Fatty-acid-CoA ligase (hexadecenoate transport via vectoral Co-A coupling),0.714097006771201,0.0,0.0,3361.0,,Departs
+186,meta_R_GLYBCOAT,,,,,,,,,,,,MSSA-enriched,Glycine betaine CoA thioesterase,0.714172153205546,0.0,0.0,3360.0,,Departs
+187,meta_R_TTRCYCtm,,,,,,,,,,,,MSSA-enriched,Tetracyline/H+ Antiport,0.714177969254715,0.0,0.0,3362.0,,Departs
+188,meta_R_PXMO,,,,,,,,,,,,MSSA-enriched,Toluene monooxygenase  pWW0 ,0.714219983842826,0.0,0.0,3340.0,,Departs
+189,meta_R_UNK5,,,,,,,,,,,,MSSA-enriched,2 keto 4 methylthiobutyrate transamination,0.714262472606211,0.0,0.0,3360.0,,Departs
+190,meta_R_OCDCAt2pp,,,,,,,,,,,,MSSA-enriched,Octadecanoate transport via proton symport,0.714374882922884,0.0,0.0,3337.0,,Departs
+191,meta_R_PLIPA1G161pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylglycerol, n-C16:1) (periplasm)",0.714485148004367,0.0,0.0,3361.0,,Departs
+192,meta_R_4OT,,,,,,,,,,,,MSSA-enriched,4 oxalocrotonate tautomerase,0.714571848528624,0.0,0.0,3343.0,,Departs
+193,meta_R_CD2t4,,,,,,,,,,,,MSSA-enriched,Cadminum transport out via antiport,0.714587169074736,0.0,0.0,3365.0,,Departs
+194,meta_R_CHOLSabc_1,,,,,,,,,,,,MSSA-enriched,Choline sulfate transport in via ABC system,0.714609315299059,0.0,0.0,3527.0,,Departs
+195,meta_R_SKDH_1,,,,,,,,,,,,MSSA-enriched,SKDH_1,0.714640284835406,0.0,0.0,3360.0,,Departs
+196,meta_R_GLYGLYCNc,,,,,,,,,,,,MSSA-enriched,Hydrolysis of glycylycine for uptake,0.714670926011137,0.0,0.0,3374.0,,Departs
+197,meta_R_TTRCYCt2pp,,,,,,,,,,,,MSSA-enriched,Tetracycline transport,0.714695261868124,0.0,0.0,3362.0,,Departs
+198,meta_R_ALDD31_1,,,,,,,,,,,,MSSA-enriched,Aldehyde dehydrogenase  aminoacetaldehyde  NAD ,0.714742133388116,0.0,0.0,3357.0,,Departs
+199,meta_R_OCOAT4,,,,,,,,,,,,MSSA-enriched,3 oxoacid CoA transferase  Succinyl CoA dehydrocarnitine ,0.714834975287838,0.0,0.0,3360.0,,Departs
+200,meta_R_PTOLDOX,,,,,,,,,,,,MSSA-enriched,Benzoate 1 2 dioxygenase,0.714886889275393,0.0,0.0,3340.0,,Departs
+201,meta_R_4MCAT23DOX,,,,,,,,,,,,MSSA-enriched,Catechol 2 3 dioxygenase,0.714895049615341,0.0,0.0,3340.0,,Departs
+202,meta_R_PLIPA1E141pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylethanolamine, n-C14:1) (periplasm)",0.714912511777882,0.0,0.0,3360.0,,Departs
+203,meta_R_4MBZDH,,,,,,,,,,,,MSSA-enriched,Benzaldehyde dehydrogenase,0.715043127020909,0.0,0.0,3340.0,,Departs
+204,meta_R_4H2KPILY,,,,,,,,,,,,MSSA-enriched,4h2kpi Lyase,0.715049290769901,0.0,0.0,3360.0,,Departs
+205,meta_R_OP4ENH2,,,,,,,,,,,,MSSA-enriched,2 oxopent 4 enoate hydratase p xylene ,0.715086715738756,0.0,0.0,3340.0,,Departs
+206,meta_R_HOPNTAL2,,,,,,,,,,,,MSSA-enriched,4-hydroxy-2-oxopentanoate aldolase(p-xylene),0.715228527515124,0.0,0.0,3340.0,,Departs
+207,meta_R_OCDCEAt2pp,,,,,,,,,,,,MSSA-enriched,Octadecenoate transport via proton symport,0.715291633441212,0.0,0.0,3336.0,,Departs
+208,meta_R_2AGPG140tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:0) transporter via facilitated diffusion (periplasm),0.715346686026034,0.0,0.0,3360.0,,Departs
+209,meta_R_DH4MCHCDH,,,,,,,,,,,,MSSA-enriched,1 2 dihydrodihydroxybenzoate dehydrogenase,0.715432788935447,0.0,0.0,3340.0,,Departs
+210,meta_R_FDMO4_1,,,,,,,,,,,,MSSA-enriched,FMN dependent monooxygenase  taurine ,0.715537004760296,0.0,0.0,3357.0,,Departs
+211,meta_R_PAPA181pp,,,,,,,,,,,,MSSA-enriched,"Phosphatidate phosphatase (periplasmic, n-C18:1)",0.715542984898571,0.0,0.0,3360.0,,Departs
+212,meta_R_PPPGO,,,,,,,,,,,,MSSA-enriched,Protoporphyrinogen oxidase (aerobic),0.715551320300786,0.0,0.0,3363.0,,Departs
+213,meta_R_DASYN161,,,,,,,,,,,,MSSA-enriched,CDP-diacylglycerol synthetase (n-C16:1),0.715568196269715,0.0,0.0,3361.0,,Departs
+214,meta_R_4MBZALDH,,,,,,,,,,,,MSSA-enriched,Benzyl alcohol dehydrogenase,0.71557014657196,0.0,0.0,3340.0,,Departs
+215,meta_R_MTRK,,,,,,,,,,,,MSSA-enriched,5-methylthioribose kinase,0.715626421903018,0.0,0.0,3360.0,,Departs
+216,meta_R_2AGPG181tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:1) transporter via facilitated diffusion (periplasm),0.715698490734982,0.0,0.0,3360.0,,Departs
+217,meta_R_GPDDA5,,,,,,,,,,,,MSSA-enriched,Glycerophosphodiester phosphodiesterase (Glycerophosphoinositol),0.715702962948317,0.0,0.0,3371.0,,Departs
+218,meta_R_CMHMI,,,,,,,,,,,,MSSA-enriched,5 carboxymethyl 2 hydroxymuconate delta isomerase,0.715726425138488,0.0,0.0,3360.0,,Departs
+219,meta_R_ASCBPL,,,,,,,,,,,,MSSA-enriched,L-ascorbate 6-phosphate lactonase,0.715748297939413,0.0,0.0,3361.0,,Departs
+220,meta_R_ICHORT,,,,,,,,,,,,MSSA-enriched,Isochorismatase,0.715776800944478,0.0,0.0,3360.0,,Departs
+221,meta_R_TTRCYCt7pp,,,,,,,,,,,,MSSA-enriched,Tetracycline Efflux  MSF ,0.715787749754819,0.0,0.0,3362.0,,Departs
+222,meta_R_4OD,,,,,,,,,,,,MSSA-enriched,4 oxalocrotonate decarboxylase,0.715822350813143,0.0,0.0,3340.0,,Departs
+223,meta_R_PAPA120pp,,,,,,,,,,,,MSSA-enriched,"Phosphatidate phosphatase (periplasmic, n-C12:0)",0.715940440361675,0.0,0.0,3360.0,,Departs
+224,meta_R_OPETDC,,,,,,,,,,,,MSSA-enriched,OPET decarboxylase,0.715971547539957,0.0,0.0,3360.0,,Departs
+225,meta_R_HMSD,,,,,,,,,,,,MSSA-enriched,2 Hydroxymuconate semialdehyde,0.715985035019349,0.0,0.0,3340.0,,Departs
+226,meta_R_2AGPG161tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:1) transporter via facilitated diffusion (periplasm),0.715986238834137,0.0,0.0,3361.0,,Departs
+227,meta_R_PAPA161pp,,,,,,,,,,,,MSSA-enriched,"Phosphatidate phosphatase (periplasmic, n-C16:1)",0.716040224773084,0.0,0.0,3360.0,,Departs
+228,meta_R_CHOLSH,,,,,,,,,,,,MSSA-enriched,CHOLINE-SULFATASE-RXN,0.716057553429828,0.0,0.0,3527.0,,Departs
+229,meta_R_CDAPPA120,,,,,,,,,,,,MSSA-enriched,CDP-Diacylglycerol pyrophostatase (n-C12:0),0.716072846953903,0.0,0.0,3360.0,,Departs
+230,meta_R_PLIPA1G160pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylglycerol, n-C16:0) (periplasm)",0.716080595502809,0.0,0.0,3360.0,,Departs
+231,meta_R_ASCBpts,,,,,,,,,,,,MSSA-enriched,L-ascorbate transport via PEP:Pyr PTS ,0.716130461542459,0.0,0.0,3361.0,,Departs
+232,meta_R_P_Xylt1,,,,,,,,,,,,MSSA-enriched,P xylene  outer membrane porin transport,0.716224869039805,0.0,0.0,3340.0,,Departs
+233,meta_R_ABG4t2,,,,,,,,,,,,MSSA-enriched,ABG4t2,0.716266720527473,0.0,0.0,3360.0,,Departs
+234,meta_R_2AGPGAT120,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-glycerol acyltransferase (n-C12:0),0.716275236209068,0.0,0.0,3360.0,,Departs
+235,meta_R_CDAPPA181,,,,,,,,,,,,MSSA-enriched,CDP-Diacylglycerol pyrophostatase (n-C18:1),0.71627598642376,0.0,0.0,3360.0,,Departs
+236,meta_R_DACL,,,,,,,,,,,,MSSA-enriched,DACL,0.716280783589681,0.0,0.0,3360.0,,Departs
+237,meta_R_LCTSt3ipp,,,,,,,,,,,,MSSA-enriched,Lactose transport via proton aniport (periplasm),0.716283592721842,0.0,0.0,3360.0,,Departs
+238,meta_R_ATHRDHr,,,,,,,,,,,,MSSA-enriched,L-allo-threonine dehydrogenase,0.716333057748478,0.0,0.0,3358.0,,Departs
+239,meta_R_2AGPEAT161,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C16:1),0.716357372318302,0.0,0.0,3360.0,,Departs
+240,meta_R_MTAN,,,,,,,,,,,,MSSA-enriched,Methylthioadenosine nucleosidase,0.716360601546262,0.0,0.0,3360.0,,Departs
+241,meta_R_HMSD2,,,,,,,,,,,,MSSA-enriched,2 Hydroxymuconate semialdehyde,0.716470904840091,0.0,0.0,3340.0,,Departs
+242,meta_R_MTRI,,,,,,,,,,,,MSSA-enriched,5-methylthioribose-1-phosphate isomerase,0.716489287794193,0.0,0.0,3360.0,,Departs
+243,meta_R_DASYN120,,,,,,,,,,,,MSSA-enriched,CDP-diacylglycerol synthetase (n-C12:0),0.716501703175371,0.0,0.0,3360.0,,Departs
+244,meta_R_CHORt2,,,,,,,,,,,,MSSA-enriched,Chorismate transport inout via proton symport,0.716510219127441,0.0,0.0,3360.0,,Departs
+245,meta_R_PLIPA1G141pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylglycerol, n-C14:1) (periplasm)",0.716511556758953,0.0,0.0,3360.0,,Departs
+246,meta_R_CDAPPA140,,,,,,,,,,,,MSSA-enriched,CDP-Diacylglycerol pyrophostatase (n-C14:0),0.716540166904756,0.0,0.0,3360.0,,Departs
+247,meta_R_DASYN160,,,,,,,,,,,,MSSA-enriched,CDP-diacylglycerol synthetase (n-C16:0),0.716603526615964,0.0,0.0,3360.0,,Departs
+248,meta_R_DASYN180,,,,,,,,,,,,MSSA-enriched,CDP-diacylglycerol synthetase (n-C18:0),0.71660747033734,0.0,0.0,3360.0,,Departs
+249,meta_R_CDAPPA180,,,,,,,,,,,,MSSA-enriched,CDP-Diacylglycerol pyrophostatase (n-C18:0),0.716631279667802,0.0,0.0,3360.0,,Departs
+250,meta_R_AACPS7,,,,,,,,,,,,MSSA-enriched,Acyl-[acyl-carrier-protein] synthetase  (n-C12:0),0.716657455614457,0.0,0.0,3360.0,,Departs
+251,meta_R_PLIPA1G120pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylglycerol, n-C12:0) (periplasm)",0.716694135588241,0.0,0.0,3360.0,,Departs
+252,meta_R_HHDDI,,,,,,,,,,,,MSSA-enriched,"2-hydroxyhepta-2,4-diene-1,7-dioate isomerase",0.716695139805758,0.0,0.0,3360.0,,Departs
+253,meta_R_2AGPE120tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C12:0) transporter via facilitated diffusion (periplasm),0.716702406307362,0.0,0.0,3360.0,,Departs
+254,meta_R_MCOATA,,,,,,,,,,,,MSSA-enriched,Malonyl-CoA-ACP transacylase,0.716736963695917,0.0,0.0,3360.0,,Departs
+255,meta_R_DAGK180,,,,,,,,,,,,MSSA-enriched,Diacylglycerol kinase (n-C18:0),0.716766946233969,0.0,0.0,3360.0,,Departs
+256,meta_R_PAPA141pp,,,,,,,,,,,,MSSA-enriched,"Phosphatidate phosphatase (periplasmic, n-C14:1)",0.716773669515391,0.0,0.0,3360.0,,Departs
+257,meta_R_FAS120,,,,,,,,,,,,MSSA-enriched,Fatty acid synthase  n C120 ,0.716785779091143,0.0,0.0,3341.0,,Departs
+258,meta_R_GLYBACT1r,,,,,,,,,,,,MSSA-enriched,Glycine betaine CoA C acetyltransferase,0.716787785574898,0.0,0.0,3360.0,,Departs
+259,meta_R_2AGPGAT181,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-glycerol acyltransferase (n-C18:1),0.716799331415175,0.0,0.0,3360.0,,Departs
+260,meta_R_12DGR140tipp,,,,,,,,,,,,MSSA-enriched,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C14:0)",0.716802863366433,0.0,0.0,3360.0,,Departs
+261,meta_R_NTP11,,,,,,,,,,,,MSSA-enriched,Nucleoside-triphosphatase (dITP),0.716805887708779,0.0,0.0,3360.0,,Departs
+262,meta_R_X5PL3E,,,,,,,,,,,,MSSA-enriched,L-xylulose 5-phosphate 3-epimerase,0.716822094862621,0.0,0.0,3361.0,,Departs
+263,meta_R_PLIPA1E161pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylethanolamine, n-C16:1) (periplasm)",0.716846674981184,0.0,0.0,3360.0,,Departs
+264,meta_R_2AGPE161tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:1) transporter via facilitated diffusion (periplasm),0.71691622800574,0.0,0.0,3360.0,,Departs
+265,meta_R_DASYN181,,,,,,,,,,,,MSSA-enriched,CDP-diacylglycerol synthetase (n-C18:1),0.716926563603992,0.0,0.0,3360.0,,Departs
+266,meta_R_ACM6PH,,,,,,,,,,,,MSSA-enriched,N-acetylmuramate 6-phosphate hydrolase,0.716937199816758,0.0,0.0,3361.0,,Departs
+267,meta_R_2AGPEAT141,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C14:1),0.716950214778722,0.0,0.0,3360.0,,Departs
+268,meta_R_DAGK140,,,,,,,,,,,,MSSA-enriched,Diacylglycerol kinase (n-C14:0),0.716972922752199,0.0,0.0,3360.0,,Departs
+269,meta_R_2AGPG180tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:0) transporter via facilitated diffusion (periplasm),0.71698549564683,0.0,0.0,3360.0,,Departs
+270,meta_R_12DGR120tipp,,,,,,,,,,,,MSSA-enriched,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C12:0)",0.716987803752575,0.0,0.0,3360.0,,Departs
+271,meta_R_2AGPGAT161,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-glycerol acyltransferase (n-C16:1),0.716989396330721,0.0,0.0,3361.0,,Departs
+272,meta_R_DHNAOT,,,,,,,,,,,,MSSA-enriched,"1,4-dihydroxy-2-naphthoate octaprenyltransferase",0.71699321500711,0.0,0.0,1679.0,,Departs
+273,meta_R_12DGR141tipp,,,,,,,,,,,,MSSA-enriched,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C14:1)",0.71701840458586,0.0,0.0,3360.0,,Departs
+274,meta_R_MAN1Pt6,,,,,,,,,,,,MSSA-enriched,MAN1P transport inout via proton symport,0.717024400565453,0.0,0.0,3377.0,,Departs
+275,meta_R_12DGR161tipp,,,,,,,,,,,,MSSA-enriched,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C16:1)",0.717051798546798,0.0,0.0,3360.0,,Departs
+276,meta_R_CRNDH,,,,,,,,,,,,MSSA-enriched,Carnitine 3 dehydrogenase,0.717060804751539,0.0,0.0,3360.0,,Departs
+277,meta_R_2AGPEAT120,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C12:0),0.717063937978682,0.0,0.0,3360.0,,Departs
+278,meta_R_FASC141ACP,,,,,,,,,,,,MSSA-enriched,Fatty acid biosynthesis (n-C14:1),0.71714105034042,0.0,0.0,3360.0,,Departs
+279,meta_R_MOBDabc,,,,,,,,,,,,MSSA-enriched,Molybdate transport via ABC system,0.71716672131285,0.0,0.0,3360.0,,Departs
+280,meta_R_CRNCDH,,,,,,,,,,,,MSSA-enriched,Carnityl-CoA dehydratse,0.717230134885997,0.0,0.0,3360.0,,Departs
+281,meta_R_NDPK10,,,,,,,,,,,,MSSA-enriched,Nucleoside-diphosphate kinase (ATP dIDP),0.717244274199539,0.0,0.0,3360.0,,Departs
+282,meta_R_PAPA160pp,,,,,,,,,,,,MSSA-enriched,"Phosphatidate phosphatase (periplasmic, n-C16:0)",0.717255136710383,0.0,0.0,3360.0,,Departs
+283,meta_R_BCT1_syn,,,,,,,,,,,,MSSA-enriched,Bicarbonate transport via ABC system (periplasm),0.71726009370138,0.0,0.0,3359.0,,Departs
+284,meta_R_2AGPE141tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:1) transporter via facilitated diffusion (periplasm),0.717303403587926,0.0,0.0,3360.0,,Departs
+285,meta_R_ADMDC,,,,,,,,,,,,MSSA-enriched,Adenosylmethionine decarboxylase,0.71730996349443,0.0,0.0,3360.0,,Departs
+286,meta_R_FORAMD,,,,,,,,,,,,MSSA-enriched,FORAMD,0.717321116728193,0.0,0.0,2289.0,,Departs
+287,meta_R_12DGR180tipp,,,,,,,,,,,,MSSA-enriched,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C18:0)",0.717381359606165,0.0,0.0,3360.0,,Departs
+288,meta_R_12DGR160tipp,,,,,,,,,,,,MSSA-enriched,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C16:0)",0.717446436802689,0.0,0.0,3360.0,,Departs
+289,meta_R_FACOAL141t2pp,,,,,,,,,,,,MSSA-enriched,Fatty-acid-CoA ligase (tetradecenoate transport via vectoral Co-A coupling),0.717483260821409,0.0,0.0,3360.0,,Departs
+290,meta_R_CMCMSAD,,,,,,,,,,,,MSSA-enriched,4 carboxy 2 hydroxymuconate 6 semialdehyde dehydrogenase,0.717514969824046,0.0,0.0,3360.0,,Departs
+291,meta_R_4OD2,,,,,,,,,,,,MSSA-enriched,4 oxalocrotonate decarboxylase p xylene ,0.717518368099559,0.0,0.0,3340.0,,Departs
+292,meta_R_DAGK141,,,,,,,,,,,,MSSA-enriched,Diacylglycerol kinase (n-C14:1),0.717555168904084,0.0,0.0,3360.0,,Departs
+293,meta_R_CRNabc,,,,,,,,,,,,MSSA-enriched,L-carnitine transport via ABC system,0.717557757979502,0.0,0.0,3360.0,,Departs
+294,meta_R_2HH24DDH,,,,,,,,,,,,MSSA-enriched,2hh24dd hydratase,0.717560348688497,0.0,0.0,3360.0,,Departs
+295,meta_R_2AGPGAT141,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-glycerol acyltransferase (n-C14:1),0.717577740320822,0.0,0.0,3360.0,,Departs
+296,meta_R_KARI_23dhmp_1,,,,,,,,,,,,MSSA-enriched,"Ketol-acid reductoisomerase, (R)-2,3-Dihydroxy-3-methylpentanoate forming",0.717592445666581,0.0,0.0,3359.0,,Departs
+297,meta_R_2AGPGAT160,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-glycerol acyltransferase (n-C16:0),0.717598545255473,0.0,0.0,3360.0,,Departs
+298,meta_R_PLIPA1G180pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylglycerol, n-C18:0) (periplasm)",0.717602886665218,0.0,0.0,3360.0,,Departs
+299,meta_R_DAGK120,,,,,,,,,,,,MSSA-enriched,Diacylglycerol kinase (n-C12:0),0.717626112236195,0.0,0.0,3360.0,,Departs
+300,meta_R_3HAD80,,,,,,,,,,,,MSSA-enriched,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C8:0),0.717634205629427,0.0,0.0,3359.0,,Departs
+301,meta_R_DAGK181,,,,,,,,,,,,MSSA-enriched,Diacylglycerol kinase (n-C18:1),0.717798532847048,0.0,0.0,3360.0,,Departs
+302,meta_R_CTBTabc,,,,,,,,,,,,MSSA-enriched,Crotonobetaine transport in via ABC system,0.717813291986179,0.0,0.0,3360.0,,Departs
+303,meta_R_DAGK161,,,,,,,,,,,,MSSA-enriched,Diacylglycerol kinase (n-C16:1),0.717842529350187,0.0,0.0,3360.0,,Departs
+304,meta_R_CRNCBCT,,,,,,,,,,,,MSSA-enriched,Crotonobetainyl-CoA: carnitine CoA transferase,0.717942527270702,0.0,0.0,3360.0,,Departs
+305,meta_R_GK2,,,,,,,,,,,,MSSA-enriched,Guanylate kinase  GMPdATP ,0.717967300944842,0.0,0.0,3358.0,,Departs
+306,meta_R_DAGK160,,,,,,,,,,,,MSSA-enriched,Diacylglycerol kinase (n-C16:0),0.718023829144149,0.0,0.0,3360.0,,Departs
+307,meta_R_PLIPA1E120pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylethanolamine, n-C12:0) (periplasm)",0.718029962990622,0.0,0.0,3360.0,,Departs
+308,meta_R_DHBD,,,,,,,,,,,,MSSA-enriched,"2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase",0.718040711837106,0.0,0.0,3360.0,,Departs
+309,meta_R_PAPA140pp,,,,,,,,,,,,MSSA-enriched,"Phosphatidate phosphatase (periplasmic, n-C14:0)",0.718042743586836,0.0,0.0,3360.0,,Departs
+310,meta_R_2AGPGAT140,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-glycerol acyltransferase (n-C14:0),0.718055406172597,0.0,0.0,3360.0,,Departs
+311,meta_R_S6PG,,,,,,,,,,,,MSSA-enriched,Salicin 6 phosphate glucohydrolase,0.718083579598343,0.0,0.0,3358.0,,Departs
+312,meta_R_FOAMtrpp,,,,,,,,,,,,MRSA-enriched,Formamide transport,0.71809276207098,0.0,0.0,1410.0,,Departs
+313,meta_R_2AGPGAT180,,,,,,,,,,,,MSSA-enriched,2-acyl-glycerophospho-glycerol acyltransferase (n-C18:0),0.718138415339079,0.0,0.0,3360.0,,Departs
+314,meta_R_2AGPG120tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoglycerol (n-C12:0) transporter via facilitated diffusion (periplasm),0.718153042634928,0.0,0.0,3360.0,,Departs
+315,meta_R_FACOAE141,,,,,,,,,,,,MSSA-enriched,Fatty-acid-CoA thioesterase (tetradecenoate),0.718160492434094,0.0,0.0,3360.0,,Departs
+316,meta_R_CPPPGO,,,,,,,,,,,,MSSA-enriched,Coproporphyrinogen oxidase (O2 required),0.718175684085319,0.0,0.0,3364.0,,Departs
+317,meta_R_GSEALD,,,,,,,,,,,,MSSA-enriched,GSEALD,0.718186870599203,0.0,0.0,3359.0,,Departs
+318,meta_R_3HBCOAHL,,,,,,,,,,,,MSSA-enriched,3-hydroxyisobutyryl-CoA hydrolase,0.718202229232023,0.0,0.0,3381.0,,Departs
+319,meta_R_SPMS,,,,,,,,,,,,MSSA-enriched,Spermidine synthase,0.718226051082102,0.0,0.0,3360.0,,Departs
+320,meta_R_PAPA180pp,,,,,,,,,,,,MSSA-enriched,"Phosphatidate phosphatase (periplasmic, n-C18:0)",0.718265546735812,0.0,0.0,3360.0,,Departs
+321,meta_R_MNL1P_Et,,,,,,,,,,,,MSSA-enriched,D-Mannitol 1-phosphate transport (transport mechanism unknown - evidence from biolog data),0.718288134761548,0.0,0.0,3212.0,,Departs
+322,meta_R_SFGTHi,,,,,,,,,,,,MSSA-enriched,S-Formylglutathione hydralase,0.718334845064773,0.0,0.0,3360.0,,Departs
+323,meta_R_DKGLCNR1,,,,,,,,,,,,MSSA-enriched,"2,5-diketo-D-gluconate reductase",0.718395215738389,0.0,0.0,3346.0,,Departs
+324,meta_R_FALDH2,,,,,,,,,,,,MSSA-enriched,Formaldehyde dehydrogenase,0.718503404253363,0.0,0.0,3360.0,,Departs
+325,meta_R_3HAACOAT80,,,,,,,,,,,,MSSA-enriched,3 Hydroxyacyl ACPCoA Transacylase,0.718587538206268,0.0,0.0,3359.0,,Departs
+326,meta_R_OPTCCL,,,,,,,,,,,,MSSA-enriched,5 carboxy 2 oxohept 3 enedioate decarboxylation,0.718594264335297,0.0,0.0,3360.0,,Departs
+327,meta_R_2HXMPt6,,,,,,,,,,,,MSSA-enriched,2  hydroxymethyl phenol transport inout via proton symport,0.718620457191381,0.0,0.0,3358.0,,Departs
+328,meta_R_ECOAH12,,,,,,,,,,,,MSSA-enriched,3-hydroxyacyl-CoA dehydratase (3-hydroxyisobutyryl-CoA) (mitochondria),0.718626639349245,0.0,0.0,3381.0,,Departs
+329,meta_R_FMNRy,,,,,,,,,,,,MSSA-enriched,FMN reductase  NADPH dependent ,0.71864753656431,0.0,0.0,3362.0,,Departs
+330,meta_R_SALCpts,,,,,,,,,,,,MSSA-enriched,Salicin transport via PEP:Pyr PTS,0.718731568950137,0.0,0.0,3358.0,,Departs
+331,meta_R_PUNP6,,,,,,,,,,,,MSSA-enriched,Purine-nucleoside phosphorylase (Deoxyinosine),0.718847167770251,0.0,0.0,3359.0,,Departs
+332,meta_R_12DGR181tipp,,,,,,,,,,,,MSSA-enriched,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C18:1)",0.718884702264815,0.0,0.0,3360.0,,Departs
+333,meta_R_DASYN140,,,,,,,,,,,,MSSA-enriched,CDP-diacylglycerol synthetase (n-C14:0),0.718916787122306,0.0,0.0,3360.0,,Departs
+334,meta_R_ACMUMptspp,,,,,,,,,,,,MSSA-enriched,N-acetylmuramate transport via PEP:Pyr PTS (periplasm),0.7189568175428,0.0,0.0,3358.0,,Departs
+335,meta_R_FALGTHLs,,,,,,,,,,,,MSSA-enriched,Formaldehyde glutathione ligase (spontaneous),0.718975795073027,0.0,0.0,3360.0,,Departs
+336,meta_R_FLVR,,,,,,,,,,,,MSSA-enriched,Flavin reductase,0.719005522350921,0.0,0.0,3358.0,,Departs
+337,meta_R_PLIPA1G140pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylglycerol, n-C14:0) (periplasm)",0.719006697643884,0.0,0.0,3360.0,,Departs
+338,meta_R_FLVRx,,,,,,,,,,,,MSSA-enriched,Flavin reductase (NAD),0.719016168923748,0.0,0.0,3359.0,,Departs
+339,meta_R_2AGPG160tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:0) transporter via facilitated diffusion (periplasm),0.71902447527532,0.0,0.0,3360.0,,Departs
+340,meta_R_2AGPG141tipp,,,,,,,,,,,,MSSA-enriched,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:1) transporter via facilitated diffusion (periplasm),0.71905393266013,0.0,0.0,3360.0,,Departs
+341,meta_R_UDCPPtexi,,,,,,,,,,,,MSSA-enriched,Undecaprenyl phosphate transport (external to cytoplasm),0.719072481843996,0.0,0.0,3359.0,,Departs
+342,meta_R_SALADC2,,,,,,,,,,,,MSSA-enriched,Sulfinoalanine decarboxylase,0.719087911972758,0.0,0.0,3359.0,,Departs
+343,meta_R_NMNTP,,,,,,,,,,,,MSSA-enriched,Nmntp,0.719174824242611,0.0,0.0,1491.0,,Departs
+344,meta_R_PLIPA1G181pp,,,,,,,,,,,,MSSA-enriched,"Phospholipase A1 (phosphatidylglycerol, n-C18:1) (periplasm)",0.719269772549531,0.0,0.0,3359.0,,Departs
+345,meta_R_EAR80y,,,,,,,,,,,,MSSA-enriched,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C8:0),0.719276982472125,0.0,0.0,3359.0,,Departs
+346,meta_R_ALAS,,,,,,,,,,,,MSSA-enriched,ALAS,0.719346871400547,0.0,0.0,3359.0,,Departs
+347,meta_R_THRA2,,,,,,,,,,,,MSSA-enriched,L-allo-Threonine Aldolase,0.719496311621055,0.0,0.0,3357.0,,Departs
+348,meta_R_DHEDAA,,,,,,,,,,,,MSSA-enriched,"2,4-dihydroxyhept-2-ene-1,7-dioic acid aldolase",0.719556565782024,0.0,0.0,3357.0,,Departs
+349,meta_R_KARI_1,,,,,,,,,,,,MSSA-enriched,Ketol-acid reductoisomerase,0.719580050644599,0.0,0.0,3359.0,,Departs
+350,meta_R_DDCAt2pp,,,,,,,,,,,,MSSA-enriched,Dodecanoate transport via proton symport,0.719775888275778,0.0,0.0,3359.0,,Departs
+351,meta_R_25DKGLCNt2rpp,,,,,,,,,,,,MSSA-enriched,2 5 diketo D gluconate transport via proton symport  reversible  periplasm ,0.71988064951218,0.0,0.0,3346.0,,Departs
+352,meta_R_DHFR2i,,,,,,,,,,,,MSSA-enriched,Dihydrofolate reductase (NAD+),0.720047825084367,0.0,0.0,3359.0,,Departs
+353,meta_R_OHEDH,,,,,,,,,,,,MSSA-enriched,"2-oxo-hept-3-ene-1,7-dioate hydratase",0.720289266298282,0.0,0.0,3357.0,,Departs
+354,meta_R_34DHPACDO,,,,,,,,,,,,MSSA-enriched,3 4 dihydroxyphenylacetate 2 3 dioxygenase,0.720305209654082,0.0,0.0,3356.0,,Departs
+355,meta_R_DH23t,,,,,,,,,,,,MSSA-enriched,DH23t,0.720528235332583,0.0,0.0,3358.0,,Departs
+356,meta_R_4HOXPACt2pp_1,,,,,,,,,,,,MSSA-enriched,4 hydroxyphenylacetate transport in via proton symport periplasm ,0.720843852109867,0.0,0.0,3356.0,,Departs
+357,meta_R_GALt2_3,,,,,,,,,,,,MSSA-enriched,GALt2_3,0.721356271576908,0.0,0.0,3354.0,,Departs
+358,meta_R_A6PAG2,,,,,,,,,,,,MSSA-enriched,A6PAG2,0.721458608985293,0.0,0.0,3354.0,,Departs
+359,meta_R_TSULR3e,,,,,,,,,,,,MRSA-enriched,Thiosulfate Reductase,0.722060360034582,0.0,0.0,1582.0,,Departs
+360,meta_R_HYPOE,,,,,,,,,,,,MSSA-enriched,Hypothetical enyme,0.722077037835346,0.0,0.0,3555.0,,Departs
+361,meta_R_GTHRDabc2pp,,,,,,,,,,,,MSSA-enriched,Glutathione export via ABC system (cytoplasm to periplasm),0.722584913666046,0.0,0.0,3617.0,,Departs
+362,meta_R_MI1PP_1,,,,,,,,,,,,MSSA-enriched,Myo-inositol 1-phosphatase,0.722757374633025,0.0,0.0,3368.0,,Departs
+363,meta_R_MI3PS,,,,,,,,,,,,MSSA-enriched,1D-myo-inositol-3-phosphate lyase (isomerizing),0.723821483227407,0.0,0.0,3365.0,,Departs
+364,meta_R_LALGP,,,,,,,,,,,,MSSA-enriched,L-alanyl-gamma-L-glutamate peptidase,0.724164788301298,0.0,0.0,3362.0,,Departs
+365,meta_R_DSERt2pp,,,,,,,,,,,,MSSA-enriched,D-serine transport in via proton symport (periplasm),0.724429340265282,0.0,0.0,3387.0,,Departs
+366,meta_R_MI3PP_1,,,,,,,,,,,,MSSA-enriched,Myo-inositol 3-phosphatase,0.724680351833794,0.0,0.0,3365.0,,Departs
+367,meta_R_BZt,,,,,,,,,,,,MRSA-enriched,Benzoate transport (diffusion),0.724807853807531,0.0,0.0,502.0,,Departs
+368,meta_R_NACODA,,,,,,,,,,,,MSSA-enriched,N-acetylornithine deacetylase,0.725461753760143,0.0,0.0,3315.0,,Departs
+369,meta_R_PPRGL,,,,,,,,,,,,MSSA-enriched,Phosphoribosylamine---glycine ligase,0.726219990841331,0.0,0.0,3366.0,,Departs
+370,meta_R_CD2t4pp,,,,,,,,,,,,MSSA-enriched,Cadmium (Cd+2) transport out via proton antiport (periplasm),0.727114377865739,0.0,0.0,3408.0,,Departs
+371,meta_R_PYROX_1,,,,,,,,,,,,MRSA-enriched,Pyruvate oxidase,0.727816209112155,0.0,0.0,29.0,,Departs
+372,meta_R_NADPHHS,,,,,,,,,,,,MRSA-enriched,NADPH hydratase,0.729073510847454,0.0,0.0,295.0,,Departs
+373,meta_R_FAS100,,,,,,,,,,,,MRSA-enriched,Fatty acid synthase  n C100 ,0.730627340794689,0.0,0.0,844.0,,Departs
+374,meta_R_UGLT,,,,,,,,,,,,MRSA-enriched,UDPglucose--hexose-1-phosphate uridylyltransferase,0.730781365974874,0.0,0.0,89.0,,Departs
+375,meta_R_ECOAH4,,,,,,,,,,,,MRSA-enriched,3-hydroxyacyl-CoA dehydratase (3-hydroxydecanoyl-CoA),0.731117845363432,0.0,0.0,892.0,,Departs
+376,meta_R_St,,,,,,,,,,,,MRSA-enriched,Sulfur diffusion,0.731332991352179,0.0,0.0,335.0,,Departs
+377,meta_R_MCTP1Bpp,,,,,,,,,,,,MSSA-enriched,Murein crosslinking transpeptidase 1B:(A2pm->A2pm) (periplasm),0.731607417672291,0.0,0.0,3378.0,,Departs
+378,meta_R_AACPS9,,,,,,,,,,,,MRSA-enriched,Acyl-[acyl-carrier-protein] synthetase  (n-C8:0),0.731767912152072,0.0,0.0,229.0,,Departs
+379,meta_R_PUNP2,,,,,,,,,,,,MSSA-enriched,Purine-nucleoside phosphorylase (Deoxyadenosine),0.732406383900287,0.0,0.0,205.0,,Departs
+380,meta_R_FE3DCITCH,,,,,,,,,,,,MRSA-enriched,Ferric dicitrate chelation,0.73292296978896,0.0,0.0,294.0,,Departs
+381,meta_R_HISt2rpp,,,,,,,,,,,,MSSA-enriched,L-histidine reversible transport via proton symport (periplasm),0.732984249948315,0.0,0.0,3329.0,,Departs
+382,meta_R_RHCYS,,,,,,,,,,,,MSSA-enriched,5 deoxyribos 5 ylhomocysteinase,0.735053883007974,0.0,0.0,1126.0,,Departs
+383,meta_R_MCTP1App,,,,,,,,,,,,MSSA-enriched,Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm),0.735361153140183,0.0,0.0,3368.0,,Departs
+384,meta_R_NMNP,,,,,,,,,,,,MRSA-enriched,NMN permease,0.735694393307156,0.0,0.0,1868.0,,Departs
+385,meta_R_AGM3PApp,,,,,,,,,,,,MSSA-enriched,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide amidase (periplasm),0.73570112036839,0.0,0.0,3381.0,,Departs
+386,meta_R_AALDCDLsi,,,,,,,,,,,,MRSA-enriched,Aminoacetaldehyde CO2 ligase  spontaneous reaction ,0.736158420414618,0.0,0.0,323.0,,Departs
+387,meta_R_SBP,,,,,,,,,,,,MSSA-enriched,Sedoheptulose-bisphosphatase,0.737088505715907,0.0,0.0,3363.0,,Departs
+388,meta_R_HACOADr,,,,,,,,,,,,MSSA-enriched,3 hydroxyacyl CoA dehydrogenase,0.738085158744465,0.0,0.0,3402.0,,Departs
+389,meta_R_ASO4t,,,,,,,,,,,,MSSA-enriched,Arsenate transporter ,0.738183703732693,0.0,0.0,3492.0,,Departs
+390,meta_R_MMSDHir,,,,,,,,,,,,MSSA-enriched,Methylmalonate semialdehyde dehydrogenase  acylating ,0.738233965103248,0.0,0.0,3402.0,,Departs
+391,meta_R_FE3HOXtonex,,,,,,,,,,,,MSSA-enriched,Fe(III)hydroxamine transport via ton system (extracellular),0.74209761500626,0.0,0.0,365.0,,Departs
+392,meta_R_ACOAD4f,,,,,,,,,,,,MRSA-enriched,Acyl-CoA dehydrogenase (decanoyl-CoA),0.742386381588135,0.0,0.0,582.0,,Departs
+393,meta_R_CELLS,,,,,,,,,,,,MRSA-enriched,Cellulose synthase  UDP forming ,0.742452922027702,0.0,0.0,231.0,,Departs
+394,meta_R_BALAt2pp,,,,,,,,,,,,MSSA-enriched,Beta-alanine transport in via proton symport (periplasm),0.742536386771914,0.0,0.0,3392.0,,Departs
+395,meta_R_FE3HOXR3,,,,,,,,,,,,MSSA-enriched,Fe(III)hydroxamate reductase,0.742664435422531,0.0,0.0,365.0,,Departs
+396,meta_R_NADHHS,,,,,,,,,,,,MRSA-enriched,NADH hydratase,0.742750903488751,0.0,0.0,293.0,,Departs
+397,meta_R_ASO4rt2rpp,,,,,,,,,,,,MSSA-enriched,Arsenate reversible transport via symport (periplasm),0.742802725699468,0.0,0.0,3526.0,,Departs
+398,meta_R_AGM4PApp,,,,,,,,,,,,MSSA-enriched,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide amidase (periplasm),0.74422990693157,0.0,0.0,3353.0,,Departs
+399,meta_R_NMNDA,,,,,,,,,,,,MSSA-enriched,Nicotinamide-nucleotide amidase,0.74426465752994,0.0,0.0,3340.0,,Departs
+400,meta_R_NI2t4pp,,,,,,,,,,,,MSSA-enriched,Nickel transport out via antiport (periplasm),0.745469985121449,0.0,0.0,3497.0,,Departs
+401,meta_R_ICDHyr,,,,,,,,,,,,MSSA-enriched,Isocitrate dehydrogenase (NADP),0.746219187738744,0.0,0.0,548.0,,Departs
+402,meta_R_MPTG,,,,,,,,,,,,MSSA-enriched,Murein polymerizing transglycosylase,0.746959729447322,0.0,0.0,3390.0,,Departs
+403,meta_R_HACD1_1,,,,,,,,,,,,MRSA-enriched,3 hydroxyacyl CoA dehydrogenase  acetoacetyl CoA ,0.747470170674753,0.0,0.0,355.0,,Departs
+404,meta_R_TETDHpp2,,,,,,,,,,,,MRSA-enriched,Tetrathionate Dehydrogenase Demethylmenaquinol 8 periplasm ,0.747619548283171,0.0,0.0,574.0,,Departs
+405,meta_R_TTDCAt2pp,,,,,,,,,,,,MSSA-enriched,Tetradecanoate transport via proton symport,0.750117561720743,0.0,0.0,2920.0,,Departs
+406,meta_R_ACNAMt2,,,,,,,,,,,,MSSA-enriched,N-acetylneuraminate proton symport,0.750863829259875,0.0,0.0,3366.0,,Departs
+407,meta_R_METOX2s,,,,,,,,,,,,MRSA-enriched,Methionine oxidation 2 (spontaneous),0.751080075198907,0.0,0.0,294.0,,Departs
+408,meta_R_FA141ACPHi,,,,,,,,,,,,MSSA-enriched,Fatty-acyl-ACP hydrolase,0.75211822137093,0.0,0.0,1076.0,,Departs
+409,meta_R_IBTMr,,,,,,,,,,,,MRSA-enriched,Isobutyryl-CoA mutase,0.752477467206328,0.0,0.0,263.0,,Departs
+410,meta_R_ASR,,,,,,,,,,,,MSSA-enriched,Arsenate reductase,0.752479378202934,0.0,0.0,3467.0,,Departs
+411,meta_R_OP4ENH,,,,,,,,,,,,MSSA-enriched,2-oxopent-4-enoate hydratase,0.753418234000749,0.0,0.0,3517.0,,Departs
+412,meta_R_FACOAL80,,,,,,,,,,,,MSSA-enriched,Fatty-acid--CoA ligase (octanoate),0.753556931355005,0.0,0.0,2519.0,,Departs
+413,meta_R_MMSAD2,,,,,,,,,,,,MSSA-enriched,Methylmalonate-semialdehyde dehydrogenase (propanol),0.75383923743839,0.0,0.0,3031.0,,Departs
+414,meta_R_HOPNTAL,,,,,,,,,,,,MSSA-enriched,4-hydroxy-2-oxopentanoate aldolase,0.754210560814066,0.0,0.0,3517.0,,Departs
+415,meta_R_CO23OC,,,,,,,,,,,,MSSA-enriched,Catechol oxygen 2 3-oxidoreductasedecyclizing ,0.754412214007493,0.0,0.0,3517.0,,Departs
+416,meta_R_PSUDS,,,,,,,,,,,,MSSA-enriched,Pseudouridylate synthase,0.75599732472478,0.0,0.0,3537.0,,Departs
+417,meta_R_YUMPS,,,,,,,,,,,,MSSA-enriched,YUMP synthetase,0.757547156440239,0.0,0.0,3537.0,,Departs
+418,meta_R_FACOAE100,,,,,,,,,,,,MSSA-enriched,Fatty-acid-CoA thioesterase (decanoate),0.759925855882713,0.0,0.0,2497.0,,Departs
+419,meta_R_RAFGH,,,,,,,,,,,,MRSA-enriched,Raffinose galactohydrolase,0.760847869669735,0.0,0.0,238.0,,Departs
+420,meta_R_CAt6,,,,,,,,,,,,MSSA-enriched,CAt6,0.761664920026905,0.0,0.0,2690.0,,Departs
+421,meta_R_ACNPLYS,,,,,,,,,,,,MRSA-enriched,N-Acetylneuraminate pyruvate-lyase,0.763804528940074,0.0,0.0,278.0,,Departs
+422,meta_R_CELLex,,,,,,,,,,,,MRSA-enriched,Cellulose export system,0.764188942935108,0.0,0.0,222.0,,Departs
+423,meta_R_4HOXPACMON,,,,,,,,,,,,MSSA-enriched,4 hydroxyphenylacetate 3 monooxygenase nadh,0.768997749044364,0.0,0.0,1573.0,,Departs
+424,meta_R_ACMANAt2,,,,,,,,,,,,MSSA-enriched,N acetyl D mannosamine proton symport,0.770804166570222,0.0,0.0,2300.0,,Departs
+425,meta_R_AHSERL2,,,,,,,,,,,,MSSA-enriched,O acetylhomoserine  thiol  lyase,0.771624772219142,0.0,0.0,126.0,,Departs
+426,meta_R_TRPt2rpp,,,,,,,,,,,,MSSA-enriched,L-tryptophan reversible transport via proton symport (periplasm),0.773079666648899,0.0,0.0,3405.0,,Departs
+427,meta_R_FBACS,,,,,,,,,,,,MSSA-enriched,Ferribactin synthase  P putida specific ,0.774243231933661,0.0,0.0,1032.0,,Departs
+428,meta_R_ABUTt2r,,,,,,,,,,,,MRSA-enriched,4 aminobutyrate reversible transport in via proton symport,0.774363227285019,0.0,0.0,710.0,,Departs
+429,meta_R_ZN2t4pp,,,,,,,,,,,,MSSA-enriched,Zinc transport out via antiport (periplasm),0.774566339599393,0.0,0.0,3505.0,,Departs
+430,meta_R_ASP3H,,,,,,,,,,,,MSSA-enriched,L Aspartate 3 hydroxylase,0.774824030938622,0.0,0.0,1032.0,,Departs
+431,meta_R_PYOVDM1,,,,,,,,,,,,MSSA-enriched,Pyoverdine maduration I,0.77569501985207,0.0,0.0,1032.0,,Departs
+432,meta_R_PYOVDM2,,,,,,,,,,,,MSSA-enriched,Pyoverdine maduration 2,0.775926179343787,0.0,0.0,1032.0,,Departs
+433,meta_R_DABAAT2,,,,,,,,,,,,MSSA-enriched,DABA aminotransferase,0.775945294449208,0.0,0.0,1032.0,,Departs
+434,meta_R_ORN5O,,,,,,,,,,,,MSSA-enriched,L ornithine 5 monooxygenase,0.776021753741004,0.0,0.0,1032.0,,Departs
+435,meta_R_ARNO,,,,,,,,,,,,MSSA-enriched,ARNO,0.776140844266544,0.0,0.0,1096.0,,Departs
+436,meta_R_MTI,,,,,,,,,,,,MSSA-enriched,Maltose trehalose isomerase,0.776986522337423,0.0,0.0,529.0,,Departs
+437,meta_R_ALCD2x,,,,,,,,,,,,MSSA-enriched,Alcohol dehydrogenase (ethanol),0.778016415400768,0.0,0.0,967.0,,Departs
+438,meta_R_COBALTt4pp,,,,,,,,,,,,MSSA-enriched,Cobalt transport out via proton antiporter (periplasm),0.778361351494339,0.0,0.0,3495.0,,Departs
+439,meta_R_MSADC,,,,,,,,,,,,MRSA-enriched,MSADC,0.779380452160082,0.0,0.0,570.0,,Departs
+440,meta_R_INSCR,,,,,,,,,,,,MSSA-enriched,Inositol catabolic reactions  lumped ,0.782443334139581,0.0,0.0,2328.0,,Departs
+441,meta_R_GLGC,,,,,,,,,,,,MSSA-enriched,Glucose-1-phosphate adenylyltransferase,0.782608433749251,0.0,0.0,3538.0,,Departs
+442,meta_R_MLTG2,,,,,,,,,,,,MRSA-enriched,Maltodextrin glucosidase (maltotetraose),0.783145278591495,0.0,0.0,3167.0,,Departs
+443,meta_R_ADPGLC,,,,,,,,,,,,MSSA-enriched,ADPglucose diphosphatase,0.783159385838692,0.0,0.0,3538.0,,Departs
+444,meta_R_MECDPDH_syn,,,,,,,,,,,,MSSA-enriched,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase",0.787172258845811,0.0,0.0,1248.0,,Departs
+445,meta_R_ECOAH1_1,,,,,,,,,,,,MRSA-enriched,3 hydroxyacyl CoA dehydratase  3 hydroxybutanoyl CoA ,0.788932368125501,0.0,0.0,291.0,,Departs
+446,meta_R_CA2abc,,,,,,,,,,,,MRSA-enriched,Calcium transport via ABC system,0.789383741872311,0.0,0.0,775.0,,Departs
+447,meta_R_GalMr_2,,,,,,,,,,,,MSSA-enriched,GalMr_2,0.79179174365626,0.0,0.0,1845.0,,Departs
+448,meta_R_GLCAt2,,,,,,,,,,,,MRSA-enriched,GLCAt2,0.797543727131047,0.0,0.0,1819.0,,Departs
+449,meta_R_TYRt2rpp,,,,,,,,,,,,MSSA-enriched,L-tyrosine reversible transport via proton symport (periplasm),0.804729925211486,0.0,0.0,3418.0,,Departs
+450,meta_R_MLTG3,,,,,,,,,,,,MSSA-enriched,Maltodextrin glucosidase (maltopentaose),0.806376768307754,0.0,0.0,1566.0,,Departs
+451,meta_R_MNabc_1,,,,,,,,,,,,MSSA-enriched,Manganese Mn2 transport via ABC system periplasm ,0.807217825458575,0.0,0.0,133.0,,Departs
+452,meta_R_COCO2,,,,,,,,,,,,MRSA-enriched,MNXR26399,0.809192847182185,0.0,0.0,84.0,,Departs
+453,meta_R_MLTP1,,,,,,,,,,,,MRSA-enriched,Maltodextrin phosphorylase (maltopentaose),0.809815689990186,0.0,0.0,1512.0,,Departs
+454,meta_R_BZALt,,,,,,,,,,,,MRSA-enriched,Benzaldehyde transport,0.810830854892816,0.0,0.0,21.0,,Departs
+455,meta_R_AROH,,,,,,,,,,,,MRSA-enriched,L-Arogenate hydro-lyase,0.812031571980957,0.0,0.0,1199.0,,Departs
+456,meta_R_INOSTO,,,,,,,,,,,,MRSA-enriched,Myo-Inositol:oxygen oxidoreductase,0.812328698673026,0.0,0.0,2715.0,,Departs
+457,meta_R_BZDH,,,,,,,,,,,,MRSA-enriched,Benzaldehyde dehydrogenase,0.813370195099996,0.0,0.0,21.0,,Departs
+458,meta_R_H2CO3D2,,,,,,,,,,,,MRSA-enriched,Carboxylic acid dissociation,0.814610455673548,0.0,0.0,141.0,,Departs
+459,meta_R_GLCRt1,,,,,,,,,,,,MSSA-enriched,Transport by Glut-5 Transporter into Extracellular Space,0.814849237331686,0.0,0.0,1008.0,,Departs
+460,meta_R_GLCURDH,,,,,,,,,,,,MSSA-enriched,Glucoronate dehydrogenase,0.81485814409806,0.0,0.0,1009.0,,Departs
+461,meta_R_PHEt2rpp,,,,,,,,,,,,MSSA-enriched,L-phenylalanine reversible transport via proton symport (periplasm),0.816056284145734,0.0,0.0,3440.0,,Departs
+462,meta_R_KGD2,,,,,,,,,,,,MSSA-enriched,MNXR84838,0.81753078695481,0.0,0.0,3610.0,,Departs
+463,meta_R_ACNML,,,,,,,,,,,,MSSA-enriched,N-Acetylneuraminate lyase,0.818244519489744,0.0,0.0,3643.0,,Departs
+464,meta_R_ICITt10,,,,,,,,,,,,MSSA-enriched,Isocitrate transport in via Mg complex,0.81993653553828,0.0,0.0,262.0,,Departs
+465,meta_R_FA80ACPHi,,,,,,,,,,,,MSSA-enriched,Fatty-acyl-ACP hydrolase,0.820459973379021,0.0,0.0,3588.0,,Departs
+466,meta_R_AHSERL,,,,,,,,,,,,MSSA-enriched,O acetylhomoserine  thiol  lyase,0.823785018644127,0.0,0.0,3569.0,,Departs
+467,meta_R_MOTS3,,,,,,,,,,,,MSSA-enriched,Maltooligosyltrehalose synthase (maltohexaose),0.836073188462876,0.0,0.0,252.0,,Departs
+468,meta_R_MOTH3,,,,,,,,,,,,MSSA-enriched,Maltooligosyltrehalose trehalohydrolase (maltotetraosyltrehalose),0.836089981968921,0.0,0.0,252.0,,Departs
+469,meta_R_TREP,,,,,,,,,,,,MSSA-enriched,TREP,0.839537134279551,0.0,0.0,48.0,,Departs
+470,meta_R_MLTP2,,,,,,,,,,,,MRSA-enriched,Maltodextrin phosphorylase (maltohexaose),0.845453528397184,0.0,0.0,2549.0,,Departs
+471,meta_R_AABTN,,,,,,,,,,,,MSSA-enriched,4 acetamidobutyrate deacetylase,0.856316701020733,0.0,0.0,219.0,,Departs
+472,meta_R_PTRCAT1,,,,,,,,,,,,MSSA-enriched,Putrescine acetyltransferase,0.856907550713856,0.0,0.0,219.0,,Departs
+473,meta_R_APRTO2,,,,,,,,,,,,MSSA-enriched,N acetylputrescine oxygen oxireductase  deaminating ,0.857002375132044,0.0,0.0,219.0,,Departs
+474,meta_R_NABTNO,,,,,,,,,,,,MSSA-enriched,N4 AcetylaminobutanalNAD oxidoreductase,0.857007540277515,0.0,0.0,219.0,,Departs
+475,meta_R_FEENTERexs,,,,,,,,,,,,MRSA-enriched,Enterobactin Fe(III) binding (spontaneous),0.867566956925838,0.005,0.0,19.0,,Departs
+476,meta_R_ADK1,,,,,,,,,,,,MSSA-enriched,Adenylate kinase,0.927298707581542,0.462,0.251,3698.0,,Brownian-compatible
+477,meta_R_3HPTNCOAR,,,,,,,,,,,,MSSA-enriched,3R 3 Hydroxypentanoyl CoA reductase,,,,,,untestable
+478,meta_R_5DGLCNR,,,,,,,,,,,,MRSA-enriched,5-dehydro-D-gluconate reductase,,,,,,untestable
+479,meta_R_ACNAMt2pp,,,,,,,,,,,,MRSA-enriched,N-acetylneuraminate proton symport (periplasm),,,,,,untestable
+480,meta_R_FDMO5_1,,,,,,,,,,,,MRSA-enriched,FMN dependent monooxygenase  sulfoacetate ,,,,,,untestable
+481,meta_R_G3PD7,,,,,,,,,,,,MRSA-enriched,Glycerol-3-phosphate dehydrogenase (demethylmenaquinone-8),,,,,,untestable
+482,meta_R_ICL,,,,,,,,,,,,MRSA-enriched,Isocitrate lyase,,,,,,untestable
+483,meta_R_INOSTt4pp,,,,,,,,,,,,MRSA-enriched,Na+/myo-inositol symporter (periplasm),,,,,,untestable
+484,meta_R_KAT33,,,,,,,,,,,,MSSA-enriched,3 Oxopentanoyl CoA thiolase,,,,,,untestable
+485,meta_R_PUNP5,,,,,,,,,,,,MSSA-enriched,Purine-nucleoside phosphorylase (Inosine),,,,,,untestable
+486,meta_R_SULAabc,,,,,,,,,,,,MRSA-enriched,Sulfoacetate transport via ABC system,,,,,,untestable

@@ -1,0 +1,8 @@
+analysis,result,detail
+BUSTED episodic positive selection,p=0.0005393,LRT=13.6643
+GARD recombination,no breakpoints,baseline AICc 7539.58
+FEL negative p<=0.1,3 sites,"codons 25, 156, 186"
+FEL negative p<=0.05,0 sites,0 positive sites
+MEME episodic p<=0.1,1 site,codon 279; p=0.0345
+FEL/MEME/BUSTED alignment,279 codons,"99 sequences, 49 distinct, 10 parsimony-informative sites"
+GARD alignment,"2,009 nt",82 variable sites

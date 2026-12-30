@@ -1,0 +1,30 @@
+panel,title,image,script
+Figure 1A,Figure 1A_Study design and genomic data integration,Panels/Figure 1A_Study design and genomic data integration.png,Scripts/panels/Figure 1A_Study design and genomic data integration.py
+Figure 1B,Figure 1B_Integrated mechanistic model of MRSA–MSSA metabolic divergence (hypothesis),Panels/Figure 1B_Integrated mechanistic model of MRSA–MSSA metabolic divergence (hypothesis).png,Scripts/panels/Figure 1B_Integrated mechanistic model of MRSA–MSSA metabolic divergence (hypothesis).py
+Figure 2A,Figure 2A_Reaction divergence after CC adjustment,Panels/Figure 2A_Reaction divergence after CC adjustment.png,Scripts/panels/Figure 2A_Reaction divergence after CC adjustment.py
+Figure 2B,Figure 2B_Functional classes of CC-adjusted reactions,Panels/Figure 2B_Functional classes of CC-adjusted reactions.png,Scripts/panels/Figure 2B_Functional classes of CC-adjusted reactions.py
+Figure 2B1,Figure 2B1_Functional class counts,Panels/Figure 2B1_Functional class counts.png,Scripts/panels/Figure 2B1_Functional class counts.py
+Figure 2B2,Figure 2B2_Proportion significant (tested background),Panels/Figure 2B2_Proportion significant (tested background).png,Scripts/panels/Figure 2B2_Proportion significant (tested background).py
+Figure 2C,Figure 2C_Within-CC MRSA–MSSA differences,Panels/Figure 2C_Within-CC MRSA–MSSA differences.png,Scripts/panels/Figure 2C_Within-CC MRSA–MSSA differences.py
+Figure 2D,Figure 2D_Reaction repertoire size,Panels/Figure 2D_Reaction repertoire size.png,Scripts/panels/Figure 2D_Reaction repertoire size.py
+Figure 2E,Figure 2E_Predicted growth capacity (in silico),Panels/Figure 2E_Predicted growth capacity (in silico).png,Scripts/panels/Figure 2E_Predicted growth capacity (in silico).py
+Figure 2F,Figure 2F_Lineage adjustment reshapes the reaction signal,Panels/Figure 2F_Lineage adjustment reshapes the reaction signal.png,Scripts/panels/Figure 2F_Lineage adjustment reshapes the reaction signal.py
+Figure 3A,Figure 3A_Acquired AMR determinant prevalence in MRSA and MSSA,Panels/Figure 3A_Acquired AMR determinant prevalence in MRSA and MSSA.png,Scripts/panels/Figure 3A_Acquired AMR determinant prevalence in MRSA and MSSA.py
+Figure 3B,Figure 3B_AMR-associated gene prevalence by antimicrobial class,Panels/Figure 3B_AMR-associated gene prevalence by antimicrobial class.png,Scripts/panels/Figure 3B_AMR-associated gene prevalence by antimicrobial class.py
+Figure 3C,Figure 3C_SCCmec type distribution across major clonal complexes,Panels/Figure 3C_SCCmec type distribution across major clonal complexes.png,Scripts/panels/Figure 3C_SCCmec type distribution across major clonal complexes.py
+Figure 3D,Figure 3D_AMR profiles and SCCmec composition,Panels/Figure 3D_AMR profiles and SCCmec composition.png,Scripts/panels/Figure 3D_AMR profiles and SCCmec composition.py
+Figure 3D1,Figure 3D1_Profile size,Panels/Figure 3D1_Profile size.png,Scripts/panels/Figure 3D1_Profile size.py
+Figure 3D2,Figure 3D2_MRSA–MSSA,Panels/Figure 3D2_MRSA–MSSA.png,Scripts/panels/Figure 3D2_MRSA–MSSA.py
+Figure 3D3,Figure 3D3_AMR genes,Panels/Figure 3D3_AMR genes.png,Scripts/panels/Figure 3D3_AMR genes.py
+Figure 3D4,Figure 3D4_SCCmec composition,Panels/Figure 3D4_SCCmec composition.png,Scripts/panels/Figure 3D4_SCCmec composition.py
+Figure 4A,Figure 4A_Phylogenetic signal of AMR genes,Panels/Figure 4A_Phylogenetic signal of AMR genes.png,Scripts/panels/Figure 4A_Phylogenetic signal of AMR genes.py
+Figure 4B,Figure 4B_Phylogenetic signal of differential metabolic reactions,Panels/Figure 4B_Phylogenetic signal of differential metabolic reactions.png,Scripts/panels/Figure 4B_Phylogenetic signal of differential metabolic reactions.py
+Figure 4C,"Figure 4C_Core-genome phylogeny annotated with selected traits (n = 3,699 genomes)","Panels/Figure 4C_Core-genome phylogeny annotated with selected traits (n = 3,699 genomes).png","Scripts/panels/Figure 4C_Core-genome phylogeny annotated with selected traits (n = 3,699 genomes).py"
+Figure 5A,Figure 5A_Clonal-complex distribution,Panels/Figure 5A_Clonal-complex distribution.png,Scripts/panels/Figure 5A_Clonal-complex distribution.py
+Figure 5B,Figure 5B_MLST sequence-type distribution,Panels/Figure 5B_MLST sequence-type distribution.png,Scripts/panels/Figure 5B_MLST sequence-type distribution.py
+Figure 5C,Figure 5C_spa-type distribution,Panels/Figure 5C_spa-type distribution.png,Scripts/panels/Figure 5C_spa-type distribution.py
+Figure 5D,"Figure 5D_Population-typing coverage (n=3,699)","Panels/Figure 5D_Population-typing coverage (n=3,699).png","Scripts/panels/Figure 5D_Population-typing coverage (n=3,699).py"
+Figure 5E,"Figure 5E_Study-collection geography (n=3,369 with country)","Panels/Figure 5E_Study-collection geography (n=3,369 with country).png","Scripts/panels/Figure 5E_Study-collection geography (n=3,369 with country).py"
+Figure 5F,Figure 5F_Top 15 countries,Panels/Figure 5F_Top 15 countries.png,Scripts/panels/Figure 5F_Top 15 countries.py
+Figure 5G,"Figure 5G_Annual collection by host (n=3,321 with year)","Panels/Figure 5G_Annual collection by host (n=3,321 with year).png","Scripts/panels/Figure 5G_Annual collection by host (n=3,321 with year).py"
+Figure 5H,"Figure 5H_Host distribution (n=3,699)","Panels/Figure 5H_Host distribution (n=3,699).png","Scripts/panels/Figure 5H_Host distribution (n=3,699).py"

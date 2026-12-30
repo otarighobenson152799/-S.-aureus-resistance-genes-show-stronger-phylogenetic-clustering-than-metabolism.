@@ -1,0 +1,2 @@
+variable,MRSA_median,MSSA_median,median_diff,median_diff_ci_low,median_diff_ci_high,mean_diff,mean_diff_ci_low,mean_diff_ci_high,cliffs_delta,CC_adjusted_MRSA_minus_MSSA,CC_adjusted_ci_low,CC_adjusted_ci_high,CC_adjusted_p
+n_reactions,1626.0,1621.0,5.0,3.0,6.0,-18.660672454384894,-26.366675596093714,-10.954669312676074,0.055709535020600276,-17.337470248535833,-27.059259093694592,-7.615681403377076,0.00047768793883098785

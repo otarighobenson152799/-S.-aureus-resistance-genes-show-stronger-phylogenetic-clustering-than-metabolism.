@@ -1,0 +1,505 @@
+accession,contig,start,end,strand,locus_tag,gene,product,rel_start_kb,rel_end_kb
+GCF_039622675.1,contig_1,34728,35579,-,GOEFEG_00028,blaZ,"<bound method Series.prod of genome                        GCF_039622675.1_ASM3962267v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        34728
+end                                                          35579
+strand                                                           -
+locus_tag                                             GOEFEG_00028
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_039622675.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 68987, dtype: object>",-0.945,-0.094
+GCF_039622675.1,contig_1,35673,37670,-,GOEFEG_00029,mecC,"<bound method Series.prod of genome                        GCF_039622675.1_ASM3962267v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35673
+end                                                          37670
+strand                                                           -
+locus_tag                                             GOEFEG_00029
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_039622675.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 68988, dtype: object>",0.0,1.997
+GCF_039622675.1,contig_1,39522,39896,+,GOEFEG_00031,mecI,"<bound method Series.prod of genome                      GCF_039622675.1_ASM3962267v1_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      39522
+end                                                        39896
+strand                                                         +
+locus_tag                                           GOEFEG_00031
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_039622675.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 68989, dtype: object>",3.849,4.223
+GCF_039622675.1,contig_1,42480,42986,-,GOEFEG_00037,,"<bound method Series.prod of genome           GCF_039622675.1_ASM3962267v1_genomic
+contig                                       contig_1
+feature_type                                      CDS
+start                                           42480
+end                                             42986
+strand                                              -
+locus_tag                                GOEFEG_00037
+gene                                              NaN
+product                                   Transposase
+matched_terms                             transposase
+acc                                   GCF_039622675.1
+rel_start                                       6.807
+rel_end                                         7.313
+Name: 68990, dtype: object>",6.807,7.313
+GCF_039622745.1,contig_1,34658,35509,-,BJBLNB_00028,blaZ,"<bound method Series.prod of genome                        GCF_039622745.1_ASM3962274v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        34658
+end                                                          35509
+strand                                                           -
+locus_tag                                             BJBLNB_00028
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_039622745.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 69003, dtype: object>",-0.945,-0.094
+GCF_039622745.1,contig_1,35603,37600,-,BJBLNB_00029,mecC,"<bound method Series.prod of genome                        GCF_039622745.1_ASM3962274v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35603
+end                                                          37600
+strand                                                           -
+locus_tag                                             BJBLNB_00029
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_039622745.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 69004, dtype: object>",0.0,1.997
+GCF_039622745.1,contig_1,39452,39826,+,BJBLNB_00031,mecI,"<bound method Series.prod of genome                      GCF_039622745.1_ASM3962274v1_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      39452
+end                                                        39826
+strand                                                         +
+locus_tag                                           BJBLNB_00031
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_039622745.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 69005, dtype: object>",3.849,4.223
+GCF_039622745.1,contig_1,42410,42916,-,BJBLNB_00037,,"<bound method Series.prod of genome           GCF_039622745.1_ASM3962274v1_genomic
+contig                                       contig_1
+feature_type                                      CDS
+start                                           42410
+end                                             42916
+strand                                              -
+locus_tag                                BJBLNB_00037
+gene                                              NaN
+product                                   Transposase
+matched_terms                             transposase
+acc                                   GCF_039622745.1
+rel_start                                       6.807
+rel_end                                         7.313
+Name: 69006, dtype: object>",6.807,7.313
+GCF_965641745.1,contig_1,34212,35063,-,HHJIHM_00028,blaZ,"<bound method Series.prod of genome                            GCF_965641745.1_GPT24-03_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        34212
+end                                                          35063
+strand                                                           -
+locus_tag                                             HHJIHM_00028
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_965641745.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 96377, dtype: object>",-0.945,-0.094
+GCF_965641745.1,contig_1,35157,37154,-,HHJIHM_00029,mecC,"<bound method Series.prod of genome                            GCF_965641745.1_GPT24-03_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35157
+end                                                          37154
+strand                                                           -
+locus_tag                                             HHJIHM_00029
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_965641745.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 96378, dtype: object>",0.0,1.997
+GCF_965641745.1,contig_1,39006,39380,+,HHJIHM_00031,mecI,"<bound method Series.prod of genome                          GCF_965641745.1_GPT24-03_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      39006
+end                                                        39380
+strand                                                         +
+locus_tag                                           HHJIHM_00031
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_965641745.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 96379, dtype: object>",3.849,4.223
+GCF_965641745.1,contig_1,41964,42470,-,HHJIHM_00037,,"<bound method Series.prod of genome           GCF_965641745.1_GPT24-03_genomic
+contig                                   contig_1
+feature_type                                  CDS
+start                                       41964
+end                                         42470
+strand                                          -
+locus_tag                            HHJIHM_00037
+gene                                          NaN
+product                               Transposase
+matched_terms                         transposase
+acc                               GCF_965641745.1
+rel_start                                   6.807
+rel_end                                     7.313
+Name: 96380, dtype: object>",6.807,7.313
+GCF_984572965.1,contig_1,34211,35062,-,KFFNAC_00029,blaZ,"<bound method Series.prod of genome                            GCF_984572965.1_GPT25-06_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        34211
+end                                                          35062
+strand                                                           -
+locus_tag                                             KFFNAC_00029
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_984572965.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 96473, dtype: object>",-0.945,-0.094
+GCF_984572965.1,contig_1,35156,37153,-,KFFNAC_00030,mecC,"<bound method Series.prod of genome                            GCF_984572965.1_GPT25-06_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35156
+end                                                          37153
+strand                                                           -
+locus_tag                                             KFFNAC_00030
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_984572965.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 96474, dtype: object>",0.0,1.997
+GCF_984572965.1,contig_1,39005,39379,+,KFFNAC_00032,mecI,"<bound method Series.prod of genome                          GCF_984572965.1_GPT25-06_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      39005
+end                                                        39379
+strand                                                         +
+locus_tag                                           KFFNAC_00032
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_984572965.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 96475, dtype: object>",3.849,4.223
+GCF_984572965.1,contig_1,41961,42467,-,KFFNAC_00038,,"<bound method Series.prod of genome           GCF_984572965.1_GPT25-06_genomic
+contig                                   contig_1
+feature_type                                  CDS
+start                                       41961
+end                                         42467
+strand                                          -
+locus_tag                            KFFNAC_00038
+gene                                          NaN
+product                               Transposase
+matched_terms                         transposase
+acc                               GCF_984572965.1
+rel_start                                   6.805
+rel_end                                     7.311
+Name: 96476, dtype: object>",6.805,7.311
+GCF_000237265.1,contig_1,34736,35587,-,CHKCBP_00028,blaZ,"<bound method Series.prod of genome                          GCF_000237265.1_ASM23726v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        34736
+end                                                          35587
+strand                                                           -
+locus_tag                                             CHKCBP_00028
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_000237265.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 37748, dtype: object>",-0.945,-0.094
+GCF_000237265.1,contig_1,35681,37678,-,CHKCBP_00029,mecC,"<bound method Series.prod of genome                          GCF_000237265.1_ASM23726v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35681
+end                                                          37678
+strand                                                           -
+locus_tag                                             CHKCBP_00029
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_000237265.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 37749, dtype: object>",0.0,1.997
+GCF_000237265.1,contig_1,39530,39904,+,CHKCBP_00031,mecI,"<bound method Series.prod of genome                        GCF_000237265.1_ASM23726v1_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      39530
+end                                                        39904
+strand                                                         +
+locus_tag                                           CHKCBP_00031
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_000237265.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 37750, dtype: object>",3.849,4.223
+GCF_000237265.1,contig_1,42487,42993,-,CHKCBP_00037,,"<bound method Series.prod of genome           GCF_000237265.1_ASM23726v1_genomic
+contig                                     contig_1
+feature_type                                    CDS
+start                                         42487
+end                                           42993
+strand                                            -
+locus_tag                              CHKCBP_00037
+gene                                            NaN
+product                                 Transposase
+matched_terms                           transposase
+acc                                 GCF_000237265.1
+rel_start                                     6.806
+rel_end                                       7.312
+Name: 37751, dtype: object>",6.806,7.312
+GCF_900635255.1,contig_1,34218,35069,-,KPIHOE_00030,blaZ,"<bound method Series.prod of genome                           GCF_900635255.1_40415_D02_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        34218
+end                                                          35069
+strand                                                           -
+locus_tag                                             KPIHOE_00030
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_900635255.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 94437, dtype: object>",-0.945,-0.094
+GCF_900635255.1,contig_1,35163,36437,-,KPIHOE_00031,mecC,"<bound method Series.prod of genome                           GCF_900635255.1_40415_D02_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35163
+end                                                          36437
+strand                                                           -
+locus_tag                                             KPIHOE_00031
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_900635255.1
+rel_start                                                      0.0
+rel_end                                                      1.274
+Name: 94438, dtype: object>",0.0,1.274
+GCF_900635255.1,contig_1,39010,39384,+,KPIHOE_00035,mecI,"<bound method Series.prod of genome                         GCF_900635255.1_40415_D02_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      39010
+end                                                        39384
+strand                                                         +
+locus_tag                                           KPIHOE_00035
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_900635255.1
+rel_start                                                  3.847
+rel_end                                                    4.221
+Name: 94439, dtype: object>",3.847,4.221
+GCF_900635255.1,contig_1,41967,42473,-,KPIHOE_00041,,"<bound method Series.prod of genome           GCF_900635255.1_40415_D02_genomic
+contig                                    contig_1
+feature_type                                   CDS
+start                                        41967
+end                                          42473
+strand                                           -
+locus_tag                             KPIHOE_00041
+gene                                           NaN
+product                                Transposase
+matched_terms                          transposase
+acc                                GCF_900635255.1
+rel_start                                    6.804
+rel_end                                       7.31
+Name: 94440, dtype: object>",6.804,7.31
+GCF_982303325.1,contig_1,35628,36479,-,NALEJA_00030,blaZ,"<bound method Series.prod of genome                   GCF_982303325.1_23S766_ONT_hybrid_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35628
+end                                                          36479
+strand                                                           -
+locus_tag                                             NALEJA_00030
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_982303325.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 96420, dtype: object>",-0.945,-0.094
+GCF_982303325.1,contig_1,36573,38570,-,NALEJA_00031,mecC,"<bound method Series.prod of genome                   GCF_982303325.1_23S766_ONT_hybrid_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        36573
+end                                                          38570
+strand                                                           -
+locus_tag                                             NALEJA_00031
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_982303325.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 96421, dtype: object>",0.0,1.997
+GCF_982303325.1,contig_1,40422,40796,+,NALEJA_00033,mecI,"<bound method Series.prod of genome                 GCF_982303325.1_23S766_ONT_hybrid_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      40422
+end                                                        40796
+strand                                                         +
+locus_tag                                           NALEJA_00033
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_982303325.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 96422, dtype: object>",3.849,4.223
+GCF_982303325.1,contig_1,43380,43886,-,NALEJA_00039,,"<bound method Series.prod of genome           GCF_982303325.1_23S766_ONT_hybrid_genomic
+contig                                            contig_1
+feature_type                                           CDS
+start                                                43380
+end                                                  43886
+strand                                                   -
+locus_tag                                     NALEJA_00039
+gene                                                   NaN
+product                                        Transposase
+matched_terms                                  transposase
+acc                                        GCF_982303325.1
+rel_start                                            6.807
+rel_end                                              7.313
+Name: 96423, dtype: object>",6.807,7.313
+GCF_982303505.1,contig_1,35628,36479,-,KNEFOL_00030,blaZ,"<bound method Series.prod of genome                   GCF_982303505.1_24S859_ONT_hybrid_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        35628
+end                                                          36479
+strand                                                           -
+locus_tag                                             KNEFOL_00030
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_982303505.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 96447, dtype: object>",-0.945,-0.094
+GCF_982303505.1,contig_1,36573,38570,-,KNEFOL_00031,mecC,"<bound method Series.prod of genome                   GCF_982303505.1_24S859_ONT_hybrid_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                        36573
+end                                                          38570
+strand                                                           -
+locus_tag                                             KNEFOL_00031
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_982303505.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 96448, dtype: object>",0.0,1.997
+GCF_982303505.1,contig_1,40422,40796,+,KNEFOL_00033,mecI,"<bound method Series.prod of genome                 GCF_982303505.1_24S859_ONT_hybrid_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                      40422
+end                                                        40796
+strand                                                         +
+locus_tag                                           KNEFOL_00033
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_982303505.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 96449, dtype: object>",3.849,4.223
+GCF_982303505.1,contig_1,43380,43886,-,KNEFOL_00039,,"<bound method Series.prod of genome           GCF_982303505.1_24S859_ONT_hybrid_genomic
+contig                                            contig_1
+feature_type                                           CDS
+start                                                43380
+end                                                  43886
+strand                                                   -
+locus_tag                                     KNEFOL_00039
+gene                                                   NaN
+product                                        Transposase
+matched_terms                                  transposase
+acc                                        GCF_982303505.1
+rel_start                                            6.807
+rel_end                                              7.313
+Name: 96450, dtype: object>",6.807,7.313
+GCF_003030085.1,contig_1,1561355,1562206,-,LFIKID_01522,blaZ,"<bound method Series.prod of genome                         GCF_003030085.1_ASM303008v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                      1561355
+end                                                        1562206
+strand                                                           -
+locus_tag                                             LFIKID_01522
+gene                                                          blaZ
+product          mecC-type penicillin-hydrolyzing class A beta-...
+matched_terms                                                 mecc
+acc                                                GCF_003030085.1
+rel_start                                                   -0.945
+rel_end                                                     -0.094
+Name: 42875, dtype: object>",-0.945,-0.094
+GCF_003030085.1,contig_1,1562300,1564297,-,LFIKID_01523,mecC,"<bound method Series.prod of genome                         GCF_003030085.1_ASM303008v1_genomic
+contig                                                    contig_1
+feature_type                                                   CDS
+start                                                      1562300
+end                                                        1564297
+strand                                                           -
+locus_tag                                             LFIKID_01523
+gene                                                          mecC
+product          PBP2a family beta-lactam-resistant peptidoglyc...
+matched_terms                                                 mecc
+acc                                                GCF_003030085.1
+rel_start                                                      0.0
+rel_end                                                      1.997
+Name: 42876, dtype: object>",0.0,1.997
+GCF_003030085.1,contig_1,1566149,1566523,+,LFIKID_01525,mecI,"<bound method Series.prod of genome                       GCF_003030085.1_ASM303008v1_genomic
+contig                                                  contig_1
+feature_type                                                 CDS
+start                                                    1566149
+end                                                      1566523
+strand                                                         +
+locus_tag                                           LFIKID_01525
+gene                                                        mecI
+product          mecC-type methicillin resistance repressor MecI
+matched_terms                                          meci;mecc
+acc                                              GCF_003030085.1
+rel_start                                                  3.849
+rel_end                                                    4.223
+Name: 42877, dtype: object>",3.849,4.223
+GCF_003030085.1,contig_1,1569107,1569613,-,LFIKID_01531,,"<bound method Series.prod of genome           GCF_003030085.1_ASM303008v1_genomic
+contig                                      contig_1
+feature_type                                     CDS
+start                                        1569107
+end                                          1569613
+strand                                             -
+locus_tag                               LFIKID_01531
+gene                                             NaN
+product                                  Transposase
+matched_terms                            transposase
+acc                                  GCF_003030085.1
+rel_start                                      6.807
+rel_end                                        7.313
+Name: 42878, dtype: object>",6.807,7.313

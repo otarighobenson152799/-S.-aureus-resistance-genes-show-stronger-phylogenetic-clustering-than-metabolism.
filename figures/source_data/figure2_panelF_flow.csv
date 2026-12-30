@@ -1,0 +1,7 @@
+from,to,n
+unadjusted_significant,adjusted_significant,426
+unadjusted_significant,adjusted_nonsignificant,220
+unadjusted_significant,not_tested,3
+unadjusted_nonsignificant,adjusted_significant,60
+unadjusted_nonsignificant,adjusted_nonsignificant,987
+unadjusted_nonsignificant,not_tested,714

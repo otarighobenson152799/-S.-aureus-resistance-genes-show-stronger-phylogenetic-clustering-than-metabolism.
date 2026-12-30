@@ -1,0 +1,1694 @@
+reaction,reaction_name,category,MH_p_adjusted,direction,sig
+meta_R_12DGR120tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C12:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_12DGR140tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C14:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_12DGR141tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C14:1)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_12DGR160tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C16:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_12DGR161tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C16:1)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_12DGR180tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C18:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_12DGR181tipp,"1,2 diacylglycerol transport via flipping (periplasm to cytoplasm, n-C18:1)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_12PPDRDH, R Propane 1 2 diol dehydratase,Other / mixed,0.789516125473557,Not significant,False
+meta_R_12PPDRte,Assumed Passive Diffusion into Extracellular Space,Transport,0.08960537901366065,Not significant,False
+meta_R_12PPDt,"S-Propane-1,2-diol facilitated transport",Transport,0.014990470280616749,MSSA-enriched,True
+meta_R_1P2CBXLCYCL,1 Pyrroline 2 carboxylate cyclation,Unassigned,0.5636412195473642,Not significant,False
+meta_R_1P2CBXLR,Delta1 piperideine 2 carboxylate reductase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_23CTI1,Decenyl coa cis trans isomerization  cis dec 3 enoyl CoA ,Unassigned,0.5636412195473642,Not significant,False
+meta_R_23CTI2,Dodecenyl coa cis trans isomerization  cis dodec 3 enoyl CoA ,Unassigned,0.47192248217051336,Not significant,False
+meta_R_25DKGLCNt2rpp,2 5 diketo D gluconate transport via proton symport  reversible  periplasm ,Transport,0.00010972567691169029,MSSA-enriched,True
+meta_R_2ACLMM,2-Acetolactate methylmutase ,Carbohydrate / central carbon,0.668500231444742,Not significant,False
+meta_R_2AGPA141tipp,2-Acyl-sn-glycero-3-phosphatidate (n-C14:1) transporter via facilitated diffusion (periplasm),Transport,0.8670574951420614,Not significant,False
+meta_R_2AGPE120tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C12:0) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPE141tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C14:1) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPE161tipp,2-Acyl-sn-glycero-3-phosphoethanolamine (n-C16:1) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPEAT120,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C12:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPEAT141,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C14:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPEAT161,2-acyl-glycerophospho-ethanolamine acyltransferase (n-C16:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPG120tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C12:0) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPG140tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:0) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPG141tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C14:1) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPG160tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:0) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPG161tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C16:1) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPG180tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:0) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPG181tipp,2-Acyl-sn-glycero-3-phosphoglycerol (n-C18:1) transporter via facilitated diffusion (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPGAT120,2-acyl-glycerophospho-glycerol acyltransferase (n-C12:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPGAT140,2-acyl-glycerophospho-glycerol acyltransferase (n-C14:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPGAT141,2-acyl-glycerophospho-glycerol acyltransferase (n-C14:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPGAT160,2-acyl-glycerophospho-glycerol acyltransferase (n-C16:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPGAT161,2-acyl-glycerophospho-glycerol acyltransferase (n-C16:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPGAT180,2-acyl-glycerophospho-glycerol acyltransferase (n-C18:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2AGPGAT181,2-acyl-glycerophospho-glycerol acyltransferase (n-C18:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2DDARAA,2-dehydro-3-deoxy-D-arabinonate Aldolase,Other / mixed,0.746757672949677,Not significant,False
+meta_R_2DGLCNRx,2-dehydro-D-gluconate reductase (NADH),Energy / redox,0.3721188973648228,Not significant,False
+meta_R_2DGLCNRy,2-dehydro-D-gluconate reductase (NADPH),Energy / redox,0.8681013974018159,Not significant,False
+meta_R_2DGULRGx,2-Dehydro-L-gulonate reductase to gluconate (NADH),Energy / redox,0.23368335888436462,Not significant,False
+meta_R_2DGULRGy,2-Dehydro-L-gulonate reductase to gluconate (NADPH),Energy / redox,0.668500231444742,Not significant,False
+meta_R_2DGULRx,2-dehydro-L-gulonate reductase (NADH),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_2DGULRy,2-dehydro-L-gulonate reductase (NADPH),Energy / redox,0.9351441490672728,Not significant,False
+meta_R_2DHGLCK,Dehydrogluconokinase,Nucleotide / folate,0.0033536965304174606,MRSA-enriched,True
+meta_R_2DHPFALDL,2-dehydropantoate formaldehyde-lyase (3-methyl-2-oxobutanoate-forming),Cofactor / vitamin,0.7583097876266947,Not significant,False
+meta_R_2H3MBDH,2 hydroxy 3 methylbutanoate dehydrogenase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_2H3MBt,2 hydroxy 3 methylbutanoate transport,Transport,0.8045649467795569,Not significant,False
+meta_R_2H3MPDH,2 hydroxy 3 methylpentanoate dehydrogenase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_2H3MPt,2 hydroxy 3 methylpentanoate transport,Transport,0.8045649467795569,Not significant,False
+meta_R_2HH24DDH,2hh24dd hydratase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_2HXMPt6,2  hydroxymethyl phenol transport inout via proton symport,Transport,0.00010353843685029143,MSSA-enriched,True
+meta_R_2INSD,2-Inosose dehydratase,Other / mixed,0.06657807046576747,Not significant,False
+meta_R_2MAHMP,2-Methyl-4-amino-5-hydroxymethylpyrimidine diphosphatase,Nucleotide / folate,0.059734400635643614,Not significant,False
+meta_R_2MBALDH,2 methylbutanal dehydrogenase acid forming ,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_2MBALDt,2 Methylbutanal transport  extracellular ,Transport,0.08230974245289881,Not significant,False
+meta_R_2MBAt6,2 methylbutanoic acid transport H symport ,Transport,0.8244692816213782,Not significant,False
+meta_R_2MPAt6,2 methylpropanoic acid transport H symport ,Transport,0.8548652945000547,Not significant,False
+meta_R_2PGLYCt6,2 Phosphoglycolate transport inout via proton symport,Transport,0.2698393717459552,Not significant,False
+meta_R_2S6HCCi,2 succinyl 6 hydroxy 2 4 cyclohexadiene 1 carboxylate synthase,Other / mixed,0.8906537789815115,Not significant,False
+meta_R_34DHPACDO,3 4 dihydroxyphenylacetate 2 3 dioxygenase,Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_3AMACHYD,3-aminoacrylate hydrolase,Other / mixed,0.14628486122014348,Not significant,False
+meta_R_3CMPt6,3  CMP transport in via proton symport,Transport,0.8254491230485884,Not significant,False
+meta_R_3GMPt6,Guanosine 3  phsophate transport inout via proton symport,Transport,0.18564224182578556,Not significant,False
+meta_R_3HAACOAT80,3 Hydroxyacyl ACPCoA Transacylase,Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_3HAD80,3-hydroxyacyl-[acyl-carrier-protein] dehydratase (n-C8:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_3HBCOAHL,3-hydroxyisobutyryl-CoA hydrolase,Lipid / cell envelope,7.275331736970198e-05,MSSA-enriched,True
+meta_R_3HPTNCOAR,3R 3 Hydroxypentanoyl CoA reductase,Energy / redox,0.0004502479553483049,MSSA-enriched,True
+meta_R_3HSA,MNXR19078,Unassigned,0.7151642756261155,Not significant,False
+meta_R_3M2OPLOXRD,3-Methyl-2-oxopentanoate:lipoamide oxidoreductase(decarboxylating and acceptor-2-methylpropanoylating),Energy / redox,0.3014971800831878,Not significant,False
+meta_R_3MOPDC,3 Methyl 2 oxopentanoate decarboxylase,Other / mixed,0.14256385672970046,Not significant,False
+meta_R_3OADPCOAT,3-oxoadipate CoA-transferase,Aromatic / other degradation,2.1240248391701484e-12,MRSA-enriched,True
+meta_R_3OXCOAT,3-oxoadipyl-CoA thiolase,Aromatic / other degradation,2.1240248391701484e-12,MRSA-enriched,True
+meta_R_3UMPt6,3  UMP transport in via proton symport,Transport,0.7151642756261155,Not significant,False
+meta_R_3_4DHBZt2,Protocatechuate outher membrane transport,Transport,5.773471405938838e-12,MRSA-enriched,True
+meta_R_4ABZGLUH,P-aminobenzoyl-glutamate hydrolase,Amino acid / peptide,0.9371435301128855,Not significant,False
+meta_R_4ABZGLUtr,P-aminobenzoyl glutamate:H+ symporter,Transport,0.9521800131559575,Not significant,False
+meta_R_4ABZt,4 Aminobenzoate mitochondrial transport via diffusion,Transport,0.710371258081736,Not significant,False
+meta_R_4H2KPILY,4h2kpi Lyase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_4HBAt,MNXR68734,Unassigned,0.0016480613498885768,MSSA-enriched,True
+meta_R_4HBZt3pp,4-hydroxybenzoate transport out via antiporter,Transport,5.773471405938838e-12,MRSA-enriched,True
+meta_R_4HOXPACMOF,4 hydroxyphenylacetate 3 monooxygenase FADH2,Energy / redox,0.8254491230485884,Not significant,False
+meta_R_4HOXPACMOF_1,4 hydroxyphenylacetate 3 monooxygenase FADH2,Energy / redox,0.9466909336048593,Not significant,False
+meta_R_4HOXPACMON,4 hydroxyphenylacetate 3 monooxygenase nadh,Energy / redox,0.022285496689325113,MSSA-enriched,True
+meta_R_4HOXPACt2pp_1,4 hydroxyphenylacetate transport in via proton symport periplasm ,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_4HPROE,4 hydroxyproline epimerase,Amino acid / peptide,1.9515926233432897e-08,MSSA-enriched,True
+meta_R_4HPTNCOAK,4 Hydroxypentanoyl CoA kinase,Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_4HTHRA,4-hydroxy-L-threonine aldolase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_4HTHRK,4-Hydroxy-L-threonine kinase,Nucleotide / folate,0.7171678085505314,Not significant,False
+meta_R_4HTHRS_1,4-Hydroxy-L-threonine synthase,Amino acid / peptide,0.4093664563594545,Not significant,False
+meta_R_4MBZALDH,Benzyl alcohol dehydrogenase,Energy / redox,3.392657277799752e-05,MSSA-enriched,True
+meta_R_4MBZDH,Benzaldehyde dehydrogenase,Energy / redox,3.392657277799752e-05,MSSA-enriched,True
+meta_R_4MCAT23DOX,Catechol 2 3 dioxygenase,Energy / redox,3.392657277799752e-05,MSSA-enriched,True
+meta_R_4OD,4 oxalocrotonate decarboxylase,Aromatic / other degradation,3.392657277799752e-05,MSSA-enriched,True
+meta_R_4OD2,4 oxalocrotonate decarboxylase p xylene ,Aromatic / other degradation,3.392657277799752e-05,MSSA-enriched,True
+meta_R_4OT,4 oxalocrotonate tautomerase,Aromatic / other degradation,3.670622462818874e-05,MSSA-enriched,True
+meta_R_4OT2,4 oxalocrotonate tautomerase  pXylene ,Aromatic / other degradation,3.670622462818874e-05,MSSA-enriched,True
+meta_R_4OXPTCOADHx,4 Oxopentanoyl CoA 4 dehydrogenase (NAD),Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_4OXPTCOADHy,4 Oxopentanoyl CoA 4 dehydrogenase (NADP),Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_4PCP,"Tetrapeptide L,D-carboxypeptidase",Amino acid / peptide,6.864902908820523e-05,MRSA-enriched,True
+meta_R_4PCPpp,"Tetrapeptide L,D-carboxypeptidase (periplasm)",Transport,1.6918905066893579e-13,MRSA-enriched,True
+meta_R_4POPCOAM,4 (Phosphooxy pentanoyl CoA mutase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_4POPCOAM2,4 (Phosphooxy pentanoyl CoA mutase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_4POPCOAM3,4 (Phosphooxy pentanoyl CoA mutase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_5DGLCNR,5-dehydro-D-gluconate reductase,Energy / redox,0.03466285668976066,MRSA-enriched,True
+meta_R_5DGLCN_Et,5-Dehydro-D-gluconate transport (transport mechanism unknown - evidence from biolog data),Transport,0.2986753573770587,Not significant,False
+meta_R_5DKGR,5-keto-D-gluconate 5-reductase,Energy / redox,0.0001398878425980422,MSSA-enriched,True
+meta_R_6APAt1,6 aminopenicillanic acid transport via outer membrane porin,Transport,0.9530765685165835,Not significant,False
+meta_R_A6PAG,A6PAG,Unassigned,0.8151851362809059,Not significant,False
+meta_R_A6PAG2,A6PAG2,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_AAAN,AAAN,Amino acid / peptide,0.02802367773817101,MRSA-enriched,True
+meta_R_AABTN,4 acetamidobutyrate deacetylase,Amino acid / peptide,0.007715056157614428,MSSA-enriched,True
+meta_R_AACOAR_syn,Acetoacetyl CoA reductase,Energy / redox,0.4093664563594545,Not significant,False
+meta_R_AACPS7,Acyl-[acyl-carrier-protein] synthetase  (n-C12:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_AACPS9,Acyl-[acyl-carrier-protein] synthetase  (n-C8:0),Lipid / cell envelope,0.030999823753928898,MRSA-enriched,True
+meta_R_AACTOOR,Aminoacetone:oxygen oxidoreductase(deaminating)(flavin-containing),Energy / redox,0.668500231444742,Not significant,False
+meta_R_AADSACYCL,AAPSAS,Unassigned,0.7151642756261155,Not significant,False
+meta_R_AALDCDLsi,Aminoacetaldehyde CO2 ligase  spontaneous reaction ,Amino acid / peptide,0.00014937194494811732,MRSA-enriched,True
+meta_R_AALDH,Aryl alcohol dehydrogenase,Energy / redox,0.7171678085505314,Not significant,False
+meta_R_AASAD3,L-aminoadipate-semialdehyde dehydrogenase (NADH),Energy / redox,0.8045649467795569,Not significant,False
+meta_R_AATA,2 aminoadipate transaminase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_ABG4t2,ABG4t2,Unassigned,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ABTt,L arabinitol transport via passive diffusion,Transport,0.0005863985748029064,MSSA-enriched,True
+meta_R_ABUTt2r,4 aminobutyrate reversible transport in via proton symport,Transport,7.042887359836583e-05,MRSA-enriched,True
+meta_R_ACACCT,Acetyl-CoA:acetoacetyl-CoA transferase,Other / mixed,0.1510726025623821,Not significant,False
+meta_R_ACACT11,3-ketoacyl-CoA thiolase,Lipid / cell envelope,0.702482336810327,Not significant,False
+meta_R_ACACT12,3-ketoacyl-CoA thiolase,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_ACACT13,3-ketoacyl-CoA thiolase,Lipid / cell envelope,0.5636412195473642,Not significant,False
+meta_R_ACACT2r,Acetyl-CoA C-acyltransferase (butanoyl-CoA) (r),Lipid / cell envelope,0.746757672949677,Not significant,False
+meta_R_ACACT3r,Acetyl-CoA C-acyltransferase (hexanoyl-CoA) (r),Lipid / cell envelope,0.4093664563594545,Not significant,False
+meta_R_ACACT4r,Acetyl-CoA C-acyltransferase (octanoyl-CoA) (r),Lipid / cell envelope,0.0505155575746051,Not significant,False
+meta_R_ACACT5r_1,Acetyl CoA C acyltransferase  decanoyl CoA ,Lipid / cell envelope,0.7389798994648608,Not significant,False
+meta_R_ACACT6r,Acetyl-CoA C-acyltransferase (dodecanoyl-CoA) (r),Lipid / cell envelope,0.8045649467795569,Not significant,False
+meta_R_ACACT6r_1,Acetyl CoA C acyltransferase  dodecanoyl CoA ,Lipid / cell envelope,0.0003133062346571995,MSSA-enriched,True
+meta_R_ACACT7r,Acetyl-CoA C-acyltransferase (tetradecanoyl-CoA) (r),Lipid / cell envelope,0.31615009510790043,Not significant,False
+meta_R_ACACT8r,"Acetyl-CoA acyltransferase (hexadecanoyl-CoA), (r)",Lipid / cell envelope,0.6931398684538967,Not significant,False
+meta_R_ACACT9,3-ketoacyl-CoA thiolase,Lipid / cell envelope,0.9213441350720916,Not significant,False
+meta_R_ACAC_Et,Acetoacetate transport (transport mechanism unknown - evidence from biolog data),Transport,0.6728765300040906,Not significant,False
+meta_R_ACACt2,Acetoacetate transport via proton symport,Transport,0.7243015529101606,Not significant,False
+meta_R_ACALD,Acetaldehyde dehydrogenase (acetylating),Energy / redox,0.0003776702442771118,MRSA-enriched,True
+meta_R_ACALDt,Acetaldehyde reversible transport,Transport,0.012296679864400186,MRSA-enriched,True
+meta_R_ACCOAL,Acetate-CoA ligase (ADP-forming),Carbohydrate / central carbon,0.8502780657570022,Not significant,False
+meta_R_ACGAMK,N-acetylglucosamine kinase,Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_ACGK,Acetylglutamate kinase,Nucleotide / folate,0.9419535922653468,Not significant,False
+meta_R_ACGK_1,Acetylglutamate kinase,Nucleotide / folate,0.7151642756261155,Not significant,False
+meta_R_ACGLUtd,"Transport of N-Acetyl-L-Glutamate, Diffusion",Transport,0.7151642756261155,Not significant,False
+meta_R_ACGS,N-acetylglutamate synthase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_ACKILE,2 methylbutanoyl p acyl kinase,Nucleotide / folate,0.8244692816213782,Not significant,False
+meta_R_ACKVAL,Isobutyryl p acyl kinase,Nucleotide / folate,0.8548652945000547,Not significant,False
+meta_R_ACLS,Acetolactate synthase,Carbohydrate / central carbon,0.9946223685142331,Not significant,False
+meta_R_ACLSb,Acetolactate synthase (step 2),Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_ACM6PH,N-acetylmuramate 6-phosphate hydrolase,Transport,7.446142601263948e-05,MSSA-enriched,True
+meta_R_ACMANAt2,N acetyl D mannosamine proton symport,Transport,7.027836351198815e-05,MSSA-enriched,True
+meta_R_ACMUMptspp,N-acetylmuramate transport via PEP:Pyr PTS (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ACNAMt2,N-acetylneuraminate proton symport,Transport,0.00011223559280109574,MSSA-enriched,True
+meta_R_ACNAMt2pp,N-acetylneuraminate proton symport (periplasm),Transport,0.018328957265054735,MRSA-enriched,True
+meta_R_ACNML,N-Acetylneuraminate lyase,Other / mixed,0.007377411571437609,MSSA-enriched,True
+meta_R_ACNPLYS,N-Acetylneuraminate pyruvate-lyase,Carbohydrate / central carbon,0.013413690382163368,MRSA-enriched,True
+meta_R_ACOAD1,Acyl-CoA dehydrogenase (butanoyl-CoA),Energy / redox,1.9351031939950334e-07,MSSA-enriched,True
+meta_R_ACOAD14f,Acyl CoA dehydrogenase  Phenyloctanoyl CoA ,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_ACOAD1f,Acyl-CoA dehydrogenase (butanoyl-CoA),Energy / redox,0.00010493811716794988,MSSA-enriched,True
+meta_R_ACOAD2,Acyl-CoA dehydrogenase (hexanoyl-CoA),Energy / redox,0.9563244187276135,Not significant,False
+meta_R_ACOAD20,Acyl CoA dehydrogenase  2 methylbutnoyl CoA ,Energy / redox,0.6159355319824252,Not significant,False
+meta_R_ACOAD22f,Acyl CoA dehydrogenase  vaccenyl CoA ,Energy / redox,0.2698393717459552,Not significant,False
+meta_R_ACOAD24f,Acyl CoA dehydrogenase  cis tetradec 7 enoyl CoA ,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_ACOAD25f,Acyl CoA dehydrogenase  cis dodedec 5 enoyl CoA  C121d5 ,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_ACOAD26f,Acyl CoA dehydrogenase  acyl CoA dehydrogenase  oleicyl CoA   C181d9 ,Energy / redox,0.47192248217051336,Not significant,False
+meta_R_ACOAD27f,Acyl CoA dehydrogenase  cis hexadec 7 enoyl CoA ,Energy / redox,0.47192248217051336,Not significant,False
+meta_R_ACOAD28f,Acyl CoA dehydrogenase  cis tetradec 5 enoyl CoA ,Energy / redox,0.47192248217051336,Not significant,False
+meta_R_ACOAD2f,Acyl-CoA dehydrogenase (hexanoyl-CoA),Energy / redox,0.7369371078290783,Not significant,False
+meta_R_ACOAD3,Acyl-CoA dehydrogenase (octanoyl-CoA),Energy / redox,0.1510726025623821,Not significant,False
+meta_R_ACOAD3f,Acyl-CoA dehydrogenase (octanoyl-CoA),Energy / redox,0.676341559845842,Not significant,False
+meta_R_ACOAD4,Acyl-CoA dehydrogenase (decanoyl-CoA),Energy / redox,0.7849744191824005,Not significant,False
+meta_R_ACOAD4_1,Acyl CoA dehydrogenase  decanoyl CoA ,Energy / redox,0.7389798994648608,Not significant,False
+meta_R_ACOAD4f,Acyl-CoA dehydrogenase (decanoyl-CoA),Energy / redox,0.010787968092464134,MRSA-enriched,True
+meta_R_ACOAD5,Acyl-CoA dehydrogenase (dodecanoyl-CoA),Energy / redox,0.9842621951462641,Not significant,False
+meta_R_ACOAD5_1,Acyl CoA dehydrogenase  dodecanoyl CoA ,Energy / redox,0.0003133062346571995,MSSA-enriched,True
+meta_R_ACOAD5f,Acyl-CoA dehydrogenase (dodecanoyl-CoA),Energy / redox,0.47587069511070185,Not significant,False
+meta_R_ACOAD6,Acyl-CoA dehydrogenase (tetradecanoyl-CoA),Energy / redox,0.793619103276187,Not significant,False
+meta_R_ACOAD6f,Acyl-CoA dehydrogenase (tetradecanoyl-CoA),Energy / redox,0.6854612756449538,Not significant,False
+meta_R_ACOAD7,Acyl-CoA dehydrogenase (hexadecanoyl-CoA),Energy / redox,0.8009342502132059,Not significant,False
+meta_R_ACOAD7f,Acyl-CoA dehydrogenase (hexadecanoyl-CoA),Energy / redox,0.710371258081736,Not significant,False
+meta_R_ACOAD8f,Acyl-CoA dehydrogenase (octadecanoyl-CoA),Energy / redox,0.8206508000664001,Not significant,False
+meta_R_ACOADH2,Acyl CoA dehydrogenase  isobutyryl CoA ,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_ACODA_1,Acetylornithine deacetylase,Unassigned,0.6529541667565859,Not significant,False
+meta_R_ACONT,Aconitate hydratase,Other / mixed,0.5636412195473642,Not significant,False
+meta_R_ACONTa_1,Aconitase I,Carbohydrate / central carbon,0.8981441132465364,Not significant,False
+meta_R_ACONTb_1,Aconitase II,Carbohydrate / central carbon,0.8981441132465364,Not significant,False
+meta_R_ACOTA,Acetylornithine transaminase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_ACS,Acetyl-CoA synthetase,Unassigned,0.5636412195473642,Not significant,False
+meta_R_ACS2,Acetyl-CoA synthase (propionate),Other / mixed,0.7151642756261155,Not significant,False
+meta_R_ACSERHS,O3-Acetyl-L-serine acetate-lyase (adding hydrogen sulfide),Energy / redox,0.8045649467795569,Not significant,False
+meta_R_ACSPHAC100,R 3 Hydroxyacid Acyl CoA Synthetase  C100 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC101,R 3 Hydroxyacid Acyl CoA Synthetase  C101 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC120,R 3 Hydroxyacid Acyl CoA Synthetase  C120 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC121,R 3 Hydroxyacid Acyl CoA Synthetase  C121 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC121d6,R 3 Hydroxyacid Acyl CoA Synthetase  C121d6 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC140,R 3 Hydroxyacid Acyl CoA Synthetase  C140 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC141,R 3 Hydroxyacid Acyl CoA Synthetase  C141 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC141d5,R 3 Hydroxyacid Acyl CoA Synthetase  C141 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC142,R 3 Hydroxyacid Acyl CoA Synthetase  C142 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC160,R 3 Hydroxyacid Acyl CoA Synthetase  C160 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC40,R 3 Hydroxyacid Acyl CoA Synthetase  C40 ,Lipid / cell envelope,0.01398312001593161,MRSA-enriched,True
+meta_R_ACSPHAC50,R 3 Hydroxyacid Acyl CoA Synthetase  C50 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC60,R 3 Hydroxyacid Acyl CoA Synthetase  C60 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC70,R 3 Hydroxyacid Acyl CoA Synthetase  C70 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACSPHAC80,R 3 Hydroxyacid Acyl CoA Synthetase  C80 ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_ACSPHAC90,R 3 Hydroxyacid Acyl CoA Synthetase  C90 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ACTD,Acetoin dehydrogenase,Energy / redox,0.16230964543274207,Not significant,False
+meta_R_ACTD_1,ACTD_1,Unassigned,0.3085229711102709,Not significant,False
+meta_R_ACTDa,Acetoin dehydrogenase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_ACYP_3,Acylphosphatase (2),Lipid / cell envelope,0.7132948054467427,Not significant,False
+meta_R_ACt2r_1,Acetate reversible transport via proton symport,Transport,0.9263831223192416,Not significant,False
+meta_R_ADA,Adenosine deaminase,Amino acid / peptide,6.864902908820523e-05,MRSA-enriched,True
+meta_R_ADADir,Deoxycytidine kinase,Nucleotide / folate,0.7631683795710429,Not significant,False
+meta_R_ADAPAT,"E N-acetyl-L,L-diaminopimelate aminotransferase",Amino acid / peptide,0.0011098858789562911,MSSA-enriched,True
+meta_R_ADCPS2,Adenosylcobinamide-phosphate synthase,Transport,0.8045649467795569,Not significant,False
+meta_R_ADD,Adenine deaminase,Nucleotide / folate,0.9130021831202889,Not significant,False
+meta_R_ADK1,Adenylate kinase,Nucleotide / folate,8.396935991352498e-09,MSSA-enriched,True
+meta_R_ADK2,Adenylate kinase (Inorganic triphosphate),Transport,0.06464622826859028,Not significant,False
+meta_R_ADK2_1,Adenylate kinase (Inorganic triphosphate),Transport,0.5636412195473642,Not significant,False
+meta_R_ADK3,Adentylate kinase (GTP),Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_ADK4,Adentylate kinase (ITP),Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_ADKd,Adenylate kinase (d form),Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_ADMDC,Adenosylmethionine decarboxylase,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ADNK1,Adenosine kinase,Nucleotide / folate,0.9961127661996921,Not significant,False
+meta_R_ADNK3,Adenosine kinase,Nucleotide / folate,0.09208321144764407,Not significant,False
+meta_R_ADNK4,Adenosine kinase,Nucleotide / folate,0.5254771592309123,Not significant,False
+meta_R_ADNt2,Adenosine transport in via proton symport,Transport,0.7743177541721654,Not significant,False
+meta_R_ADOCBIAH,MNXR85327,Unassigned,0.8045649467795569,Not significant,False
+meta_R_ADPDA,N6 acetyl LL 2 6 diaminoheptanedioate amidohydrolase,Other / mixed,0.9580331747841979,Not significant,False
+meta_R_ADPDS,Acetyl diaminopimelate deacetylase,Unassigned,0.7151642756261155,Not significant,False
+meta_R_ADPGLC,ADPglucose diphosphatase,Carbohydrate / central carbon,0.03569611055528295,MSSA-enriched,True
+meta_R_ADPRDP,ADPribose diphosphatase,Carbohydrate / central carbon,0.07827933311528422,Not significant,False
+meta_R_ADPTA,Acetyldiaminopimelate transaminase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_ADtr,"Acetamide transport, extracellular ",Transport,0.014990470280616749,MSSA-enriched,True
+meta_R_AEPPYRTA,2 aminoethylphosphonate pyruvate transaminase,Amino acid / peptide,0.5636412195473642,Not significant,False
+meta_R_AEPTA,2 aminoethylphosphonate pyruvate transaminase,Amino acid / peptide,0.5636412195473642,Not significant,False
+meta_R_AGM3PA,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide amidase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_AGM3PApp,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide amidase (periplasm),Transport,4.630223107086654e-05,MSSA-enriched,True
+meta_R_AGM3PH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tripeptide beta -1,4-N-acetylglucosaminidase",Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_AGM3Pt2pp,GlcNAc-anhMurNAc tripeptide transport in via proton symport (periplasm),Transport,0.6529541667565859,Not significant,False
+meta_R_AGM4PApp,N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide amidase (periplasm),Transport,0.00020577503419790742,MSSA-enriched,True
+meta_R_AGM4PCPpp,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl-tetrapeptide L,D-carboxypeptidase (periplasmic)",Transport,1.8619900199987353e-05,MRSA-enriched,True
+meta_R_AGMH,"N-Acetyl-D-glucosamine(anhydrous)N-Acetylmuramyl beta -1,4-N-acetylglucosaminidase",Unassigned,0.6529541667565859,Not significant,False
+meta_R_AGMt2pp,GlcNAc-anhMurNAc transport in via proton symport (periplasm),Transport,0.7151642756261155,Not significant,False
+meta_R_AGPAT141,1-tetradec-7-enoyl-sn-glycerol 3-phosphate O-acyltransferase (n-C14:1),Transport,0.8670574951420614,Not significant,False
+meta_R_AGPR,N-acetyl-g-glutamyl-phosphate reductase,Transport,0.7151642756261155,Not significant,False
+meta_R_AGTi,Alanine glyoxylate aminotransferase  irreversible ,Amino acid / peptide,0.2769119777000013,Not significant,False
+meta_R_AHCi,Adenosylhomocysteinase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_AHGDx,(S)-alpha-hydroxyglutarate dehydrogenase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_AHMMPDPT,4-amino-5-hydroxymethyl-2-methylpyrimidine 5-phosphotransferase (ATP),Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_AHMMPS2,Phosphomethylpyrimidine synthase,Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_AHSERL,O acetylhomoserine  thiol  lyase,Amino acid / peptide,0.009674254235654524,MSSA-enriched,True
+meta_R_AHSERL2,O acetylhomoserine  thiol  lyase,Amino acid / peptide,0.0016708917272781937,MSSA-enriched,True
+meta_R_AHSERL2_1,O-aceytlhomoserine thiol lyase,Amino acid / peptide,0.9521800131559575,Not significant,False
+meta_R_AHSERL4,Cysteine synthase  Thiosulfate ,Transport,0.7151642756261155,Not significant,False
+meta_R_AI2K,Autoinducer-2 kinase,Nucleotide / folate,0.000180600935601374,MSSA-enriched,True
+meta_R_AKGDa,Oxoglutarate dehydrogenase (lipoamide),Energy / redox,0.7171678085505314,Not significant,False
+meta_R_AKGDb,Oxoglutarate dehydrogenase (dihydrolipoamide S-succinyltransferase),Energy / redox,0.7171678085505314,Not significant,False
+meta_R_AKP1,Alkaline phosphatase  Dihydroneopterin ,Other / mixed,0.7389798994648608,Not significant,False
+meta_R_AL4D,AL4D,Unassigned,0.6529541667565859,Not significant,False
+meta_R_ALAALAD,D-alanine-D-alanine dipeptidase,Amino acid / peptide,0.8731030509076757,Not significant,False
+meta_R_ALAALAD_1,D alanine D alanine dipeptidase,Amino acid / peptide,0.02014732305222601,MSSA-enriched,True
+meta_R_ALAD_L2,L-alanine dehydrogenase,Energy / redox,0.7388718033963594,Not significant,False
+meta_R_ALAGLUE,L-alanyl-gamma-glutamate epimerase,Amino acid / peptide,0.0009534676049894179,MSSA-enriched,True
+meta_R_ALAS,ALAS,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ALAt2pp,L-alanine transport in via proton symport (periplasm),Transport,0.44506117099650294,Not significant,False
+meta_R_ALCD22_L,Alcohol dehydrogenase (L-lactaldehyde),Energy / redox,0.5453050454576827,Not significant,False
+meta_R_ALCD2x,Alcohol dehydrogenase (ethanol),Energy / redox,0.00011981758959323495,MSSA-enriched,True
+meta_R_ALCD2y,"Alcohol dehydrogenase (ethanol, NADP)",Energy / redox,0.88615491412013,Not significant,False
+meta_R_ALCDpp,Alcohol dehydrogenase  forward rxn  ethanol   acetaldehyde ,Energy / redox,3.878629919060801e-05,MRSA-enriched,True
+meta_R_ALDD1,Aldehyde dehydrogenase  formaldehyde  NAD ,Energy / redox,0.8254491230485884,Not significant,False
+meta_R_ALDD19xr,"Aldehyde dehydrogenase (phenylacetaldehyde, NAD)",Energy / redox,0.7151642756261155,Not significant,False
+meta_R_ALDD3,Aldehyde dehydrogenase  propanal  NAD ,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_ALDD31_1,Aldehyde dehydrogenase  aminoacetaldehyde  NAD ,Energy / redox,0.00017008868288594917,MSSA-enriched,True
+meta_R_ALDD3y,"Aldehyde dehydrogenase (propanal, NADP)",Energy / redox,0.6713104427084543,Not significant,False
+meta_R_ALDD4,"Aldehyde dehydrogenase (butanal, NAD)",Energy / redox,0.7151642756261155,Not significant,False
+meta_R_ALDR,ALDR,Unassigned,0.6529541667565859,Not significant,False
+meta_R_ALGAC4,O Acetylation of Alginate  4 units   acetyl coa dependent ,Unassigned,0.7151642756261155,Not significant,False
+meta_R_ALGAC5,O Acetylation of Alginate  5 units   acetyl coa dependent ,Unassigned,0.8045649467795569,Not significant,False
+meta_R_ALGE6,Alginate C5 mannuronate epimerase,Other / mixed,0.7151642756261155,Not significant,False
+meta_R_ALGL,Alginate lyase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_ALGSex11,Alginate secretion  AlgE dependent ,Unassigned,0.8045649467795569,Not significant,False
+meta_R_ALGSex6,Alginate secretion  AlgE dependent ,Unassigned,0.8045649467795569,Not significant,False
+meta_R_ALGSex7,Alginate secretion  AlgE dependent ,Unassigned,0.7151642756261155,Not significant,False
+meta_R_ALKP,Alkaline phosphatase,Other / mixed,0.21746341868231447,Not significant,False
+meta_R_ALPHNH,Allophanate hydrolase,Other / mixed,0.3721188973648228,Not significant,False
+meta_R_ALR2,Aldose reductase (methylglyoxal),Energy / redox,7.446142601263948e-05,MSSA-enriched,True
+meta_R_ALR3,Aldose reductase (acetol),Energy / redox,0.00010090198997738651,MSSA-enriched,True
+meta_R_ALR4x,Aldose reductase (acetol),Energy / redox,0.2254328413712959,Not significant,False
+meta_R_AM3PA,Anhydrous-N-Acetylmuramyl-tripeptide amidase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_AMALT1,Amylomaltase (maltotriose),Unassigned,0.061692544824473304,Not significant,False
+meta_R_AMALT3,Amylomaltase (maltopentaose),Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_AMAOTr,Adenosylmethionine-8-amino-7-oxononanoate transaminase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_AMID4,Amidase,Amino acid / peptide,0.014990470280616749,MSSA-enriched,True
+meta_R_AMMQLT8,S-adenosylmethione:2-demthylmenaquinole methyltransferase (menaquinone 8),Energy / redox,2.6974853105068725e-07,MSSA-enriched,True
+meta_R_AMMQLT8_2,AMMQLT8_2,Unassigned,0.013542527348110688,MRSA-enriched,True
+meta_R_AMMQT8,S-adenosylmethione:2-demthylmenaquinone methyltransferase (menaquinone 8),Energy / redox,0.5155575035533866,Not significant,False
+meta_R_AMMQT8_2,S-adenosylmethione:2-demethylmenaquinone methyltransferase,Energy / redox,0.28738916259310887,Not significant,False
+meta_R_AMPD2,AMP deaminase,Nucleotide / folate,0.8254491230485884,Not significant,False
+meta_R_AMPTASEAH,Aminopeptidase  Ala His ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEAL,Aminopeptidase  Ala Leu ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEAT,Aminopeptidase  Ala Thr ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEATRP,Aminopeptidase  Ala Trp ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEGGLN,Aminopeptidase  Gly Gln ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEGGLU,Aminopeptidase  Gly Glu ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEGM,Aminopeptidase  Gly Met ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEGS,Aminopeptidase  Gly Ser ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEHG,Aminopeptidase  His Gly ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEHH,Aminopeptidase  His His ,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_AMPTASEPG,Aminopeptidase (pro-gly),Amino acid / peptide,0.7890023848597495,Not significant,False
+meta_R_AMPt6,AMP transport inout via proton symport,Transport,0.8715934721130348,Not significant,False
+meta_R_ANHMK,"1,6-anhydrous-N-Acetylmuramate kinase",Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_ANS,Anthranilate synthase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_ANTDR,ANTDR,Unassigned,0.5094296607406447,Not significant,False
+meta_R_AOBUTDs,L-2-amino-3-oxobutanoate decarboxylation (spontaneous),Unassigned,0.7062990179153912,Not significant,False
+meta_R_AOXSr,8-amino-7-oxononanoate synthase,Other / mixed,0.7151642756261155,Not significant,False
+meta_R_APATi,Tetrahydrodipicolinate acetyltransferase,Other / mixed,0.9126630576687,Not significant,False
+meta_R_APATr,B alanine pyruvate aminotransferase,Amino acid / peptide,0.6529541667565859,Not significant,False
+meta_R_APPLDHr,Aminopropanol dehydrogenase reversible,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_APRTO2,N acetylputrescine oxygen oxireductase  deaminating ,Energy / redox,0.007715056157614428,MSSA-enriched,True
+meta_R_APTA1i,Acetyl L L diaminopimelate aminotransferase,Amino acid / peptide,0.9580331747841979,Not significant,False
+meta_R_APTNAT,5-aminopentanoate:2-oxoglutarate aminotransferase,Amino acid / peptide,0.7528669687969022,Not significant,False
+meta_R_ARABDI,L-fucose isomerase,Other / mixed,0.9466909336048593,Not significant,False
+meta_R_ARABR,Arabinose reductase,Energy / redox,0.0005863985748029064,MSSA-enriched,True
+meta_R_ARABRr,Arabinose reductase,Energy / redox,0.0011864709900165401,MRSA-enriched,True
+meta_R_ARAB_Dt,D arabinose reversible transport,Transport,0.7151642756261155,Not significant,False
+meta_R_ARAB_Lt,L arabinoase extracellular transport,Transport,0.916541628964757,Not significant,False
+meta_R_ARAI,L-arabinose isomerase,Carbohydrate / central carbon,0.5636412195473642,Not significant,False
+meta_R_ARB_Dabc,ARB Dabc,Transport,0.2698393717459552,Not significant,False
+meta_R_ARBabc,L-arabinose transport via ABC system,Transport,0.02886817295468405,MSSA-enriched,True
+meta_R_ARBt2r,L-arabinose transport via proton symport,Transport,0.5919822425192726,Not significant,False
+meta_R_ARBt2rpp,L-arabinose transport via proton symport (periplasm),Transport,0.004610131101264477,MRSA-enriched,True
+meta_R_ARBt3ipp,L-arabinose transport via proton antiport (periplasm),Transport,0.16240632818937806,Not significant,False
+meta_R_ARGN_1,Arginase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_ARGORNt3,Arginineornithine antiporter,Transport,0.016599636183712452,MSSA-enriched,True
+meta_R_ARGt2r,L arganine reversible transport via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_ARGt3pp,L-arginine transport out via proton antiport (cytoplasm to periplasm),Transport,0.5028836738549619,Not significant,False
+meta_R_ARGt5r,ARGtiDF,Unassigned,0.9070697059962645,Not significant,False
+meta_R_ARNO,ARNO,Unassigned,0.010518805119540967,MSSA-enriched,True
+meta_R_AROAT,Prephenate transaminase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_AROH,L-Arogenate hydro-lyase,Other / mixed,0.016840999872087214,MRSA-enriched,True
+meta_R_ARSR,ARSR,Unassigned,0.9678099875036981,Not significant,False
+meta_R_ASAD,Aspartate-semialdehyde dehydrogenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_ASCBPL,L-ascorbate 6-phosphate lactonase,Transport,8.453686192690132e-05,MSSA-enriched,True
+meta_R_ASCBpts,L-ascorbate transport via PEP:Pyr PTS ,Transport,8.453686192690132e-05,MSSA-enriched,True
+meta_R_ASLP,ASLP,Unassigned,0.7031794091564417,Not significant,False
+meta_R_ASNS1,Asparagine synthase (glutamine-hydrolysing),Amino acid / peptide,0.6759388583942864,Not significant,False
+meta_R_ASNS2,Asparagine synthetase,Amino acid / peptide,0.6759388583942864,Not significant,False
+meta_R_ASO3t2pp,Arsenite transporter via proton antiport  periplasm ,Transport,0.7171678085505314,Not significant,False
+meta_R_ASO3t4pp,Arsenite transporter via sodium antiport (periplasm),Transport,0.406555405619932,Not significant,False
+meta_R_ASO3t8pp,Arsenite efflux via ATP hydrolysis (periplasm),Transport,0.5820107703780375,Not significant,False
+meta_R_ASO4rt2rpp,Arsenate reversible transport via symport (periplasm),Transport,0.008522004393738595,MSSA-enriched,True
+meta_R_ASO4t,Arsenate transporter ,Transport,0.016599636183712452,MSSA-enriched,True
+meta_R_ASO4t4pp,Arsenate transporter via sodium antiport (periplasm),Transport,0.11499591928483394,Not significant,False
+meta_R_ASP1DC,Aspartate 1-decarboxylase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_ASP3H,L Aspartate 3 hydroxylase,Amino acid / peptide,0.009598267470806415,MSSA-enriched,True
+meta_R_ASPTA,Aspartate transaminase,Amino acid / peptide,0.668500231444742,Not significant,False
+meta_R_ASR,Arsenate reductase,Energy / redox,0.010033313090716632,MSSA-enriched,True
+meta_R_ASR2,Arsenate reductase (thioredoxin),Energy / redox,0.629789118928921,Not significant,False
+meta_R_ATHRDHr,L-allo-threonine dehydrogenase,Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ATPS4rpp,ATP synthase (four protons for one ATP) (periplasm),Transport,0.6264547406064334,Not significant,False
+meta_R_ATPX5P,ATP pyridoxal 5'-phosphotransferase ,Nucleotide / folate,0.00013994515859377105,MSSA-enriched,True
+meta_R_BALAt2pp,Beta-alanine transport in via proton symport (periplasm),Transport,0.00025956244261897394,MSSA-enriched,True
+meta_R_BCOALIG,Benzoate CoA ligase,Aromatic / other degradation,0.8199280876523766,Not significant,False
+meta_R_BCT1_syn,Bicarbonate transport via ABC system (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_BDH,3-HYDROXYBUTYRATE-DEHYDROGENASE-RXN,Energy / redox,0.01834855335313179,MRSA-enriched,True
+meta_R_BKDA2,BKDA2,Unassigned,0.7151642756261155,Not significant,False
+meta_R_BKDC,BKDC,Unassigned,0.17575444763258186,Not significant,False
+meta_R_BKDC1,S-2-methylbutanoyl-CoA enzyme N6-dihydrolipoyllysine ,Amino acid / peptide,0.2979016654687498,Not significant,False
+meta_R_BSCT,Benzoylsuccinyl-CoA thiolase,Aromatic / other degradation,0.07304764294324756,Not significant,False
+meta_R_BTCR,BTCR,Unassigned,0.7940640249780232,Not significant,False
+meta_R_BTDD_RR, R R  butanediol dehydrogenase,Energy / redox,0.6529541667565859,Not significant,False
+meta_R_BTNTe,Release of biotin across the basolatral membrane,Cofactor / vitamin,0.7151642756261155,Not significant,False
+meta_R_BTNt,Biotin ABC transporter ,Transport,0.7151642756261155,Not significant,False
+meta_R_BTS,Butanol synthase,Other / mixed,0.0014583899711880796,MRSA-enriched,True
+meta_R_BTS2,Biotin synthase (ala-L producing),Cofactor / vitamin,0.5691215289848578,Not significant,False
+meta_R_BTS_1,Biotin synthase,Cofactor / vitamin,0.6529541667565859,Not significant,False
+meta_R_BTS_nadph,Butanol synthase (NADPH),Energy / redox,0.0014583899711880796,MRSA-enriched,True
+meta_R_BUTCT,Acetyl-CoA:butyrate-CoA transferase,Other / mixed,0.7151642756261155,Not significant,False
+meta_R_BUTH,BUTH,Unassigned,0.7940640249780232,Not significant,False
+meta_R_BZ12DOX,"Benzoate 1,2-dioxygenase",Energy / redox,0.7151642756261155,Not significant,False
+meta_R_BZALt,Benzaldehyde transport,Transport,0.04146222222511006,MRSA-enriched,True
+meta_R_BZDH,Benzaldehyde dehydrogenase,Energy / redox,0.04146222222511006,MRSA-enriched,True
+meta_R_BZDIOLDH,"1,2-dihydrodihydroxybenzoate dehydrogenase",Energy / redox,0.7151642756261155,Not significant,False
+meta_R_BZSCD,Benzylsuccinyl-CoA dehydrogenase,Energy / redox,0.7631683795710429,Not significant,False
+meta_R_BZSCT,Benzylsuccinate CoA-transferase,Energy / redox,0.7631683795710429,Not significant,False
+meta_R_BZSS,Benzylsuccinate synthase,Energy / redox,0.7631683795710429,Not significant,False
+meta_R_BZt,Benzoate transport (diffusion),Transport,0.0217223461849393,MRSA-enriched,True
+meta_R_BZt2_pp,Benzoate transport in via proton symport  2H ,Transport,0.8254491230485884,Not significant,False
+meta_R_CA2abc,Calcium transport via ABC system,Transport,6.0263717728963944e-05,MRSA-enriched,True
+meta_R_CAt6,CAt6,Unassigned,3.3469219528349976e-06,MSSA-enriched,True
+meta_R_CAt6pp,Calcium / sodium antiporter (1:1),Transport,0.30591720078450396,Not significant,False
+meta_R_CBMD,Carbamate deaminase,Amino acid / peptide,0.14628486122014348,Not significant,False
+meta_R_CBMK4,Carbamate kinase,Nucleotide / folate,2.4464600536460677e-08,MSSA-enriched,True
+meta_R_CBMKr,Carbamate kinase,Nucleotide / folate,0.004978382889730695,MRSA-enriched,True
+meta_R_CCPpp,Cytochrome c peroxidase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_CD2abc1,Cadmium transport out via ABC system,Transport,1.7041975257073585e-11,MRSA-enriched,True
+meta_R_CD2t3pp,Cadmium (Cd+2) transport out via proton antiport (periplasm),Transport,0.008557169128976324,MSSA-enriched,True
+meta_R_CD2t4,Cadminum transport out via antiport,Transport,8.899549256685786e-05,MSSA-enriched,True
+meta_R_CD2t4pp,Cadmium (Cd+2) transport out via proton antiport (periplasm),Transport,0.0057004167347896005,MSSA-enriched,True
+meta_R_CD2t5,Cadmium  Cd2  transport out via proton antiport  cytosolexternal ,Transport,0.8045649467795569,Not significant,False
+meta_R_CD2t6,Cadmium  Cd2  transport out via proton antiport  periplasmexternal ,Transport,0.8045649467795569,Not significant,False
+meta_R_CDAPPA120,CDP-Diacylglycerol pyrophostatase (n-C12:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CDAPPA140,CDP-Diacylglycerol pyrophostatase (n-C14:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CDAPPA160,CDP-Diacylglycerol pyrophostatase (n-C16:0),Lipid / cell envelope,0.8234312905313647,Not significant,False
+meta_R_CDAPPA161,CDP-Diacylglycerol pyrophostatase (n-C16:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CDAPPA180,CDP-Diacylglycerol pyrophostatase (n-C18:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CDAPPA181,CDP-Diacylglycerol pyrophostatase (n-C18:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CDPMEK_1,4-(cytidine 5'-diphospho)-2-C-methyl-D-erythritol kinase,Nucleotide / folate,0.6185832458789086,Not significant,False
+meta_R_CDPPT160,CDPPT160,Unassigned,0.006441855716567238,MSSA-enriched,True
+meta_R_CELASEpp,Endo 1 4 D glucanase cellolose ,Unassigned,0.6529541667565859,Not significant,False
+meta_R_CELLB_Et,Cellobiose transport (transport mechanism unknown - evidence from biolog data),Transport,0.21746341868231447,Not significant,False
+meta_R_CELLS,Cellulose synthase  UDP forming ,Nucleotide / folate,0.008002801185563515,MRSA-enriched,True
+meta_R_CELLex,Cellulose export system,Transport,0.009866810243015983,MRSA-enriched,True
+meta_R_CEPA,Cellobiose phosphorylase,Unassigned,0.21746341868231447,Not significant,False
+meta_R_CH4St,Methanethiol diffusion,Transport,0.28898346238151396,Not significant,False
+meta_R_CHCD,MNXR22345,Unassigned,0.7151642756261155,Not significant,False
+meta_R_CHCOAL,6-carboxyhexanoate-CoA ligase,Unassigned,0.8009342502132059,Not significant,False
+meta_R_CHLabc_rev,T00114b,Unassigned,0.6529541667565859,Not significant,False
+meta_R_CHLt2pp,Choline transport via proton symport (periplasm),Transport,0.9412192971208243,Not significant,False
+meta_R_CHLt3pp,Choline transport via proton antiport (periplasm),Transport,5.173731980363363e-12,MRSA-enriched,True
+meta_R_CHOL1,MNXR19104,Unassigned,0.7151642756261155,Not significant,False
+meta_R_CHOLCOA,MNXR87732,Unassigned,0.7151642756261155,Not significant,False
+meta_R_CHOLSH,CHOLINE-SULFATASE-RXN,Unassigned,0.024835464603888077,MSSA-enriched,True
+meta_R_CHOLSabc_1,Choline sulfate transport in via ABC system,Transport,0.024835464603888077,MSSA-enriched,True
+meta_R_CHOLt4ipp,Choline  sodium cotransport,Transport,3.734619276746719e-10,MRSA-enriched,True
+meta_R_CHORt2,Chorismate transport inout via proton symport,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CITDAPPD,"Citryl-L2,3-diamino-propionic acid decarboxylase",Other / mixed,0.6529541667565859,Not significant,False
+meta_R_CITDAPPS,"Citryl-L2,3-diamino-propionic acid Synthase",Other / mixed,0.6529541667565859,Not significant,False
+meta_R_CITt14,Citrate transport in via Ca complex,Transport,0.2397758115503176,Not significant,False
+meta_R_CITt3,Citrate transport out via proton antiport,Transport,0.6582069536324606,Not significant,False
+meta_R_CITt3pp,Citrate transport out via proton antiport (periplasm),Transport,0.021833168631633378,MRSA-enriched,True
+meta_R_CITt4pp,Citrate transport via sodium symport periplasm ,Transport,0.7472203170930264,Not significant,False
+meta_R_CITt7pp,Citrate transport via succinate antiport (periplasm),Transport,0.4801750470096898,Not significant,False
+meta_R_CLPNS160,Cardiolipin synthase (n-C16:0),Lipid / cell envelope,0.8045649467795569,Not significant,False
+meta_R_CLS,CLS,Unassigned,0.8045649467795569,Not significant,False
+meta_R_CLt3_2pp,Chloride transport out via proton antiport (2:1) (periplasm),Transport,0.668500231444742,Not significant,False
+meta_R_CLtipp,Chloride ion transport in via diffusion (periplasm),Transport,0.08975450344951612,Not significant,False
+meta_R_CMCBTFL,CMCBTFL,Unassigned,1.051346163464842e-12,MRSA-enriched,True
+meta_R_CMCBTFR2,Carboxymycobactin reductase  fmn ,Energy / redox,0.25216336324085037,Not significant,False
+meta_R_CMCBTFU,CMCBTFU,Unassigned,1.051346163464842e-12,MRSA-enriched,True
+meta_R_CMCBTFexs,Carboxymycobactin Fe loading reaction  spontaneous ,Unassigned,0.36957259716827867,Not significant,False
+meta_R_CMCMSAD,4 carboxy 2 hydroxymuconate 6 semialdehyde dehydrogenase,Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CMHMI,5 carboxymethyl 2 hydroxymuconate delta isomerase,Aromatic / other degradation,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CMLDC,4 carboxymuconolactone decarboxylase,Other / mixed,2.1240248391701484e-12,MRSA-enriched,True
+meta_R_CMPN,CMP nucleosidase,Nucleotide / folate,0.31153872860577153,Not significant,False
+meta_R_CO23OC,Catechol oxygen 2 3-oxidoreductasedecyclizing ,Energy / redox,2.6270264592281896e-05,MSSA-enriched,True
+meta_R_CO2FO,CO2FO,Unassigned,0.8098634635126737,Not significant,False
+meta_R_CO2t,CO2 transporter via diffusion,Transport,0.056521577479360784,Not significant,False
+meta_R_COAt,COAt,Cofactor / vitamin,1.7627680923668175e-08,MSSA-enriched,True
+meta_R_COBALT2t3pp,Cobalt (Co+2) transport out via proton antiport (periplasm),Transport,0.17362558385286023,Not significant,False
+meta_R_COBALTt4pp,Cobalt transport out via proton antiporter (periplasm),Transport,0.01741444676388645,MSSA-enriched,True
+meta_R_COCO2,MNXR26399,Unassigned,0.02785926117872631,MRSA-enriched,True
+meta_R_COt,CO transporter via diffusion,Transport,0.48565431309345825,Not significant,False
+meta_R_CPGNR3,Coprogen(Fe(III)) reductase,Energy / redox,0.020253815255391765,MSSA-enriched,True
+meta_R_CPGNexs,Coprogen Fe-loading reaction (spontaneaous),Unassigned,0.42221186743937006,Not significant,False
+meta_R_CPGNtonex,Coprogen transport via ton system (extracellular),Transport,0.020253815255391765,MSSA-enriched,True
+meta_R_CPK1,Adenylate kinase,Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_CPP3FC,Coproporphyrin III ferrochelatas,Cofactor / vitamin,0.6529541667565859,Not significant,False
+meta_R_CPP3O1,Coproporphyrinogen III oxidase,Energy / redox,0.6529541667565859,Not significant,False
+meta_R_CPPPGO,Coproporphyrinogen oxidase (O2 required),Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CREAT,Creatinase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_CRNCBCT,Crotonobetainyl-CoA: carnitine CoA transferase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CRNCDH,Carnityl-CoA dehydratse,Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CRNDH,Carnitine 3 dehydrogenase,Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CRNabc,L-carnitine transport via ABC system,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CRO4t3pp,Chromate transport out via proton antiport (cytoplasm to periplasm),Transport,0.33024245330374974,Not significant,False
+meta_R_CSNt2,Cytosine transport in via proton symport,Transport,0.651226704609428,Not significant,False
+meta_R_CTBTabc,Crotonobetaine transport in via ABC system,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CTECOAI6,3-cis-2-trans-enoyl-CoA isomerase,Other / mixed,0.00036780333631245525,MSSA-enriched,True
+meta_R_CTECOAI7,3-cis-2-trans-enoyl-CoA isomerase,Other / mixed,0.2698393717459552,Not significant,False
+meta_R_CTECOAI8,3-cis-2-trans-enoyl-CoA isomerase,Other / mixed,0.6931398684538967,Not significant,False
+meta_R_CTPS1_2,CTP synthase (NH3),Nucleotide / folate,0.3247133973185645,Not significant,False
+meta_R_CU1Opp,Cuprous Oxidase (Cu+1),Energy / redox,0.0036352250893408712,MSSA-enriched,True
+meta_R_CU2t4pp,Copper  Cu2  transport out via proton antiport  periplasm ,Transport,0.5636412195473642,Not significant,False
+meta_R_CU2tonex,Cupper transport via ton system  extracellular ,Transport,0.8045649467795569,Not significant,False
+meta_R_CYANST,Cyanide sulfurtransferase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CYANt2pp,Cyanate transport via proton symport  periplasm ,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_CYO1_KT,Ubiquinol   cytochrome c reductase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_CYP1,MNXR19061,Unassigned,0.7151642756261155,Not significant,False
+meta_R_CYP2,CYP2,Unassigned,0.7151642756261155,Not significant,False
+meta_R_CYP3,CYP3,Unassigned,0.7151642756261155,Not significant,False
+meta_R_CYSDSF,Cysteine desulfurase,Amino acid / peptide,0.45840075549729403,Not significant,False
+meta_R_CYSGL,Cystathionine gamma-lyase,Other / mixed,0.5636412195473642,Not significant,False
+meta_R_CYSS,Cysteine synthase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_CYSTA,Cysteine transaminase,Amino acid / peptide,0.3721188973648228,Not significant,False
+meta_R_CYSabc2pp,L-cysteine export via ABC system (cytoplasm to periplasm),Transport,0.16230964543274207,Not significant,False
+meta_R_CYTBD,Cytochrome oxidase bd (ubiquinol-8: 2 protons),Transport,0.6529541667565859,Not significant,False
+meta_R_CYTBD2pp,Cytochrome oxidase bd (menaquinol-8: 2 protons) (periplasm),Transport,0.7839708494207819,Not significant,False
+meta_R_CYTBDpp,Cytochrome oxidase bd (ubiquinol-8: 2 protons) (periplasm),Transport,0.5636412195473642,Not significant,False
+meta_R_CYTBO3_4pp,Cytochrome oxidase bo3 (ubiquinol-8: 4 protons) (periplasm),Transport,0.06363840467949386,Not significant,False
+meta_R_CYTD,Cytidine deaminase,Amino acid / peptide,0.7631683795710429,Not significant,False
+meta_R_CYTDH,Cytidine hydrolase,Other / mixed,0.6698421363879683,Not significant,False
+meta_R_CYTDt2,Cytidine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_CYTMQOR3pp,Menaquinone cytochrome oxidoreductase (periplasmic) 3 proton translocated / 2e-,Transport,0.749628952239817,Not significant,False
+meta_R_CYTOM,Cytosine 5 methyltransferase,Nucleotide / folate,0.5706371191845743,Not significant,False
+meta_R_Clt,Major Facilitator(MFS) TCDB:2.A.1.14.6,Transport,0.08975450344951612,Not significant,False
+meta_R_Cobalt2abcppI,Cobalt II transport via ABC system periplasm I,Transport,0.1994442915686834,Not significant,False
+meta_R_Cuabc,Copper transport via ABC system,Transport,0.1631671190972023,Not significant,False
+meta_R_Cut1,Copper export via ATPase,Transport,0.6264547406064334,Not significant,False
+meta_R_D5KGK,2-Deoxy-5-Keto-D-gluconate kinase,Nucleotide / folate,0.06657807046576747,Not significant,False
+meta_R_D5KGPA,2-Deoxy-5-keto-D-gluconate 6-phosphate aldolase,Transport,0.06657807046576747,Not significant,False
+meta_R_DAAD,D-Amino acid dehydrogenase,Energy / redox,0.9914411930398045,Not significant,False
+meta_R_DAAD4,D Amino acid dehydrogenase  D met ,Energy / redox,0.17475015023360424,Not significant,False
+meta_R_DAAD5,D Amino acid dehydrogenase  orn D ,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_DAAD8,D Amino acid dehydrogenase  ser D ,Energy / redox,0.22453046326245257,Not significant,False
+meta_R_DABAAT2,DABA aminotransferase,Amino acid / peptide,0.009598267470806415,MSSA-enriched,True
+meta_R_DACL,DACL,Unassigned,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DACTt3,Diacetyl transport out via proton antiport,Transport,0.24021323610269218,Not significant,False
+meta_R_DADA,Deoxyadenosine deaminase,Amino acid / peptide,2.1735510934320203e-07,MRSA-enriched,True
+meta_R_DADNK,Deoxyadenosine kinase,Nucleotide / folate,0.2698393717459552,Not significant,False
+meta_R_DADNK_1,Deoxyadenosine kinase,Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_DADNt2,Deoxyadenosine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_DAGK,Diacylglycerol kinase,Nucleotide / folate,0.16675054063677522,Not significant,False
+meta_R_DAGK120,Diacylglycerol kinase (n-C12:0),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DAGK140,Diacylglycerol kinase (n-C14:0),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DAGK141,Diacylglycerol kinase (n-C14:1),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DAGK160,Diacylglycerol kinase (n-C16:0),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DAGK161,Diacylglycerol kinase (n-C16:1),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DAGK180,Diacylglycerol kinase (n-C18:0),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DAGK181,Diacylglycerol kinase (n-C18:1),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DALAt2pp,D-alanine transport in via proton symport (periplasm),Transport,0.6178946182855315,Not significant,False
+meta_R_DAPADHL,DAPAS,Unassigned,0.6529541667565859,Not significant,False
+meta_R_DAPAT,Cadaverine aminotranferase,Unassigned,0.7528669687969022,Not significant,False
+meta_R_DARBt2rpp,D-arabinose transport via proton symport (periplasm),Transport,0.000847108208095915,MRSA-enriched,True
+meta_R_DARBt3ipp,D-arabinose transport via proton antiport (periplasm),Transport,0.39851457830142645,Not significant,False
+meta_R_DASYN120,CDP-diacylglycerol synthetase (n-C12:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DASYN140,CDP-diacylglycerol synthetase (n-C14:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DASYN160,CDP-diacylglycerol synthetase (n-C16:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DASYN161,CDP-diacylglycerol synthetase (n-C16:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DASYN180,CDP-diacylglycerol synthetase (n-C18:0),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DASYN181,CDP-diacylglycerol synthetase (n-C18:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DBTS,Dethiobiotin synthase,Cofactor / vitamin,0.8009342502132059,Not significant,False
+meta_R_DCTPD2,DCTP deaminase,Nucleotide / folate,0.11042556328119199,Not significant,False
+meta_R_DCYTD,Deoxycytidine deaminase,Amino acid / peptide,0.7631683795710429,Not significant,False
+meta_R_DCYTt2,Deoxycytidine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_DDCAt2pp,Dodecanoate transport via proton symport,Transport,9.953494282022092e-05,MSSA-enriched,True
+meta_R_DDCAtexi,Fatty acid (dodecanoate) transport via facilitated irreversible diffusion (extracellular to periplasm),Transport,0.8481502270733855,Not significant,False
+meta_R_DDGALK,2-dehydro-3-deoxygalactonokinase,Nucleotide / folate,0.6264547406064334,Not significant,False
+meta_R_DDGLCNt2r,"2-dehydro-3-deoxy-D-gluconate transport via proton symport, reversible",Transport,0.8438273433558632,Not significant,False
+meta_R_DDGLK,2-dehydro-3-deoxygluconokinase,Nucleotide / folate,0.7151642756261155,Not significant,False
+meta_R_DDPGALA,2-dehydro-3-deoxy-6-phosphogalactonate aldolase,Other / mixed,0.6264547406064334,Not significant,False
+meta_R_DGNSK_1,ATP deoxyguanosine 5'-phosphotransferase ,Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_DGSNt2,Deoxyguanosine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_DH23t,DH23t,Unassigned,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DH4MCHCDH,1 2 dihydrodihydroxybenzoate dehydrogenase,Energy / redox,3.392657277799752e-05,MSSA-enriched,True
+meta_R_DHAD1,"Dihydroxy-acid dehydratase (2,3-dihydroxy-3-methylbutanoate)",Other / mixed,0.668500231444742,Not significant,False
+meta_R_DHAPtr,Transport of Dihydroxyacetone Phosphate,Transport,0.5691215289848578,Not significant,False
+meta_R_DHAt,Dihydroxyacetone transport via facilitated diffusion,Transport,0.8045649467795569,Not significant,False
+meta_R_DHBD,"2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase",Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DHBSZ3FEexs,23dhbsz3 Fe III sequestration,Unassigned,0.31615009510790043,Not significant,False
+meta_R_DHEDAA,"2,4-dihydroxyhept-2-ene-1,7-dioic acid aldolase",Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DHFOR,Dihydrofolate:NAD+ oxidoreductase,Energy / redox,0.007111330377641902,MSSA-enriched,True
+meta_R_DHFR2i,Dihydrofolate reductase (NAD+),Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_DHNAOT,"1,4-dihydroxy-2-naphthoate octaprenyltransferase",Other / mixed,0.00516516436918818,MSSA-enriched,True
+meta_R_DHNAOT4,"1,4-dihydroxy-2-naphthoate octaprenyltransferase",Other / mixed,0.02107967087157695,MSSA-enriched,True
+meta_R_DHNPA2r,Dihydroneopterin aldolase reversible,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_DHNPA_1,Dihydroneopterin aldolase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_DHORD5,Dihydroorotic acid (menaquinone-8),Energy / redox,0.9070697059962645,Not significant,False
+meta_R_DHORDfum,Fumarate dependent DHORD,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_DHPDO,3 4 dihydroxyphenylacetate 2 3 dioxygenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_DHPS,Dihydropteroate synthase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_DHPS2,Dihydropteroate synthase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_DHPTDCs,"4,5-dihydroxy-2,3-pentanedione cyclization (spontaneous)",Unassigned,0.6990182284553095,Not significant,False
+meta_R_DHPTDCs2,"4,5-dihydroxy-2,3-pentanedione cyclization (spontaneous)",Unassigned,0.3014971800831878,Not significant,False
+meta_R_DHPt,DHPt,Unassigned,0.7055792103850741,Not significant,False
+meta_R_DHSKDH,Dehydroshikimate dehydratase,Other / mixed,0.7151642756261155,Not significant,False
+meta_R_DIACTt,Diacetyl diffusion,Transport,0.8770714648656982,Not significant,False
+meta_R_DINSt2,Deoxyinosine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_DKDID,"D-2,3-Diketo 4-deoxy-epi-inositol dehydratase",Carbohydrate / central carbon,0.06657807046576747,Not significant,False
+meta_R_DKGLCNR1,"2,5-diketo-D-gluconate reductase",Energy / redox,0.00010972567691169029,MSSA-enriched,True
+meta_R_DKGLCNR2x,"2,5-diketo-D-gluconate reductase (NADH)",Energy / redox,0.42221186743937006,Not significant,False
+meta_R_DKGLCNR2y,"2,5-diketo-D-gluconate reductase (NADPH)",Energy / redox,0.42221186743937006,Not significant,False
+meta_R_DKGLCNR3,2 5 diketo D gluconate reductase,Energy / redox,0.6264547406064334,Not significant,False
+meta_R_DKMPPD,"2,3-diketo-5-methylthio-1-phosphopentane degradation reaction",Unassigned,0.3428667459415206,Not significant,False
+meta_R_DKMPPD3,"2,3-diketo-5-methylthio-1-phosphopentane degradation reaction",Unassigned,0.7151642756261155,Not significant,False
+meta_R_DLMETR,Methionine racemase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_DMGDH2,Dimethylglycine dehydrogenase,Energy / redox,0.5044722637165042,Not significant,False
+meta_R_DMPPS,1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (dmpp),Transport,0.6185832458789086,Not significant,False
+meta_R_DNADDP,Deamino-NAD+ nucleotidohydrolase,Cofactor / vitamin,0.6063042307220776,Not significant,False
+meta_R_DR1ORx,D-Ribitol-5-phosphate NAD 2-oxidoreductase ,Transport,0.6582069536324606,Not significant,False
+meta_R_DR1ORy,D-Ribitol-5-phosphate NADP 2-oxidoreductase ,Transport,0.6582069536324606,Not significant,False
+meta_R_DRBK,Deoxyribokinase,Nucleotide / folate,0.5124158997343463,Not significant,False
+meta_R_DSERDHr,D-serine dehydrogenase,Energy / redox,0.5124158997343463,Not significant,False
+meta_R_DSERt2pp,D-serine transport in via proton symport (periplasm),Transport,0.00020016815864618711,MSSA-enriched,True
+meta_R_DURADx,Dihydrouracil dehydrogenase (NAD),Energy / redox,0.8697691428007055,Not significant,False
+meta_R_DURIPP,Deoxyuridine phosphorylase,Unassigned,0.20326543696695737,Not significant,False
+meta_R_DURIt2,Deoxyuridine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_DUTCP,DUTP:cytidine 5'-phosphotransferase,Nucleotide / folate,0.09220202964416621,Not significant,False
+meta_R_DUTPDP,DUTP diphosphatase,Nucleotide / folate,0.7417536928196092,Not significant,False
+meta_R_DUTPDP_1,DUTP diphosphatase,Nucleotide / folate,8.600319548180363e-22,MRSA-enriched,True
+meta_R_DXPRIi,1-deoxy-D-xylulose reductoisomerase,Carbohydrate / central carbon,0.6185832458789086,Not significant,False
+meta_R_DXPS,1-deoxy-D-xylulose 5-phosphate synthase,Transport,0.6687188329629341,Not significant,False
+meta_R_DXYLK,1-Deoxy-D-xylulose kinase,Nucleotide / folate,0.37668780558541753,Not significant,False
+meta_R_DXYLTD,D-xylonate dehydratase,Other / mixed,0.746757672949677,Not significant,False
+meta_R_D_LACt2,D lactate transport via proton symport,Transport,0.008150745126525055,MRSA-enriched,True
+meta_R_D_LACt2pp,D-lactate transport via proton symport (periplasm),Transport,0.032240064448871626,MRSA-enriched,True
+meta_R_E4PD,Erythrose 4-phosphate dehydrogenase,Transport,0.7151642756261155,Not significant,False
+meta_R_EAR80x,Enoyl-[acyl-carrier-protein] reductase (NADH) (n-C8:0),Energy / redox,0.00010972567691169029,MRSA-enriched,True
+meta_R_EAR80y,Enoyl-[acyl-carrier-protein] reductase (NADPH) (n-C8:0),Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ECHA191,ECHA191,Unassigned,0.7151642756261155,Not significant,False
+meta_R_ECHA192,ECHA192,Unassigned,0.7151642756261155,Not significant,False
+meta_R_ECHA193,ECHA193,Unassigned,0.7151642756261155,Not significant,False
+meta_R_ECHA20,MNXR84970,Unassigned,0.7151642756261155,Not significant,False
+meta_R_ECOAH1,3-hydroxyacyl-CoA dehydratase (3-hydroxybutanoyl-CoA),Lipid / cell envelope,0.8045649467795569,Not significant,False
+meta_R_ECOAH12,3-hydroxyacyl-CoA dehydratase (3-hydroxyisobutyryl-CoA) (mitochondria),Lipid / cell envelope,7.275331736970198e-05,MSSA-enriched,True
+meta_R_ECOAH14,3 hydroxyacyl CoA dehydratase  3 hydroxyheptanoyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH15,3 hydroxyacyl CoA dehydratase  3 hydroxynonanoyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH1_1,3 hydroxyacyl CoA dehydratase  3 hydroxybutanoyl CoA ,Lipid / cell envelope,0.00013947524209452587,MRSA-enriched,True
+meta_R_ECOAH2,3-hydroxyacyl-CoA dehydratase (3-hydroxyhexanoyl-CoA),Lipid / cell envelope,0.8045649467795569,Not significant,False
+meta_R_ECOAH23,3 hydroxyacyl CoA dehydratase  3 hydroxy 6 acetylthiohexanoyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH25,3 hydroxyacyl CoA dehydratase  3 hydroxy  11Z  octadecenyl CoA ,Lipid / cell envelope,0.2698393717459552,Not significant,False
+meta_R_ECOAH27,3 hydroxyacyl CoA dehydratase  3 hydroxy  7Z  tetradecenyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH28,3 hydroxyacyl CoA dehydratase  3 hydroxy  5Z  dodedecenyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH29,3 hydroxyacyl CoA dehydratase  3 hydroxy  9Z  octadecenyl CoA ,Lipid / cell envelope,0.47192248217051336,Not significant,False
+meta_R_ECOAH2c,Enoyl CoA hydratase  bacterial,Other / mixed,0.551844002816784,Not significant,False
+meta_R_ECOAH3,3-hydroxyacyl-CoA dehydratase (3-hydroxyoctanoyl-CoA),Lipid / cell envelope,0.00045953813327560686,MSSA-enriched,True
+meta_R_ECOAH30,3 hydroxyacyl CoA dehydratase  3 hydroxy  7Z  hexadecenyl CoA ,Lipid / cell envelope,0.47192248217051336,Not significant,False
+meta_R_ECOAH31,3 hydroxyacyl CoA dehydratase  3 hydroxy  5Z  tetradecenyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH36,3 hydroxyacyl CoA dehydratase  3 hydroxy  5Z 8Z  tetradec dienyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH37,3 hydroxyacyl CoA dehydratase  3 hydroxy  6Z  dodedecenyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH38,3 hydroxyacyl CoA dehydratase  3 hydroxy  4Z  decenyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_ECOAH4,3-hydroxyacyl-CoA dehydratase (3-hydroxydecanoyl-CoA),Lipid / cell envelope,0.018408325513295305,MRSA-enriched,True
+meta_R_ECOAH5,3-hydroxyacyl-CoA dehydratase (3-hydroxydodecanoyl-CoA),Lipid / cell envelope,0.3680652599402772,Not significant,False
+meta_R_ECOAH5_1,3 hydroxyacyl CoA dehydratase  3 hydroxydodecanoyl CoA ,Lipid / cell envelope,0.0003133062346571995,MSSA-enriched,True
+meta_R_ECOAH6,3-hydroxyacyl-CoA dehydratase (3-hydroxytetradecanoyl-CoA),Lipid / cell envelope,0.0006504003062044328,MSSA-enriched,True
+meta_R_ECOAH7,3-hydroxyacyl-CoA dehydratase (3-hydroxyhexadecanoyl-CoA),Lipid / cell envelope,0.5636412195473642,Not significant,False
+meta_R_ECOAH8,3-hydroxyacyl-CoA dehydratase (3-hydroxyoctadecanoyl-CoA),Lipid / cell envelope,0.6931398684538967,Not significant,False
+meta_R_ECOAH9ir,2 Methylprop 2 enoyl CoA  2 Methylbut 2 enoyl CoA ,Unassigned,0.6159355319824252,Not significant,False
+meta_R_EDA,2-dehydro-3-deoxy-phosphogluconate aldolase,Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_ENTERGLCT1,Glycosyl transferase,Carbohydrate / central carbon,0.22399662873883935,Not significant,False
+meta_R_ENTERGLCT2,Glycosyl transferase,Carbohydrate / central carbon,0.22399662873883935,Not significant,False
+meta_R_ENTERHpp,Enterobactin hydrolase,Cofactor / vitamin,0.44147549532342717,Not significant,False
+meta_R_ETHAt,Ethanolamine transport via diffusion  extracellular ,Transport,0.19654680094694116,Not significant,False
+meta_R_ETHAt2pp,Ethanolamine transport in via proton symport,Transport,0.6529541667565859,Not significant,False
+meta_R_ETHAt6,Ethanolamine transport inout via proton symport,Transport,0.23368335888436462,Not significant,False
+meta_R_ETOHt,Ethanol reversible transport,Transport,0.16240632818937806,Not significant,False
+meta_R_ETOHt2r,Ethanol reversible transport via proton symport,Transport,0.8045649467795569,Not significant,False
+meta_R_ETOHt2rpp,Ethanol reversible transport via proton symport (periplasm),Transport,0.778242565028427,Not significant,False
+meta_R_ETOHtrpp,Ethanol reversible transport via diffusion (periplasm),Transport,4.4601781657022704e-10,MRSA-enriched,True
+meta_R_F6PA,Fructose 6-phosphate aldolase,Transport,0.406555405619932,Not significant,False
+meta_R_F6Pt6_2,Fructose 6 phosphate transport via phosphate antiport,Transport,0.030999823753928898,MRSA-enriched,True
+meta_R_FA120ACPHi,Fatty-acyl-ACP hydrolase,Lipid / cell envelope,0.7494319269197929,Not significant,False
+meta_R_FA141ACPHi,Fatty-acyl-ACP hydrolase,Lipid / cell envelope,0.008889567789721808,MSSA-enriched,True
+meta_R_FA80ACPHi,Fatty-acyl-ACP hydrolase,Lipid / cell envelope,0.0009247288407532905,MSSA-enriched,True
+meta_R_FACOAE100,Fatty-acid-CoA thioesterase (decanoate),Lipid / cell envelope,2.5902121613897797e-06,MSSA-enriched,True
+meta_R_FACOAE120,Fatty-acid-CoA thioesterase (dodecanoate),Lipid / cell envelope,0.4059480145864619,Not significant,False
+meta_R_FACOAE141,Fatty-acid-CoA thioesterase (tetradecenoate),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_FACOAE180,Fatty-acid-CoA thioesterase (octadecanoate),Lipid / cell envelope,0.5636412195473642,Not significant,False
+meta_R_FACOAE181,Fatty-acid-CoA thioesterase (octadecenoate),Lipid / cell envelope,0.17362558385286023,Not significant,False
+meta_R_FACOAL100t2pp,Fatty-acid-CoA ligase (decanoate transport via vectoral Co-A coupling),Transport,0.606276094913033,Not significant,False
+meta_R_FACOAL120t2pp,Fatty-acid-CoA ligase (dodecanoate transport via vectoral Co-A coupling),Transport,0.606276094913033,Not significant,False
+meta_R_FACOAL140t2pp,Fatty-acid-CoA ligase (tetradecanoate transport via vectoral Co-A coupling),Transport,0.00887062911391081,MRSA-enriched,True
+meta_R_FACOAL141,Fatty acid  CoA ligase  tetradecenoate ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FACOAL141t2pp,Fatty-acid-CoA ligase (tetradecenoate transport via vectoral Co-A coupling),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_FACOAL160t2pp,Fatty-acid-CoA ligase (hexadecanoate transport via vectoral Co-A coupling),Transport,0.651226704609428,Not significant,False
+meta_R_FACOAL161t2pp,Fatty-acid-CoA ligase (hexadecenoate transport via vectoral Co-A coupling),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_FACOAL180,Fatty acid  CoA ligase  octadecanoate ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FACOAL180t2pp,Fatty-acid-CoA ligase (octadecanoate transport via vectoral Co-A coupling),Transport,0.606276094913033,Not significant,False
+meta_R_FACOAL181,Fatty acid  CoA ligase  octadecenoate ,Lipid / cell envelope,0.16240632818937806,Not significant,False
+meta_R_FACOAL181t2pp,Fatty-acid-CoA ligase (octadecenoate transport via vectoral Co-A coupling),Transport,0.606276094913033,Not significant,False
+meta_R_FACOAL40It2pp,Fatty-acid--CoA ligase (isobutanoate transport via vectoral Co-A coupling),Transport,0.406555405619932,Not significant,False
+meta_R_FACOAL40t2pp,Fatty-acid--CoA ligase (butanoate transport via vectoral Co-A coupling),Transport,0.9300013319163992,Not significant,False
+meta_R_FACOAL50It2pp,Fatty-acid--CoA ligase (isovalerate transport via vectoral Co-A coupling),Transport,0.8716412959064382,Not significant,False
+meta_R_FACOAL50t2pp,Fatty-acid--CoA ligase (pentanoate / valerate transport via vectoral Co-A coupling),Transport,0.406555405619932,Not significant,False
+meta_R_FACOAL60t2pp,Fatty-acid-CoA ligase (hexanoate transport via vectoral Co-A coupling),Transport,0.606276094913033,Not significant,False
+meta_R_FACOAL80,Fatty-acid--CoA ligase (octanoate),Lipid / cell envelope,5.009186164489796e-06,MSSA-enriched,True
+meta_R_FACOAL80t2pp,Fatty-acid-CoA ligase (octanoate transport via vectoral Co-A coupling),Transport,0.606276094913033,Not significant,False
+meta_R_FACOALP80t2pp,Fatty acid  CoA ligase  Phenyl octanoate transport via vectoral Co A coupling ,Transport,0.7151642756261155,Not significant,False
+meta_R_FADB2,FADB2,Cofactor / vitamin,0.7151642756261155,Not significant,False
+meta_R_FADB3,FADB3,Cofactor / vitamin,0.7151642756261155,Not significant,False
+meta_R_FADD17,MNXR86378,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FADE233,R02661,Unassigned,0.3637496468824591,Not significant,False
+meta_R_FADE281,MNXR87732,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FADE282,MNXR87738,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FADE30,MNXR87739,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FADE51,MNXR76950,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FADE52,MNXR22325,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FADMQOR,Menaquinone:FAD oxidoreductase,Energy / redox,0.7369371078290783,Not significant,False
+meta_R_FAD_11,FAD_11,Cofactor / vitamin,0.9521800131559575,Not significant,False
+meta_R_FAD_12,FAD_12,Cofactor / vitamin,0.9521800131559575,Not significant,False
+meta_R_FAD_13,FAD_13,Cofactor / vitamin,0.9521800131559575,Not significant,False
+meta_R_FADt,"FAD transporter, periplasm",Transport,0.5636412195473642,Not significant,False
+meta_R_FALDH2,Formaldehyde dehydrogenase,Energy / redox,7.487265583376154e-05,MSSA-enriched,True
+meta_R_FALDep,Formaldehyde extrusion pump,Cofactor / vitamin,0.7151642756261155,Not significant,False
+meta_R_FALDtpp2,Formaldehyde extrusion  pp ,Cofactor / vitamin,0.7151642756261155,Not significant,False
+meta_R_FALGTHLs,Formaldehyde glutathione ligase (spontaneous),Cofactor / vitamin,7.487265583376154e-05,MSSA-enriched,True
+meta_R_FAO1,Fatty acid oxidation (tetradecanoate),Lipid / cell envelope,0.8658113775928824,Not significant,False
+meta_R_FAO10,FAO10,Unassigned,0.2408005912652027,Not significant,False
+meta_R_FAO11,FAO11,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FAO2,Fatty acid oxidation (n-C16:0),Lipid / cell envelope,0.6529541667565859,Not significant,False
+meta_R_FAO3,Fatty acid oxidation (octadecanoate),Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FAS100,Fatty acid synthase  n C100 ,Lipid / cell envelope,0.014940818862067799,MRSA-enriched,True
+meta_R_FAS120,Fatty acid synthase  n C120 ,Lipid / cell envelope,7.211189738976147e-05,MSSA-enriched,True
+meta_R_FAS140,Fatty acid synthase  n C140 ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FAS160,Fatty acid synthase  n C160 ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FAS161,Fatty acid synthase  n C161 ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FAS180,Fatty acid synthase  n C180 ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FAS181,Fatty acid synthase  n C181 ,Lipid / cell envelope,0.45799994537558336,Not significant,False
+meta_R_FAS80_L,Fatty acid synthase  n C80   lumped reaction,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_FASC141ACP,Fatty acid biosynthesis (n-C14:1),Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_FBACS,Ferribactin synthase  P putida specific ,Other / mixed,0.009598267470806415,MSSA-enriched,True
+meta_R_FCLT,Ferrochelatase,Unassigned,0.5636412195473642,Not significant,False
+meta_R_FDMO,FMNH2-dependent monooxygenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_FDMO2,FMNH2-dependent monooxygenase (methanesulfonate),Energy / redox,0.6581116134835142,Not significant,False
+meta_R_FDMO4,FMNH2-dependent monooxygenase (butanesulfonate),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_FDMO4_1,FMN dependent monooxygenase  taurine ,Energy / redox,0.00017008868288594917,MSSA-enriched,True
+meta_R_FDMO5_1,FMN dependent monooxygenase  sulfoacetate ,Energy / redox,0.014048200746370063,MRSA-enriched,True
+meta_R_FDMO6,FMNH2-dependent monooxygenase (sulfoacetate),Energy / redox,0.31179110880903094,Not significant,False
+meta_R_FDMO7,FMNH2 dependent dimethylsulfone monooxygenase,Energy / redox,0.0026072060084598434,MRSA-enriched,True
+meta_R_FDMO_1,FmnRD dependent monooxygenase  methanesulfonate ,Energy / redox,0.15166148990357306,Not significant,False
+meta_R_FDMOtau,FMNH2 dependent monooxygenase,Energy / redox,0.25358990316490926,Not significant,False
+meta_R_FE2t2pp,Iron (II) transport in via proton symport (periplasm),Transport,2.1617649173320545e-11,MSSA-enriched,True
+meta_R_FE2t3pp,Iron (Fe+2) transport out via proton antiport (periplasm),Transport,0.2564613503705962,Not significant,False
+meta_R_FE2t4pp,Iron(II) transport out via antiport (periplasm),Transport,0.10688746907245546,Not significant,False
+meta_R_FE3DCITCH,Ferric dicitrate chelation,Carbohydrate / central carbon,5.6941112056688116e-05,MRSA-enriched,True
+meta_R_FE3DCITR3,Ferric dicitrate reductase  fmn ,Energy / redox,0.20303794731686595,Not significant,False
+meta_R_FE3DCITR5,Ferric-dicitrate reductase via nadph,Energy / redox,0.6033821732073524,Not significant,False
+meta_R_FE3DCITabc,Iron transport from ferric-dicitrate via ABC system,Transport,0.6529541667565859,Not significant,False
+meta_R_FE3DCITexs,Dicitrate Fe(III) binding (spontaneous),Carbohydrate / central carbon,0.2472384473509496,Not significant,False
+meta_R_FE3DCITtonex,Ferric-dicitrate transport via ton system (extracellular),Transport,0.2698393717459552,Not significant,False
+meta_R_FE3HOXR3,Fe(III)hydroxamate reductase,Energy / redox,0.018328957265054735,MSSA-enriched,True
+meta_R_FE3HOXexs,Fe(III) hydroxamate Fe-loading reaction (spontaneaous),Cofactor / vitamin,0.03227719465090241,MRSA-enriched,True
+meta_R_FE3HOXtonex,Fe(III)hydroxamine transport via ton system (extracellular),Transport,0.018328957265054735,MSSA-enriched,True
+meta_R_FE3PYOVD2tonex,Ferrypioverdine  Pputida specific  Ton dependent transport,Transport,0.9070697059962645,Not significant,False
+meta_R_FE3PYOVDDR2,Ferrypyoverdine  dissociation reduction  Pputida specific ,Cofactor / vitamin,0.9070697059962645,Not significant,False
+meta_R_FE3PYOVDL2,Ferripyoverdine complex formation  P putida KT2440 specific ,Cofactor / vitamin,0.9096655837461555,Not significant,False
+meta_R_FE3abc,Iron (III) transport via ABC system,Transport,0.7151642756261155,Not significant,False
+meta_R_FECPP3O,Fe-coproporphyrin III oxidase/dehydrogenase,Energy / redox,0.6529541667565859,Not significant,False
+meta_R_FEDCabc,Iron  III  dicitrate transport via ABC system,Transport,0.6856568921672677,Not significant,False
+meta_R_FEENTERR1,Fe-enterobactin reduction (Fe(III)-unloading),Cofactor / vitamin,0.5427101600153997,Not significant,False
+meta_R_FEENTERR2,Fe-enterobactin reduction (Fe(III)-unloading),Cofactor / vitamin,0.5636412195473642,Not significant,False
+meta_R_FEENTERR3,Fe-enterobactin reduction (Fe(III)-unloading),Cofactor / vitamin,0.18620611746652005,Not significant,False
+meta_R_FEENTERexs,Enterobactin Fe(III) binding (spontaneous),Cofactor / vitamin,0.034530596819602716,MRSA-enriched,True
+meta_R_FEENTERtonex,Fe-enterobactin transport via ton system (extracellular),Transport,0.06212302672791872,Not significant,False
+meta_R_FEOXAMR3,Ferroxamine reductase,Energy / redox,0.0849371753049927,Not significant,False
+meta_R_FEOXAMexs,Ferroxamine Fe3-loading reaction (spontaneous),Unassigned,0.14891235441348216,Not significant,False
+meta_R_FEOXAMtonex,Ferroxamine transport via ton system (extracellular),Transport,0.0849371753049927,Not significant,False
+meta_R_FEROpp,Ferroxidase,Energy / redox,0.49799345941020984,Not significant,False
+meta_R_FESD1s,"Iron-sulfur cluster damage (peroxide, spontaneous)",Transport,0.09012892983371569,Not significant,False
+meta_R_FESD2s,"Iron-sulfur cluster damage (nitrous oxide, spontaneous)",Transport,0.14142959142855063,Not significant,False
+meta_R_FFSD1r,Beta-fructofuranosidase,Unassigned,0.7151642756261155,Not significant,False
+meta_R_FGLU_1,Formimidoylglutamase,Unassigned,0.5636412195473642,Not significant,False
+meta_R_FLVR,Flavin reductase,Energy / redox,0.00010616015143855797,MSSA-enriched,True
+meta_R_FLVRx,Flavin reductase (NAD),Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_FMNAT,FMN adenylyltransferase,Other / mixed,0.5837272235359511,Not significant,False
+meta_R_FMNRy,FMN reductase  NADPH dependent ,Energy / redox,8.486898269905234e-05,MSSA-enriched,True
+meta_R_FMNt,"FMN transporter, periplasm",Transport,0.5636412195473642,Not significant,False
+meta_R_FNOR,Ferredoxin---NADP+ reductase,Energy / redox,0.5374722147780217,Not significant,False
+meta_R_FOAMtrpp,Formamide transport,Transport,0.025173906301418057,MRSA-enriched,True
+meta_R_FOLR2,Folate reductase,Energy / redox,2.1215406817924034e-17,MRSA-enriched,True
+meta_R_FOLt,Folate transport via proton simport,Transport,0.5636412195473642,Not significant,False
+meta_R_FORAMD,FORAMD,Unassigned,0.022071553585456052,MSSA-enriched,True
+meta_R_FORGLUt,Transport of N-Formimidoyl-L-Glutamate,Transport,0.5636412195473642,Not significant,False
+meta_R_FRD,FRD,Unassigned,0.9580997190483497,Not significant,False
+meta_R_FRD2,Fumarate reductase,Energy / redox,0.5060580834160774,Not significant,False
+meta_R_FRD2rpp,"Fumarate reductase / succinate dehydrogenase (irreversible) (periplasmic, membrane potential dissipating)",Transport,0.7151642756261155,Not significant,False
+meta_R_FRD3,Fumarate reductase,Energy / redox,0.9614580641317089,Not significant,False
+meta_R_FRDO,FRDO,Unassigned,0.42007545702600996,Not significant,False
+meta_R_FRDx,Fumarate reductase NADH ,Energy / redox,0.10024668532535638,Not significant,False
+meta_R_FRUt3,D-fructose transport in via proton symport (periplasm),Transport,0.8045649467795569,Not significant,False
+meta_R_FTHFCL,5 formethyltetrahydrofolate cyclo ligase,Nucleotide / folate,0.16240632818937806,Not significant,False
+meta_R_FUM,Fumarase,Unassigned,0.6529541667565859,Not significant,False
+meta_R_FUMt3,FUMt3,Unassigned,0.8045649467795569,Not significant,False
+meta_R_FUMtr,Fumarate transport via diffusion (reversible),Transport,0.047808341935304595,MSSA-enriched,True
+meta_R_G3PAT141,Glycerol-3-phosphate acyltransferase (C14:1),Transport,0.8670574951420614,Not significant,False
+meta_R_G3PD6,Glycerol-3-phosphate dehydrogenase (menaquinone-8),Transport,0.651226704609428,Not significant,False
+meta_R_G3PD7,Glycerol-3-phosphate dehydrogenase (demethylmenaquinone-8),Transport,8.396935991352498e-09,MRSA-enriched,True
+meta_R_G5SADs,L-glutamate 5-semialdehyde dehydratase (spontaneous),Amino acid / peptide,6.864902908820523e-05,MRSA-enriched,True
+meta_R_G6PI2_2,G6PI2_2,Unassigned,0.9580997190483497,Not significant,False
+meta_R_G6P_Bt,G6P_Bt,Unassigned,0.9070697059962645,Not significant,False
+meta_R_G6Pt6_2,Glucose-6-phosphate transport via phosphate antiport,Transport,0.3904327485592978,Not significant,False
+meta_R_GAL6PI,Galactose-6-phosphate isomerase,Transport,0.1769512354862008,Not significant,False
+meta_R_GALCTND,Galactonate dehydratase,Other / mixed,0.6264547406064334,Not significant,False
+meta_R_GALCTNt2r,"D-galactonate transport via proton symport, reversible",Transport,0.6264547406064334,Not significant,False
+meta_R_GALKr,Galactokinase,Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_GALM1,Aldose 1-epimerase (glucose),Carbohydrate / central carbon,0.5636412195473642,Not significant,False
+meta_R_GALMAN4,Hydrolysis of galactomannan,Unassigned,0.7151642756261155,Not significant,False
+meta_R_GALMAN4abc,Galactomannan transport via ABC system,Transport,0.7151642756261155,Not significant,False
+meta_R_GALMAN6,Hydrolysis of galactomannan,Unassigned,0.6834467005581957,Not significant,False
+meta_R_GALMAN6abc,Galactomannan transport via ABC system,Transport,0.6834467005581957,Not significant,False
+meta_R_GALS3,A-galactosidase (melibiose),Unassigned,0.9716376290274202,Not significant,False
+meta_R_GALT,Galactose 1 phosphate uridylyltransferase,Transport,0.062303992786252406,Not significant,False
+meta_R_GALTpts,Galactitol transport via PEP:Pyr PTS,Transport,0.8045649467795569,Not significant,False
+meta_R_GALUR_Et,D-Galacturonate transport (transport mechanism unknown - evidence from biolog data),Transport,0.406555405619932,Not significant,False
+meta_R_GALURt2r,"D-galacturonate transport via proton symport, reversible",Transport,0.2698393717459552,Not significant,False
+meta_R_GALURt2rpp,"D-galacturonate transport via proton symport, reversible (periplasm)",Transport,0.406555405619932,Not significant,False
+meta_R_GALUi,UTP-glucose-1-phosphate uridylyltransferase (irreversible),Transport,0.9505593511205455,Not significant,False
+meta_R_GALabc,D-galactose transport via ABC system,Transport,0.651226704609428,Not significant,False
+meta_R_GALt2,D galactose transport in via proton symport,Transport,0.8533017951811376,Not significant,False
+meta_R_GALt2_3,GALt2_3,Carbohydrate / central carbon,6.864902908820523e-05,MSSA-enriched,True
+meta_R_GAPD,Glyceraldehyde-3-phosphate dehydrogenase,Transport,0.5080346489243229,Not significant,False
+meta_R_GARFT,Phosphoribosylglycinamide formyltransferase,Other / mixed,0.2408005912652027,Not significant,False
+meta_R_GART,GAR transformylase-T,Unassigned,0.35322379696936435,Not significant,False
+meta_R_GBDM,Glycine betaine demethylase,Amino acid / peptide,0.5044722637165042,Not significant,False
+meta_R_GCALDD,Glycolaldehyde dehydrogenase,Energy / redox,0.2698393717459552,Not significant,False
+meta_R_GCALDt,Glycoaldehydye reversible transport,Transport,0.00019100098907229963,MRSA-enriched,True
+meta_R_GCDH,GCDH,Unassigned,0.5636412195473642,Not significant,False
+meta_R_GDH1,Glutamate dehydrogenase (NAD),Energy / redox,0.8349968623374501,Not significant,False
+meta_R_GDOCBIK,GDOCBIK,Unassigned,0.8045649467795569,Not significant,False
+meta_R_GDPDPK,GDP diphosphokinase,Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_GDPMANNDH,GDP mannose 6 dehydrogenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_GDPMNH,GDP-mannose mannosyl hydrolase,Carbohydrate / central carbon,0.5636412195473642,Not significant,False
+meta_R_GDPMNP,GDP-mannose phyrophosphatase,Carbohydrate / central carbon,0.6529541667565859,Not significant,False
+meta_R_GK2,Guanylate kinase  GMPdATP ,Nucleotide / folate,7.487265583376154e-05,MSSA-enriched,True
+meta_R_GLCAt2,GLCAt2,Carbohydrate / central carbon,2.1735510934320203e-07,MRSA-enriched,True
+meta_R_GLCNt2r,"D-gluconate transport via proton symport, reversible",Transport,0.8444813447773679,Not significant,False
+meta_R_GLCOAS,Glutaryl-CoA synthetase,Unassigned,0.7528669687969022,Not significant,False
+meta_R_GLCOASYNT,Glutaryl CoAdihydrolipoamide S succinyltransferase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_GLCRt1,Transport by Glut-5 Transporter into Extracellular Space,Transport,9.482990371089438e-05,MSSA-enriched,True
+meta_R_GLCURDH,Glucoronate dehydrogenase,Energy / redox,0.00010493811716794988,MSSA-enriched,True
+meta_R_GLCURS1,"Alpha-glucuronidase, de-branching xylan",Unassigned,0.8254491230485884,Not significant,False
+meta_R_GLCURt2r,"D-glucuronate transport via proton symport, reversible",Transport,0.21746341868231447,Not significant,False
+meta_R_GLCURt2rpp,"D-glucuronate transport via proton symport, reversible (periplasm)",Transport,0.406555405619932,Not significant,False
+meta_R_GLCabc,D-glucose transport via ABC system,Transport,0.1769512354862008,Not significant,False
+meta_R_GLCt2pp,D-glucose transport in via proton symport (periplasm),Transport,0.8045649467795569,Not significant,False
+meta_R_GLGC,Glucose-1-phosphate adenylyltransferase,Transport,0.03569611055528295,MSSA-enriched,True
+meta_R_GLNS_1,Glutamine synthetase,Amino acid / peptide,1.0699941739744736e-08,MSSA-enriched,True
+meta_R_GLTPD,Galactitol-1-phosphate dehydrogenase,Transport,0.8045649467795569,Not significant,False
+meta_R_GLUABUTt7,4-aminobutyrate/glutamate antiport,Transport,0.5025057046998286,Not significant,False
+meta_R_GLUABUTt7pp,4-aminobutyrate/glutamate antiport (periplasm),Transport,0.6476562228717587,Not significant,False
+meta_R_GLUDC,Glutamate Decarboxylase,Amino acid / peptide,0.5636412195473642,Not significant,False
+meta_R_GLUDy_1,Glutamate dehydrogenase (NADP),Energy / redox,0.010539776723712929,MSSA-enriched,True
+meta_R_GLUKA_1,Glucokinase/hexokinase (glc-A),Nucleotide / folate,0.10177867478041028,Not significant,False
+meta_R_GLUN,Glutaminase,Unassigned,0.5636412195473642,Not significant,False
+meta_R_GLUTCOADHc,Glutaryl-CoA dehydrogenase (citosol),Energy / redox,0.5636412195473642,Not significant,False
+meta_R_GLUt2r,L glutamate transport via proton symport  reversible,Transport,0.8330336981145866,Not significant,False
+meta_R_GLUt2rpp,"L-glutamate transport via proton symport, reversible (periplasm)",Transport,0.22995495661305296,Not significant,False
+meta_R_GLUt4pp,Na+/glutamate symport (periplasm),Transport,0.020293480544672195,MSSA-enriched,True
+meta_R_GLXCBL,Glyoxalate carboligase,Unassigned,0.15421608654961888,Not significant,False
+meta_R_GLXCL,Glyoxalate carboligase,Unassigned,0.5931321397263112,Not significant,False
+meta_R_GLXt,Glyoxylate transport,Transport,0.9300013319163992,Not significant,False
+meta_R_GLXt2,Glyoxylate transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_GLYAT,Glycine C-acetyltransferase,Amino acid / peptide,0.5636412195473642,Not significant,False
+meta_R_GLYBACT1r,Glycine betaine CoA C acetyltransferase,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_GLYBCOAT,Glycine betaine CoA thioesterase,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_GLYBabc,Glycine betaine transport via ABC system,Transport,0.7151642756261155,Not significant,False
+meta_R_GLYBt3pp,Glycine betaine transport via proton antiport (periplasm),Transport,0.0030284848452080907,MRSA-enriched,True
+meta_R_GLYBti4pp,Betaine transport  sodium symport ,Transport,0.1224656645477496,Not significant,False
+meta_R_GLYCLTDx,Glycolate dehydrogenase (NAD),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_GLYCLTDy,Glycolate dehydrogenase (NADP),Energy / redox,0.4422381509840137,Not significant,False
+meta_R_GLYCLTt,Glycolate transport via diffusion,Transport,0.406555405619932,Not significant,False
+meta_R_GLYCLTt2r,"Glycolate transport via proton symport, reversible",Transport,0.008150745126525055,MRSA-enriched,True
+meta_R_GLYCLTt2rpp,"Glycolate transport via proton symport, reversible (periplasm)",Transport,0.032240064448871626,MRSA-enriched,True
+meta_R_GLYCOLDHpp,Glycol dehydrogenase  forward rxn  ethanol   acetaldehyde ,Energy / redox,0.6178946182855315,Not significant,False
+meta_R_GLYCTO1,Glycolate oxidase,Energy / redox,0.90315834802699,Not significant,False
+meta_R_GLYCTO2,Glycolate oxidase,Energy / redox,0.9070697059962645,Not significant,False
+meta_R_GLYCTO3,Glycolate oxidase,Energy / redox,0.09243544886064166,Not significant,False
+meta_R_GLYCTO4,Glycolate oxidase,Energy / redox,0.2909563998071315,Not significant,False
+meta_R_GLYDHDA,Gylcine dehydrogenase (deamidating),Energy / redox,0.24021323610269218,Not significant,False
+meta_R_GLYGLYCNc,Hydrolysis of glycylycine for uptake,Transport,5.1335227613326654e-05,MSSA-enriched,True
+meta_R_GLYO1,Glycine oxidase,Energy / redox,0.5820107703780375,Not significant,False
+meta_R_GLYOX3,Glyoxalase III,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_GLYOX_1,Glyoxalase I; Ni-dependent,Amino acid / peptide,0.5636412195473642,Not significant,False
+meta_R_GLYPHEHYc,Hydrolysis of glycylphenylalanine,Amino acid / peptide,0.7171678085505314,Not significant,False
+meta_R_GLYTA,Glycine transaminase,Amino acid / peptide,0.406555405619932,Not significant,False
+meta_R_GLYt2pp,Glycine transport in via proton symport (periplasm),Transport,0.44506117099650294,Not significant,False
+meta_R_GMPS,GMP synthase,Nucleotide / folate,7.1909738503806186e-06,MRSA-enriched,True
+meta_R_GMPt6,GMP transport inout via proton symport,Transport,0.7151642756261155,Not significant,False
+meta_R_GOR1,Glycine oxidoreductase (NADH),Energy / redox,0.7528669687969022,Not significant,False
+meta_R_GPDDA5,Glycerophosphodiester phosphodiesterase (Glycerophosphoinositol),Carbohydrate / central carbon,7.211189738976147e-05,MSSA-enriched,True
+meta_R_GSEALD,GSEALD,Unassigned,6.864902908820523e-05,MSSA-enriched,True
+meta_R_GSNt2,Guanosine transport in via proton symport,Transport,0.7743177541721654,Not significant,False
+meta_R_GTHOr,Glutathione oxidoreductase,Energy / redox,0.48798984009870655,Not significant,False
+meta_R_GTHPe,Glutathione peroxidase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_GTHPi,Glutathione peridoxase,Cofactor / vitamin,0.5298252873853898,Not significant,False
+meta_R_GTHRDH_syn,Glutathione hydralase (periplasmic),Transport,0.7151642756261155,Not significant,False
+meta_R_GTHRDHpp,Glutathione hydralase (periplasmic),Transport,0.651226704609428,Not significant,False
+meta_R_GTHRDabc2pp,Glutathione export via ABC system (cytoplasm to periplasm),Transport,0.001602027405258236,MSSA-enriched,True
+meta_R_GUAPRT,Guanine phosphoribosyltransferase,Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_GUAt,Guanine transport,Transport,0.651226704609428,Not significant,False
+meta_R_GUI1,Glucuronate isomerase (D-glucuronate),Other / mixed,0.7151642756261155,Not significant,False
+meta_R_GalMr,Aldose 1-epimerase,Other / mixed,0.5636412195473642,Not significant,False
+meta_R_GalMr_2,GalMr_2,Carbohydrate / central carbon,2.4464600536460677e-08,MSSA-enriched,True
+meta_R_H2CO3D,Carboxylic acid dissociation,Unassigned,0.23086446988872908,Not significant,False
+meta_R_H2CO3D2,Carboxylic acid dissociation,Unassigned,0.005349020010916949,MRSA-enriched,True
+meta_R_H2CO3TP,H2CO3TP,Unassigned,0.9974608149961898,Not significant,False
+meta_R_H2Ot,H2O transport via diffusion,Transport,0.7151642756261155,Not significant,False
+meta_R_H2SO,Hydrogen sulfide oxidation,Energy / redox,0.00010354563710568399,MRSA-enriched,True
+meta_R_H2St1,H2s transport (diffusion),Transport,0.9263831223192416,Not significant,False
+meta_R_HACD1,3-hydroxyacyl-CoA dehydrogenase (acetoacetyl-CoA),Energy / redox,0.8337506226040704,Not significant,False
+meta_R_HACD10i,3 hydroxyacyl CoA dehydrogenase   3 oxoheptaryl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD11i,3 hydroxyacyl CoA dehydrogenase  3 oxononaryl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD19i,3 hydroxyacyl CoA dehydrogenase  3 oxo 6acetylthiohexanoyl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD1_1,3 hydroxyacyl CoA dehydrogenase  acetoacetyl CoA ,Energy / redox,0.00026780553585789075,MRSA-enriched,True
+meta_R_HACD1i,3-hydroxyacyl-CoA dehydrogenase (acetoacetyl-CoA),Energy / redox,0.494334350929726,Not significant,False
+meta_R_HACD2,3-hydroxyacyl-CoA dehydrogenase (3-oxohexanoyl-CoA),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HACD20i,3 hydroxyacyl CoA dehydrogenase  3 oxo  11Z  octadecenyl CoA ,Energy / redox,0.2698393717459552,Not significant,False
+meta_R_HACD22i,3 hydroxyacyl CoA dehydrogenase  3 oxo  7Z  tetradecenyl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD23i,3 hydroxyacyl CoA dehydrogenase  3 oxo  5Z  dodedecenyl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD24i,3 hydroxyacyl CoA dehydrogenase  3 oxo  9Z  octadecenyl CoA ,Energy / redox,0.47192248217051336,Not significant,False
+meta_R_HACD25i,3 hydroxyacyl CoA dehydrogenase  3 oxo  7Z  hexadecenyl CoA ,Energy / redox,0.47192248217051336,Not significant,False
+meta_R_HACD26i,3 hydroxyacyl CoA dehydrogenase  3 oxo  5Z  tetradecenyl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD2i,3-hydroxyacyl-CoA dehydrogenase (3-oxohexanoyl-CoA),Energy / redox,0.5830393766522249,Not significant,False
+meta_R_HACD3,3-hydroxyacyl-CoA dehydrogenase (3-oxooctanoyl-CoA),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HACD31i,3 hydroxyacyl CoA dehydrogenase  3 oxo  5Z 8Z  tetradec dienyl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD32i,3 hydroxyacyl CoA dehydrogenase  3 oxo  6Z  dodedecenyl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD33i,3 hydroxyacyl CoA dehydrogenase  3 oxo  4Z  decenyl CoA ,Energy / redox,0.406555405619932,Not significant,False
+meta_R_HACD3i,3-hydroxyacyl-CoA dehydrogenase (3-oxooctanoyl-CoA),Energy / redox,0.6529541667565859,Not significant,False
+meta_R_HACD4,3-hydroxyacyl-CoA dehydrogenase (3-oxodecanoyl-CoA),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HACD4i,3-hydroxyacyl-CoA dehydrogenase (3-oxodecanoyl-CoA),Energy / redox,0.9530765685165835,Not significant,False
+meta_R_HACD5,3-hydroxyacyl-CoA dehydrogenase (3-oxododecanoyl-CoA),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HACD5i,3-hydroxyacyl-CoA dehydrogenase (3-oxododecanoyl-CoA),Energy / redox,0.7492533084980549,Not significant,False
+meta_R_HACD6,3-hydroxyacyl-CoA dehydrogenase (3-oxotetradecanoyl-CoA),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HACD6i,3-hydroxyacyl-CoA dehydrogenase (3-oxotetradecanoyl-CoA),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HACD7,3-hydroxyacyl-CoA dehydrogenase (3-oxohexadecanoyl-CoA),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HACD7i,3-hydroxyacyl-CoA dehydrogenase (3-oxohexadecanoyl-CoA),Energy / redox,0.6204780865638805,Not significant,False
+meta_R_HACD8,"3-hydroxyacyl-CoA dehydrogenase (3-oxooctadecanoyl-CoA), peroxisomal",Energy / redox,0.6048853523780227,Not significant,False
+meta_R_HACD8i,3-hydroxyacyl-CoA dehydrogenase (3-oxooctadecanoyl-CoA),Energy / redox,0.8045649467795569,Not significant,False
+meta_R_HACD9,3 hydroxyacyl CoA dehydrogenase  2 Methylacetoacetyl CoA ,Energy / redox,0.6159355319824252,Not significant,False
+meta_R_HACOADr,3 hydroxyacyl CoA dehydrogenase,Energy / redox,0.00020713327244882513,MSSA-enriched,True
+meta_R_HBCE,3 hydroxyacyl CoA dehydratase  3 hydroxybutanoyl CoA ,Lipid / cell envelope,0.07269334322496729,Not significant,False
+meta_R_HBCH,HBCH,Unassigned,0.651226704609428,Not significant,False
+meta_R_HBCHLR,(3R)-3-Hydroxybutanoyl-CoA hydro-lyase,Other / mixed,0.1168943773110378,Not significant,False
+meta_R_HBCO_nadp,3-Hydroxybutanoyl-CoA:NADP+ oxidoreductase,Energy / redox,0.003794060221603026,MSSA-enriched,True
+meta_R_HBRCH,R hydroxy acyl CoA thioesterase  C40 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_HCO3E,HCO3 equilibration reaction,Unassigned,0.1699280280036007,Not significant,False
+meta_R_HCO3abc,Bicarbonate transport via ABC,Transport,0.1699280280036007,Not significant,False
+meta_R_HDAD,MNXR76953,Unassigned,0.7151642756261155,Not significant,False
+meta_R_HDCAt2pp,Hexadecanoate transport via proton symport,Transport,0.0001216164485070611,MSSA-enriched,True
+meta_R_HEMEOS,Heme O synthase,Cofactor / vitamin,0.3225209305867921,Not significant,False
+meta_R_HETZK,Hydroxyethylthiazole kinase,Nucleotide / folate,0.6529541667565859,Not significant,False
+meta_R_HEX4,Hexokinase (D-mannose:ATP),Nucleotide / folate,0.6782249860786942,Not significant,False
+meta_R_HEX7,Hexokinase (D-fructose:ATP),Nucleotide / folate,0.668500231444742,Not significant,False
+meta_R_HEX7_1,Hexokinase (D-fructose:ATP),Nucleotide / folate,0.668500231444742,Not significant,False
+meta_R_HG2tppi,Mercury  Hg2  transport via diffusion  periplasm to cytoplasm ,Transport,0.2769119777000013,Not significant,False
+meta_R_HHDDI,"2-hydroxyhepta-2,4-diene-1,7-dioate isomerase",Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_HIAA,HIAA,Unassigned,0.7151642756261155,Not significant,False
+meta_R_HIAt,THIA Transport,Transport,0.7151642756261155,Not significant,False
+meta_R_HIBDkt,3-hydroxyisobutyrate dehydrogenase,Energy / redox,0.2698393717459552,Not significant,False
+meta_R_HIBHr,3 hydroxyisobutyryl CoA hydrolase,Lipid / cell envelope,0.551844002816784,Not significant,False
+meta_R_HIPA,HIPA,Unassigned,0.7151642756261155,Not significant,False
+meta_R_HISTD,Histidinol dehydrogenase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_HISt2rpp,L-histidine reversible transport via proton symport (periplasm),Transport,9.49272188518545e-06,MSSA-enriched,True
+meta_R_HMGCOAS,Hydroxymethylglutaryl CoA synthase,Other / mixed,0.21746341868231447,Not significant,False
+meta_R_HMGL,Hydroxymethylglutaryl-CoA lyase,Other / mixed,0.6613056696932642,Not significant,False
+meta_R_HMGL_2,HMGL_2,Unassigned,0.15412368995404677,Not significant,False
+meta_R_HMPPtr,Hydroxymethl pyrimidine phosphate ABC transport,Transport,0.9668518908300862,Not significant,False
+meta_R_HMPSCD,2-[hydroxy(phenyl)methyl]-succinyl-CoA dehydrogenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HMR_0188,Long-Chain-Fatty-Acid Coenzyme A Ligase,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_HMR_3951,HMR 3951,Unassigned,0.6529541667565859,Not significant,False
+meta_R_HMR_6515,3-Mercaptopyruvate:Cyanide Sulfurtransferase,Carbohydrate / central carbon,0.3721188973648228,Not significant,False
+meta_R_HMR_9610,Na+/succinate symporter,Transport,0.668500231444742,Not significant,False
+meta_R_HMR_9638,HMR 9638,Unassigned,0.5706371191845743,Not significant,False
+meta_R_HMSD,2 Hydroxymuconate semialdehyde,Aromatic / other degradation,3.392657277799752e-05,MSSA-enriched,True
+meta_R_HMSD2,2 Hydroxymuconate semialdehyde,Aromatic / other degradation,3.392657277799752e-05,MSSA-enriched,True
+meta_R_HMSH,2 hydroxymuconic semi aldehyde,Unassigned,0.21746341868231447,Not significant,False
+meta_R_HOPNTAL,4-hydroxy-2-oxopentanoate aldolase,Other / mixed,2.6270264592281896e-05,MSSA-enriched,True
+meta_R_HOPNTAL2,4-hydroxy-2-oxopentanoate aldolase(p-xylene),Aromatic / other degradation,3.392657277799752e-05,MSSA-enriched,True
+meta_R_HOXPRx,2 hydroxy 3 oxopropionate reductase  NAD ,Energy / redox,0.15421608654961888,Not significant,False
+meta_R_HPA3MO,4 hydroxyphenylacetate 3 monooxygenase nadh,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_HPACt2r,Ydroxyphenylacetate transport in via proton symporter,Transport,0.7151642756261155,Not significant,False
+meta_R_HPPK2_1,6-hydroxymethyl-dihydropterin pyrophosphokinase,Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_HPYRI,Hydroxypyruvate isomerase,Carbohydrate / central carbon,0.5607186104165359,Not significant,False
+meta_R_HPYRP,3-phosphohydroxypyruvate phosphatase,Carbohydrate / central carbon,0.22117413170918168,Not significant,False
+meta_R_HPYRRy,Hydroxypyruvate reductase (NADPH),Energy / redox,0.4422381509840137,Not significant,False
+meta_R_HSA,MNXR75761,Unassigned,0.7151642756261155,Not significant,False
+meta_R_HSAC,R04597,Unassigned,0.7151642756261155,Not significant,False
+meta_R_HSAE,R09960,Unassigned,0.7151642756261155,Not significant,False
+meta_R_HSDxi,Homoserine dehydrogenase  NADH   irreversible,Energy / redox,0.6264547406064334,Not significant,False
+meta_R_HSK_2,Homoserine kinase,Nucleotide / folate,0.4093664563594545,Not significant,False
+meta_R_HVCD,3-hydroxyacyl-CoA dehydrogenase (3-hydroxyacyl-CoA dehydrogenase (3-oxovaleryl-CoA)),Energy / redox,0.3721188973648228,Not significant,False
+meta_R_HXPRT,Hypoxanthine phosphoribosyltransferase (Hypoxanthine),Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_HYD2,Hydrogenase (menaquinone8: 2 protons),Transport,0.7151642756261155,Not significant,False
+meta_R_HYD3pp,Hydrogenase (Demethylmenaquinone-8: 2 protons) (periplasm),Transport,0.3721188973648228,Not significant,False
+meta_R_HYPOE,Hypothetical enyme,Unassigned,0.00020976018306283014,MSSA-enriched,True
+meta_R_HYXNt,Hypoxanthine transport,Transport,0.8263929885054025,Not significant,False
+meta_R_IBHH,IBHH,Unassigned,0.6264547406064334,Not significant,False
+meta_R_IBTMr,Isobutyryl-CoA mutase,Lipid / cell envelope,0.00020160936755253526,MRSA-enriched,True
+meta_R_IBTOLt,IBTOLt,Unassigned,0.6264547406064334,Not significant,False
+meta_R_IBUTt,IBUTt,Unassigned,0.7285659122266981,Not significant,False
+meta_R_ICDHx,Isocitrate dehydrogenase (NAD),Energy / redox,0.5420614712628147,Not significant,False
+meta_R_ICDHyr,Isocitrate dehydrogenase (NADP),Energy / redox,0.00012515271890030147,MSSA-enriched,True
+meta_R_ICHORT,Isochorismatase,Aromatic / other degradation,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ICITRED,Isocitrate:NADP+ oxidoreductase (decarboxylating),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_ICITt10,Isocitrate transport in via Mg complex,Transport,0.0026872842691473774,MSSA-enriched,True
+meta_R_ICITt2,Isocitrate transport inout via proton symport,Transport,0.651226704609428,Not significant,False
+meta_R_ICL,Isocitrate lyase,Carbohydrate / central carbon,0.010311491917647755,MRSA-enriched,True
+meta_R_ID3ACALDt,Indoleacetaldehyde transport  extracellular ,Transport,0.00040222519899609774,MRSA-enriched,True
+meta_R_IDOND,L-idonate 5-dehydrogenase,Energy / redox,0.7929341626738652,Not significant,False
+meta_R_IG3PS,Imidazole-glycerol-3-phosphate synthase,Transport,0.8045649467795569,Not significant,False
+meta_R_IG3PS_1,Imidazole glycerol 3 phosphate synthase,Transport,0.8045649467795569,Not significant,False
+meta_R_IGPDH,Imidazoleglycerol-phosphate dehydratase,Transport,0.8045649467795569,Not significant,False
+meta_R_IGPDH_1,Imidazoleglycerol phosphate dehydratase,Transport,0.8045649467795569,Not significant,False
+meta_R_ILEDHr_1,Valine dehydrogenase,Energy / redox,0.5372410433465917,Not significant,False
+meta_R_ILETA,Isoleucine transaminase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_ILETA2,Branched-chain-amino-acid transaminase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_ILEt3pp,L-isoleucine transport out via proton antiport (periplasm),Transport,0.42221186743937006,Not significant,False
+meta_R_IMPD,IMP dehydrogenase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_INDOLEt5,Indole transport out via proton antiport  cytosolexternal ,Transport,0.6264547406064334,Not significant,False
+meta_R_INDPYRD,Indole 3 pyruvate decarboxylase,Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_INOSR,Ketoinositol reductase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_INOSTO,Myo-Inositol:oxygen oxidoreductase,Energy / redox,7.487265583376154e-05,MRSA-enriched,True
+meta_R_INOSTt4pp,Na+/myo-inositol symporter (periplasm),Transport,0.0003860677616174245,MRSA-enriched,True
+meta_R_INS2D,Inositol 2-dehydrogenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_INSCR,Inositol catabolic reactions  lumped ,Carbohydrate / central carbon,0.00021427108785709588,MSSA-enriched,True
+meta_R_INSK,Insosine kinase,Nucleotide / folate,0.3013036011849438,Not significant,False
+meta_R_INSt2,Inosine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_IPDAB,IPDAB,Unassigned,0.7151642756261155,Not significant,False
+meta_R_IPDDI,Isopentenyl-diphosphate D-isomerase,Transport,0.6713000676278024,Not significant,False
+meta_R_IPDPS,1-hydroxy-2-methyl-2-(E)-butenyl 4-diphosphate reductase (ipdp),Transport,0.6185832458789086,Not significant,False
+meta_R_IPMD2,(2S)-2-isopropyl-3-oxosuccinate decarboxylation (spontaneous),Energy / redox,0.668500231444742,Not significant,False
+meta_R_IPMD_1,3-isopropylmalate dehydrogenase,Energy / redox,0.668500231444742,Not significant,False
+meta_R_IPPMIa,3-isopropylmalate dehydratase,Carbohydrate / central carbon,0.668500231444742,Not significant,False
+meta_R_IPPMIb,2-isopropylmalate hydratase,Carbohydrate / central carbon,0.668500231444742,Not significant,False
+meta_R_IPPS,2-isopropylmalate synthase,Carbohydrate / central carbon,0.668500231444742,Not significant,False
+meta_R_IPPT,IPPT,Unassigned,0.494334350929726,Not significant,False
+meta_R_ISOMS,Isomaltulose synthase,Other / mixed,0.859418300957076,Not significant,False
+meta_R_ITPOXAL,ITPOXAL,Unassigned,0.5636412195473642,Not significant,False
+meta_R_IVALt,IVALt,Unassigned,0.494334350929726,Not significant,False
+meta_R_KARA4,"(R)-2,3-Dihydroxy-3-methylbutanoate:NADP+ oxidoreductase",Energy / redox,0.668500231444742,Not significant,False
+meta_R_KARI_1,Ketol-acid reductoisomerase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_KARI_23dhmp_1,"Ketol-acid reductoisomerase, (R)-2,3-Dihydroxy-3-methylpentanoate forming",Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_KAT20,Acetyl CoA C acyltransferase  cis hexadec 9 enoyl CoA ,Lipid / cell envelope,0.2698393717459552,Not significant,False
+meta_R_KAT22,Acetyl CoA C acyltransferase  cis dodedec 5 enoyl CoA  C121d5 ,Lipid / cell envelope,0.5636412195473642,Not significant,False
+meta_R_KAT23,Acetyl CoA C acyltransferase  cis dec 3 enoyl CoA  C101d3 ,Lipid / cell envelope,0.5636412195473642,Not significant,False
+meta_R_KAT24,Acetyl CoA C acyltransferase  cis hexadec 7 enoyl CoA ,Lipid / cell envelope,0.47192248217051336,Not significant,False
+meta_R_KAT25,Acetyl CoA C acyltransferase  cis tetradec 5 enoyl CoA ,Lipid / cell envelope,0.47192248217051336,Not significant,False
+meta_R_KAT26,Acetyl CoA C acyltransferase  cis dodedec 3 enoyl CoA  C121d3 ,Lipid / cell envelope,0.47192248217051336,Not significant,False
+meta_R_KAT33,3 Oxopentanoyl CoA thiolase,Other / mixed,0.0004502479553483049,MSSA-enriched,True
+meta_R_KG6PDC,3-keto-L-gulonate 6-phosphate decarboxylase,Transport,8.453686192690132e-05,MSSA-enriched,True
+meta_R_KGD2,MNXR84838,Unassigned,0.03569611055528295,MSSA-enriched,True
+meta_R_KSH,R09860,Unassigned,0.7151642756261155,Not significant,False
+meta_R_KSTD,MNXR85993,Unassigned,0.7151642756261155,Not significant,False
+meta_R_Kt1,Potassium transport via uniport (facilitated diffusion),Transport,0.007756909281942606,MSSA-enriched,True
+meta_R_Kt3pp,Potassium transport out via proton antiport (periplasm),Transport,0.008684335810021857,MRSA-enriched,True
+meta_R_LAAL1,L amino acid ligase  L glycine L glycine ,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_LADGMDH,L-alanyl-gamma-D-glutamyl-meso-diaminopimelate hydrolase,Other / mixed,0.0009534676049894179,MSSA-enriched,True
+meta_R_LALDO,D-Lactaldehyde NAD+ oxidoreductase (glutathione-formylating),Energy / redox,0.6137047070815453,Not significant,False
+meta_R_LALDO2x,D-Lactaldehyde:NAD+ 1-oxidoreductase,Energy / redox,0.8630224240366927,Not significant,False
+meta_R_LALDO3,L-Lactaldehyde:NADP+ 1-oxidoreductase,Energy / redox,0.7452959816143554,Not significant,False
+meta_R_LALGP,L-alanyl-gamma-L-glutamate peptidase,Amino acid / peptide,7.487265583376154e-05,MSSA-enriched,True
+meta_R_LAT,R00457,Unassigned,0.8045649467795569,Not significant,False
+meta_R_LCADi,Lactaldehyde dehydrogenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_LCARR,"Lacaldehyde reductase (R-propane-1,2-diol forming)",Energy / redox,0.8630224240366927,Not significant,False
+meta_R_LCARS,"Lacaldehyde reductase (S-propane-1,2-diol forming)",Energy / redox,0.09763823042585708,Not significant,False
+meta_R_LCTSabc,Lactose transport via ABC system (import),Transport,0.5636412195473642,Not significant,False
+meta_R_LCTSt3ipp,Lactose transport via proton aniport (periplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_LCYSTabc,Cysteate transport via ABC system,Transport,0.33024245330374974,Not significant,False
+meta_R_LDAPAT,LL-diaminopimelate aminotransferase,Amino acid / peptide,0.7787183979441535,Not significant,False
+meta_R_LDPCDES," L-2,3-diaminopropionyl-citryl-diaminoethane Synthase",Other / mixed,0.6529541667565859,Not significant,False
+meta_R_LEULEULAPc,Hydrolysis of Leucylleucine in the small intestine for cellular uptake,Transport,0.8041004389847031,Not significant,False
+meta_R_LEUTA,Leucine transaminase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_LEUt3pp,L-leucine transport out via proton antiport (periplasm),Transport,0.37863713655880754,Not significant,False
+meta_R_LEUt4rpp,L-leucine transport in via sodium symport,Transport,0.3175428364807741,Not significant,False
+meta_R_LEVUACOAL,Levulinate CoA ligase,Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_LGTHL,Lactoylglutathione lyase,Cofactor / vitamin,0.5636412195473642,Not significant,False
+meta_R_LHISO,L-Histidinol NAD oxidoreductase ,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_LHIST,L-Histidinal NAD oxidoreductase ,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_LLEUDr,L leucine dehydrogenase,Energy / redox,0.9070697059962645,Not significant,False
+meta_R_LPLIPAL2A141,"Lysophospholipase L2 (2-acylglycerophosphotidate, n-C14:1)",Lipid / cell envelope,0.8670574951420614,Not significant,False
+meta_R_LSERDHr,L-serine dehydrogenase,Energy / redox,0.5124158997343463,Not significant,False
+meta_R_LTDCL,L-Tryptophan decarboxy-lyase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_LYSDC,Lysine decarboxylase,Amino acid / peptide,0.6990182284553095,Not significant,False
+meta_R_LYSt2r,L lysine reversible transport via proton symport,Transport,0.7151642756261155,Not significant,False
+meta_R_L_LACD3,L-Lactate dehydrogenase (menaquinone),Energy / redox,0.6529541667565859,Not significant,False
+meta_R_L_LACt2rpp,L-lactate reversible transport via proton symport (periplasm),Transport,0.032240064448871626,MRSA-enriched,True
+meta_R_L_LACt3,L LACt3,Unassigned,0.88615491412013,Not significant,False
+meta_R_LacR,Lactate racemase,Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_M1PD,Mannitol-1-phosphate 5-dehydrogenase,Transport,0.8151851362809059,Not significant,False
+meta_R_MACCOAT,2-Methylacetyl-CoA thiolase,Other / mixed,0.6159355319824252,Not significant,False
+meta_R_MALLAC,Malolactic enzyme,Unassigned,0.16230964543274207,Not significant,False
+meta_R_MALS,Malate synthase,Carbohydrate / central carbon,0.8045649467795569,Not significant,False
+meta_R_MALTHPabc,MALTHPabc,Transport,0.7151642756261155,Not significant,False
+meta_R_MALTHXabc,Maltohexaose transport via ABC system,Transport,0.8330336981145866,Not significant,False
+meta_R_MALTTRabc,Maltotriose transport via ABC system,Transport,0.8330336981145866,Not significant,False
+meta_R_MALTabc,Maltose transport via ABC system,Transport,0.7151642756261155,Not significant,False
+meta_R_MALTt2,Maltose transport in via proton symport,Transport,0.7151642756261155,Not significant,False
+meta_R_MALt2_2pp,Malate transport via proton symport (2 H) (periplasm),Transport,0.2769119777000013,Not significant,False
+meta_R_MALt2_3pp,Malate transport via proton symport (3 H) (periplasm),Transport,0.9760669452835329,Not significant,False
+meta_R_MALt3r,MALt3r,Unassigned,0.8151851362809059,Not significant,False
+meta_R_MALt5,Na+/malate symporter,Transport,0.8009342502132059,Not significant,False
+meta_R_MAN1PT,Mannose 1 phosphate guanylyltransferase,Transport,0.34352628674618896,Not significant,False
+meta_R_MAN1Pt6,MAN1P transport inout via proton symport,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_MAN6PI,Mannose-6-phosphate isomerase,Transport,0.8045649467795569,Not significant,False
+meta_R_MAN6Pt6_2,Mannose-6-phosphate transport via phosphate antiport,Transport,0.7512593378363231,Not significant,False
+meta_R_MANAO,Mannonate oxidoreductase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_MANE,Manose epimerase,Other / mixed,0.5636412195473642,Not significant,False
+meta_R_MCA,Methyl cis aconitase,Carbohydrate / central carbon,0.7512593378363231,Not significant,False
+meta_R_MCBTFUexs,Mycobactin Fe loading reaction  spontaneous ,Unassigned,0.2007124069561065,Not significant,False
+meta_R_MCBTS3,MCBTS3,Unassigned,0.2408005912652027,Not significant,False
+meta_R_MCITD,2-methylcitrate dehydratase,Carbohydrate / central carbon,0.6529541667565859,Not significant,False
+meta_R_MCITL2,Methylisocitrate lyase,Carbohydrate / central carbon,0.9614580641317089,Not significant,False
+meta_R_MCITS,2-methylcitrate synthase,Carbohydrate / central carbon,0.9614580641317089,Not significant,False
+meta_R_MCOATA,Malonyl-CoA-ACP transacylase,Lipid / cell envelope,6.864902908820523e-05,MSSA-enriched,True
+meta_R_MCSNAH,5-Methylcytosine aminohydrolase,Nucleotide / folate,0.010539776723712929,MSSA-enriched,True
+meta_R_MCTP1App,Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm),Transport,0.0001594631600592433,MSSA-enriched,True
+meta_R_MCTP1Bpp,Murein crosslinking transpeptidase 1B:(A2pm->A2pm) (periplasm),Transport,6.609783761291519e-05,MSSA-enriched,True
+meta_R_MCTP2App,Murein crosslinking transpeptidase 1A:(A2pm->D-ala) (periplasm),Transport,0.494334350929726,Not significant,False
+meta_R_MDDCP1pp,"Murein D,D-carboxypeptidase (murein5px4p) (periplasm)",Transport,0.2221361988443309,Not significant,False
+meta_R_MDDCP2pp,"Murein D,D-carboxypeptidase (murein5px4px4p) (periplasm)",Transport,0.494334350929726,Not significant,False
+meta_R_MDDCP3pp,"Murein D,D-carboxypeptidase (murein5p5p) (periplasm)",Transport,0.011938339979645949,MSSA-enriched,True
+meta_R_MDDCP4pp,"Murein D,D-carboxypeptidase (murein5p4p) (periplasm)",Transport,0.007654114932706405,MSSA-enriched,True
+meta_R_MDDCP5pp,"Murein D,D-carboxypeptidase (murein5p3p) (periplasm)",Transport,0.00766248485474868,MSSA-enriched,True
+meta_R_MDDEP1pp,"Murein D,D-endopeptidase (murein4px4p) (periplasm)",Transport,0.010539776723712929,MSSA-enriched,True
+meta_R_MDDEP2pp,"Murein D,D-endopeptidase (murein3px4p) (periplasm)",Transport,0.007660069505323914,MSSA-enriched,True
+meta_R_MDDEP3pp,"Murein D,D-endopeptidase (murein5px4p) (periplasm)",Transport,0.016599636183712452,MSSA-enriched,True
+meta_R_MDDEP4pp,"Murein D,D-endopeptidase (murein4px4px4p) (periplasm)",Transport,0.494334350929726,Not significant,False
+meta_R_MDH3,Malate dehydrogenase (menaquinone 8 as acceptor),Energy / redox,0.7528669687969022,Not significant,False
+meta_R_MDRPD,5-Methylthio-5-deoxy-D-ribulose 1-phosphate dehydratase,Transport,0.6765179594190428,Not significant,False
+meta_R_MECDPDH,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase",Transport,0.07080691401000763,Not significant,False
+meta_R_MECDPDH2,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase",Transport,0.9695610468176047,Not significant,False
+meta_R_MECDPDH3_syn,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase (FRDX)",Transport,0.7151642756261155,Not significant,False
+meta_R_MECDPDH4E,MECDPDH4E,Unassigned,0.5696270126719762,Not significant,False
+meta_R_MECDPDH_syn,"2C-methyl-D-erythritol 2,4 cyclodiphosphate dehydratase",Transport,0.03949966886134199,MSSA-enriched,True
+meta_R_MECDPS,"2-C-methyl-D-erythritol 2,4-cyclodiphosphate synthase",Transport,0.6185832458789086,Not significant,False
+meta_R_MELIB_Et,Melibiose transport (transport mechanism unknown - evidence from biolog data),Transport,0.5636412195473642,Not significant,False
+meta_R_MELIBt2pp,Melibiose transport in via symport (periplasm),Transport,0.961430991628747,Not significant,False
+meta_R_MELIBt3ipp,Melibiose transport in via antiport (periplasm),Transport,0.6529541667565859,Not significant,False
+meta_R_MEOHt2,Methanol diffusion,Transport,0.406555405619932,Not significant,False
+meta_R_MEOHtrpp,Methanol reversible transport via diffusion (periplasm),Transport,0.0036835181384234548,MSSA-enriched,True
+meta_R_METB1,Metb1 (rev),Unassigned,0.09654899545530166,Not significant,False
+meta_R_METGL,Methionine g lyase,Amino acid / peptide,0.16240632818937806,Not significant,False
+meta_R_METOX1s,Methionine oxidation (spontaneous),Amino acid / peptide,5.869339876395912e-06,MRSA-enriched,True
+meta_R_METOX2s,Methionine oxidation 2 (spontaneous),Amino acid / peptide,0.0006015787658552791,MRSA-enriched,True
+meta_R_METSR_R1,L methionine R oxide reductase  trdrd ,Energy / redox,0.0002195812955499447,MSSA-enriched,True
+meta_R_METSR_S1,L methionine S oxide reductase  trdrd ,Energy / redox,0.0002857100734895376,MSSA-enriched,True
+meta_R_METSRabc,L methionine R oxide transport via ABC system,Transport,0.0002195812955499447,MSSA-enriched,True
+meta_R_METSabc,L methionine S oxide transport via ABC system,Transport,0.0002857100734895376,MSSA-enriched,True
+meta_R_METt2r,L methionine reversible transport via proton symport,Transport,0.6529541667565859,Not significant,False
+meta_R_METt3pp,L-methionine tranport out via proton antiport (periplasm),Transport,0.5592508998742843,Not significant,False
+meta_R_MEVRt,MEVRt,Unassigned,0.21746341868231447,Not significant,False
+meta_R_MFUMt8,Na+/fumarate symporter,Transport,0.668500231444742,Not significant,False
+meta_R_MG2abc,Magnesium transport via ABC system,Transport,0.8045649467795569,Not significant,False
+meta_R_MI1PP_1,Myo-inositol 1-phosphatase,Carbohydrate / central carbon,0.00010771421244962674,MSSA-enriched,True
+meta_R_MI1PS,Myo Inositol 1 phosphate synthase,Transport,0.9319260049744891,Not significant,False
+meta_R_MI3PP_1,Myo-inositol 3-phosphatase,Carbohydrate / central carbon,7.487265583376154e-05,MSSA-enriched,True
+meta_R_MI3PS,1D-myo-inositol-3-phosphate lyase (isomerizing),Transport,7.487265583376154e-05,MSSA-enriched,True
+meta_R_MICITDr,2-methylisocitrate dehydratase,Carbohydrate / central carbon,0.6529541667565859,Not significant,False
+meta_R_MINOHPtexi,Myo-inositol phosphate transport via diffusion (extracellular to periplasm),Transport,0.37092244998340407,Not significant,False
+meta_R_MLDCP1App,"Murein L,D-carboxypeptidase (murein5px4p) (periplasm)",Transport,0.007660069505323914,MSSA-enriched,True
+meta_R_MLDCP1Bpp,"Murein L,D-carboxypeptidase (murein4p4p) (periplasm)",Transport,0.6873920577289018,Not significant,False
+meta_R_MLDCP2App,"Murein L,D-carboxypeptidase (murein5p5p) (periplasm)",Transport,0.7151642756261155,Not significant,False
+meta_R_MLDCP2Bpp,"Murein L,D-carboxypeptidase (murein4p3p) (periplasm)",Transport,0.3911973952697183,Not significant,False
+meta_R_MLDCP3App,"Murein L,D-carboxypeptidase (murein5px3p) (periplasm)",Transport,0.2007124069561065,Not significant,False
+meta_R_MLDEP1pp,"Murein L,D-endopeptidase (murein3px3p) (periplasm)",Transport,0.2007124069561065,Not significant,False
+meta_R_MLDEP2pp,"Murein L,D-endopeptidase (murein5px3p) (periplasm)",Transport,0.007021131611791049,MSSA-enriched,True
+meta_R_MLTG1,Maltodextrin glucosidase (maltotriose),Carbohydrate / central carbon,0.38475605996635726,Not significant,False
+meta_R_MLTG2,Maltodextrin glucosidase (maltotetraose),Carbohydrate / central carbon,0.02785926117872631,MRSA-enriched,True
+meta_R_MLTG3,Maltodextrin glucosidase (maltopentaose),Carbohydrate / central carbon,0.04584927516992565,MSSA-enriched,True
+meta_R_MLTG4,Maltodextrin glucosidase (maltohexaose),Carbohydrate / central carbon,0.3125078568210071,Not significant,False
+meta_R_MLTG5,Maltodextrin glucosidase (maltoheptaose),Carbohydrate / central carbon,0.6529541667565859,Not significant,False
+meta_R_MLTGY1pp,Murein lytic transglycosylase (murein4p4p) (periplasm),Transport,0.005622326193306738,MSSA-enriched,True
+meta_R_MLTGY2pp,Murein lytic transglycosylase (murein4p3p) (periplasm),Transport,0.0002857100734895376,MSSA-enriched,True
+meta_R_MLTGY3pp,Murein lytic transglycosylase (murein3p3p) (periplasm),Transport,0.3085229711102709,Not significant,False
+meta_R_MLTGY4pp,Murein lytic transglycosylase (murein4px4p4p) (periplasm),Transport,0.494334350929726,Not significant,False
+meta_R_MLTP1,Maltodextrin phosphorylase (maltopentaose),Carbohydrate / central carbon,2.0930298498812335e-06,MRSA-enriched,True
+meta_R_MLTP2,Maltodextrin phosphorylase (maltohexaose),Carbohydrate / central carbon,0.014031482613653086,MRSA-enriched,True
+meta_R_MLTP3,Maltodextrin phosphorylase (maltoheptaose),Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_MMSAD2,Methylmalonate-semialdehyde dehydrogenase (propanol),Energy / redox,8.696426077929962e-06,MSSA-enriched,True
+meta_R_MMSAD3,Methylmalonate-semialdehyde dehydrogenase (malonic semialdehyde),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_MMSDHir,Methylmalonate semialdehyde dehydrogenase  acylating ,Energy / redox,0.00020713327244882513,MSSA-enriched,True
+meta_R_MMTSAO,(S)-Methylmalonate semialdehyde:NAD+ oxidoreductase (CoA-propanoylating),Energy / redox,0.2698393717459552,Not significant,False
+meta_R_MN2t3pp,Manganese (Mn+2) transport out via proton antiport (periplasm),Transport,0.1224656645477496,Not significant,False
+meta_R_MNL1P_Et,D-Mannitol 1-phosphate transport (transport mechanism unknown - evidence from biolog data),Transport,0.0016630419297969468,MSSA-enriched,True
+meta_R_MNLptspp,Mannitol transport via PEP:Pyr PTS (periplasm),Transport,0.004327960219927385,MRSA-enriched,True
+meta_R_MNNH,D-mannonate hydrolyase,Other / mixed,0.7151642756261155,Not significant,False
+meta_R_MNabc_1,Manganese Mn2 transport via ABC system periplasm ,Transport,0.04905890794710926,MSSA-enriched,True
+meta_R_MNt2pp,Manganese (Mn+2) transport in via proton symport (periplasm),Transport,0.00155456783251887,MSSA-enriched,True
+meta_R_MOBDabc,Molybdate transport via ABC system,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_MOBDabc_rev,T06232b,Unassigned,0.005215325971569289,MRSA-enriched,True
+meta_R_MOTH1,Maltooligosyltrehalose trehalohydrolase (maltosyltrehalose),Carbohydrate / central carbon,0.26729260047501535,Not significant,False
+meta_R_MOTH2,Maltooligosyltrehalose trehalohydrolase (maltotriosyltrehalose),Carbohydrate / central carbon,0.07368999225292235,Not significant,False
+meta_R_MOTH3,Maltooligosyltrehalose trehalohydrolase (maltotetraosyltrehalose),Carbohydrate / central carbon,0.005213689023360473,MSSA-enriched,True
+meta_R_MOTS1,Maltooligosyltrehalose synthase (maltotetraose),Carbohydrate / central carbon,0.26729260047501535,Not significant,False
+meta_R_MOTS2,Maltooligosyltrehalose synthase (maltopentaose),Carbohydrate / central carbon,0.07368999225292235,Not significant,False
+meta_R_MOTS3,Maltooligosyltrehalose synthase (maltohexaose),Carbohydrate / central carbon,0.005213689023360473,MSSA-enriched,True
+meta_R_MPTG,Murein polymerizing transglycosylase,Carbohydrate / central carbon,7.899720301096278e-05,MSSA-enriched,True
+meta_R_MPTG2,Murein polymerizing transglycosylase 2 (three linked units),Carbohydrate / central carbon,0.494334350929726,Not significant,False
+meta_R_MSADC,MSADC,Unassigned,0.0045086151220333414,MRSA-enriched,True
+meta_R_MSO3abc,Methanesulfonate transport via ABC system,Transport,0.20188268163039855,Not significant,False
+meta_R_MSULR,Metanesulfonate reductase  NADPH2 ,Energy / redox,0.17404628441261707,Not significant,False
+meta_R_MS_1,MS_1,Unassigned,0.7151642756261155,Not significant,False
+meta_R_MTAN,Methylthioadenosine nucleosidase,Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_MTHFC_1,Methenyltetrahydrofolate cyclohydrolase,Nucleotide / folate,0.6698421363879683,Not significant,False
+meta_R_MTHFD2i,Methylenetetrahydrofolate dehydrogenase  NAD ,Energy / redox,0.6529541667565859,Not significant,False
+meta_R_MTHTHFSs,"(2R,4S)-2-methyl-2,3,3,4-tetrahydroxytetrahydrofuran synthesis (spontaneous)",Unassigned,0.3014971800831878,Not significant,False
+meta_R_MTI,Maltose trehalose isomerase,Carbohydrate / central carbon,0.006717525744996252,MSSA-enriched,True
+meta_R_MTRI,5-methylthioribose-1-phosphate isomerase,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_MTRK,5-methylthioribose kinase,Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_MUCCY_kt,3 carboxy cis cis muconate cycloisomerase,Aromatic / other degradation,2.1240248391701484e-12,MRSA-enriched,True
+meta_R_MVNOR,MVNOR,Unassigned,0.21746341868231447,Not significant,False
+meta_R_MYCTR,MYCTR,Unassigned,0.5636412195473642,Not significant,False
+meta_R_MYCTR2,MYCTR2,Unassigned,0.5636412195473642,Not significant,False
+meta_R_NABTNO,N4 AcetylaminobutanalNAD oxidoreductase,Energy / redox,0.007715056157614428,MSSA-enriched,True
+meta_R_NACGS,N-(1-amino-1-carboxy-2-ethyl)-glutamic acid Synthase,Other / mixed,0.6529541667565859,Not significant,False
+meta_R_NACODA,N-acetylornithine deacetylase,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_NADDP,NAD diphosphatase,Cofactor / vitamin,0.7185478110616127,Not significant,False
+meta_R_NADH10,NADH dehydrogenase (menaquinone-8 & 0 protons),Transport,0.24291041639890726,Not significant,False
+meta_R_NADH16pp,NADH dehydrogenase (ubiquinone-8 & 3 protons) (periplasm),Transport,0.8337506226040704,Not significant,False
+meta_R_NADH17pp,NADH dehydrogenase (menaquinone-8 & 3 protons) (periplasm),Transport,0.4957848140244539,Not significant,False
+meta_R_NADH18pp,NADH dehydrogenase (demethylmenaquinone-8 & 3 protons) (periplasm),Transport,0.18481672898288434,Not significant,False
+meta_R_NADH5,NADH dehydrogenase (ubiquinone-8 ),Energy / redox,0.2892519904294165,Not significant,False
+meta_R_NADH9,NADH dehydrogenase (demethylmenaquinone-8 & 0 protons),Transport,0.48565431309345825,Not significant,False
+meta_R_NADHHS,NADH hydratase,Energy / redox,0.00047805095958123304,MRSA-enriched,True
+meta_R_NADHNQR,"NADH: quinone oxidoreductas, NQR-type",Energy / redox,0.8670574951420614,Not significant,False
+meta_R_NADPHHR,NADPH hydratase,Energy / redox,0.8254491230485884,Not significant,False
+meta_R_NADPHHS,NADPH hydratase,Energy / redox,8.897711498028233e-05,MRSA-enriched,True
+meta_R_NADPHQR2,NADPH Quinone Reductase (Ubiquinone-8),Energy / redox,0.6041690757318928,Not significant,False
+meta_R_NADPHQR3,NADPH Quinone Reductase (Menaquinone-8),Energy / redox,0.8045649467795569,Not significant,False
+meta_R_NADS1_1,NAD synthase (nh3),Cofactor / vitamin,0.668500231444742,Not significant,False
+meta_R_NADS2,Nicotinate-mononucleotide adenylyltransferase,Nucleotide / folate,0.668500231444742,Not significant,False
+meta_R_NAMNPP,Nicotinic acid mononucleotide pyrophosphorylase,Nucleotide / folate,0.7631683795710429,Not significant,False
+meta_R_NARK,"Nitrite transport, extracellular",Transport,0.2769119777000013,Not significant,False
+meta_R_NAt3_1p5pp,Sodium proton antiporter (H:NA is 1.5) (periplasm),Transport,0.20333294553136805,Not significant,False
+meta_R_NAt3pp,Sodium transport out via proton antiport (cytoplasm to periplasm),Transport,4.125936270043721e-12,MRSA-enriched,True
+meta_R_NBAHH_ir,Nalpha-(beta-alanyl)-L-histidine hydrolase IR,Amino acid / peptide,0.7528669687969022,Not significant,False
+meta_R_NCAMUP,Nicotinamide acid uptake,Transport,0.9058880028558373,Not significant,False
+meta_R_NDP3,Nucleoside diphosphatase  GDP ,Nucleotide / folate,0.059734400635643614,Not significant,False
+meta_R_NDPK10,Nucleoside-diphosphate kinase (ATP dIDP),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_NH3c,Ammomnium proton dissociation,Transport,0.13712369811741745,Not significant,False
+meta_R_NH4OHDs,NH4OH dissociation,Unassigned,0.8330336981145866,Not significant,False
+meta_R_NH4t3pp,Ammonia transport out via proton antiport,Transport,0.7151642756261155,Not significant,False
+meta_R_NH4t4,Ammonium transport out via K+ antiport,Transport,0.668500231444742,Not significant,False
+meta_R_NH4t4pp,Ammonium transport out via K+ antiport (periplasm),Transport,0.666874771698841,Not significant,False
+meta_R_NI2t3pp,Nickle (Ni+2) transport out via proton antiport (periplasm),Transport,0.31179110880903094,Not significant,False
+meta_R_NI2t4pp,Nickel transport out via antiport (periplasm),Transport,0.004706201943842951,MSSA-enriched,True
+meta_R_NIabc,Nickel transport via ABC system,Transport,0.746757672949677,Not significant,False
+meta_R_NIt5,Nickel transport in/out via permease(noH+),Transport,0.07720681750376655,Not significant,False
+meta_R_NMNDA,Nicotinamide-nucleotide amidase,Nucleotide / folate,3.1149286884314965e-05,MSSA-enriched,True
+meta_R_NMNP,NMN permease,Transport,0.020890037008774193,MRSA-enriched,True
+meta_R_NMNTP,Nmntp,Unassigned,1.2328127310567883e-06,MSSA-enriched,True
+meta_R_NMO,Nitronate Monooxygenase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_NO3R1bpp,Nitrate reductase (Ubiquinol-8),Energy / redox,0.6264547406064334,Not significant,False
+meta_R_NO3R1pp,Nitrate reductase (Ubiquinol-8) (periplasm),Transport,0.9263831223192416,Not significant,False
+meta_R_NO3R2bpp,Nitrate reductase (Menaquinol-8) (periplasm),Transport,0.7151642756261155,Not significant,False
+meta_R_NO3R2pp,Nitrate reductase (Menaquinol-8) (periplasm),Transport,0.7151642756261155,Not significant,False
+meta_R_NO3R3pp,Nitrate reductase (Cytochrome c) periplasmic,Transport,0.749628952239817,Not significant,False
+meta_R_NO3abc,NO3abc,Transport,0.6527049352009809,Not significant,False
+meta_R_NO3t,"Nitrate transport, extracellular",Transport,0.7890023848597495,Not significant,False
+meta_R_NO3t2,Nitrate transport in via proton symport,Transport,0.8330336981145866,Not significant,False
+meta_R_NO3t3,Nitrate transport in via proton symport,Transport,0.8502780657570022,Not significant,False
+meta_R_NO3t7,Nitrate transport in via nitrite antiport,Transport,0.8330336981145866,Not significant,False
+meta_R_NODOx,Nitric oxide dioxygenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_NODOy,Nitric oxide dioxygenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_NORZpp,Nitric Oxide reductase (cytochrome b) periplasmic,Transport,4.429703679497062e-05,MRSA-enriched,True
+meta_R_NOR_syn_1,Ferredoxin-Nitrite Reductase,Energy / redox,0.21746341868231447,Not significant,False
+meta_R_NOS1_1,Nitric Oxide Synthase (intermediate forming),Other / mixed,0.668500231444742,Not significant,False
+meta_R_NOS3,N-omega-Hydroxyarginine NADPH oxygen oxidoreductase ,Energy / redox,0.668500231444742,Not significant,False
+meta_R_NOX,NADH oxidase,Energy / redox,5.545377782779895e-12,MRSA-enriched,True
+meta_R_NOt,NO transport (diffusion),Transport,0.7544588167912881,Not significant,False
+meta_R_NP1,Nucleotide phosphatase,Nucleotide / folate,0.47578451705206576,Not significant,False
+meta_R_NP1_1,Nucleotide phosphatase,Nucleotide / folate,0.12730322666702867,Not significant,False
+meta_R_NT5C,5'-nucleotidase,Nucleotide / folate,0.8702964017427941,Not significant,False
+meta_R_NTP11,Nucleoside-triphosphatase (dITP),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_NTP7,Nucleoside-triphosphatase (UTP),Nucleotide / folate,0.02051743562237949,MRSA-enriched,True
+meta_R_NTPP10,Nucleoside triphosphate pyrophosphorylase (ditp),Transport,0.8045649467795569,Not significant,False
+meta_R_NTPP5,Nucleoside triphosphate pyrophosphorylase (datp),Transport,0.8045649467795569,Not significant,False
+meta_R_NTPP6,Nucleoside triphosphate pyrophosphorylase (atp),Transport,0.8045649467795569,Not significant,False
+meta_R_NTPP7,Nucleoside triphosphate pyrophosphorylase (dttp),Transport,0.8045649467795569,Not significant,False
+meta_R_NTPP8,Nucleoside triphosphate pyrophosphorylase (utp),Transport,0.8045649467795569,Not significant,False
+meta_R_NTPP9,Nucleoside triphosphate pyrophosphorylase (itp),Transport,0.8045649467795569,Not significant,False
+meta_R_NTR3B,Nitrate reductase,Energy / redox,0.8330336981145866,Not significant,False
+meta_R_NTRIR2x,Nitrite Reductase (NADH),Energy / redox,0.8330336981145866,Not significant,False
+meta_R_NTRIR2y,Nitrite Reductase (NADPH),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_NTRIR3pp,"Nitrite Reductase (Ubiquinole-8, periplasm)",Transport,0.16309026368208973,Not significant,False
+meta_R_NTRIRx,Nitrite reductase (NADH),Energy / redox,0.8330336981145866,Not significant,False
+meta_R_NTRIRy,Nitrite reductase (NADPH),Energy / redox,0.8330336981145866,Not significant,False
+meta_R_O2t,O2 transport  diffusion ,Transport,0.8914296072213466,Not significant,False
+meta_R_OAADCS,Oxaloacetate decarboxylase sodium pump,Transport,0.2794753891810502,Not significant,False
+meta_R_OCBT,Ornithine carbamoyltransferase,Nucleotide / folate,0.9535254067554229,Not significant,False
+meta_R_OCDCAt2pp,Octadecanoate transport via proton symport,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_OCDCEAt,Octadecenoate  n C181  transport in via uniport,Transport,0.7512593378363231,Not significant,False
+meta_R_OCDCEAt2pp,Octadecenoate transport via proton symport,Transport,7.013598353666062e-05,MSSA-enriched,True
+meta_R_OCOAT1,3-oxoacid CoA-transferase (Succinyl-CoA: acetoacetate),Carbohydrate / central carbon,0.4809625958683281,Not significant,False
+meta_R_OCOAT4,3 oxoacid CoA transferase  Succinyl CoA dehydrocarnitine ,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_OCTDPS,Octaprenyl pyrophosphate synthase,Transport,0.406555405619932,Not significant,False
+meta_R_OGDE1,OGDE1,Unassigned,0.8045649467795569,Not significant,False
+meta_R_OHEDH,"2-oxo-hept-3-ene-1,7-dioate hydratase",Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_OHPBAT,O-Phospho-4-hydroxy-L-threonine:2-oxoglutarate aminotransferase,Amino acid / peptide,0.7151642756261155,Not significant,False
+meta_R_OIVD3,2-oxoisovalerate dehydrogenase (acylating; 3-methyl-2-oxopentanoate),Energy / redox,0.6159355319824252,Not significant,False
+meta_R_OOR3r,2-oxoglutarate synthase (rev),Other / mixed,0.8045649467795569,Not significant,False
+meta_R_OP4ENH,2-oxopent-4-enoate hydratase,Other / mixed,2.6270264592281896e-05,MSSA-enriched,True
+meta_R_OP4ENH2,2 oxopent 4 enoate hydratase p xylene ,Aromatic / other degradation,3.392657277799752e-05,MSSA-enriched,True
+meta_R_OPETDC,OPET decarboxylase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_OPTCCL,5 carboxy 2 oxohept 3 enedioate decarboxylation,Unassigned,6.864902908820523e-05,MSSA-enriched,True
+meta_R_ORN5O,L ornithine 5 monooxygenase,Energy / redox,0.009598267470806415,MSSA-enriched,True
+meta_R_ORNCD,Ornithine cyclodeaminase,Amino acid / peptide,0.16025700609451282,Not significant,False
+meta_R_ORNCD_1,Ornithine cyclodeaminase,Amino acid / peptide,2.3052447126157782e-09,MSSA-enriched,True
+meta_R_ORNCD_2,Ornithine cyclodeaminase,Amino acid / peptide,0.6529541667565859,Not significant,False
+meta_R_ORNR,ORNR,Unassigned,0.5636412195473642,Not significant,False
+meta_R_ORNTAC_1,Ornithine transacetylase,Unassigned,0.8056064977052776,Not significant,False
+meta_R_ORNTA_1,Ornithine transaminase,Amino acid / peptide,0.746757672949677,Not significant,False
+meta_R_ORNt,Ornithine transport via diffusion,Transport,0.5025057046998286,Not significant,False
+meta_R_ORNt2,Ornithine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_OSUCCL,Oxalosuccinate carboxy-lyase (2-oxoglutarate-forming),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_OXGDC2,2-oxoglutarate decarboxylase,Other / mixed,0.7151642756261155,Not significant,False
+meta_R_OXOAEL,3-oxoadipate enol-lactone hydrolase,Aromatic / other degradation,2.1240248391701484e-12,MRSA-enriched,True
+meta_R_OXPTNDH,Glutarate-semialdehyde:NAD+ oxidoreductase,Energy / redox,0.7528669687969022,Not significant,False
+meta_R_PACALDt,Phenylacetaldehyde transport  extracellular ,Transport,0.20188268163039855,Not significant,False
+meta_R_PACt1,Phenylacetic acid transport via outer membrane porin,Transport,0.5636412195473642,Not significant,False
+meta_R_PACt3,Phenylacetic acid transport via sodium symport MSF,Transport,0.7151642756261155,Not significant,False
+meta_R_PAI2I,Phospho-AI-2 isomerase,Other / mixed,0.000180600935601374,MSSA-enriched,True
+meta_R_PAI2T,"3-hydroxy-2,4-pentadione 5-phosphate thiolase",Transport,0.000180600935601374,MSSA-enriched,True
+meta_R_PALAt2,Palatinose transport in via proton symport,Transport,0.859418300957076,Not significant,False
+meta_R_PALDH,Phosphonoacetaldehyde hydrolase,Other / mixed,0.5636412195473642,Not significant,False
+meta_R_PALDP,Phosphonoacetaldehyde hydrolase,Other / mixed,0.5636412195473642,Not significant,False
+meta_R_PALGSKT,Prealginate biosynthesis from KT2440,Unassigned,0.7151642756261155,Not significant,False
+meta_R_PAP,Phosphatidate phosphatase,Lipid / cell envelope,0.16675054063677522,Not significant,False
+meta_R_PAPA120pp,"Phosphatidate phosphatase (periplasmic, n-C12:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PAPA140pp,"Phosphatidate phosphatase (periplasmic, n-C14:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PAPA141pp,"Phosphatidate phosphatase (periplasmic, n-C14:1)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PAPA160,Phosphatidate phosphatase (n-C16:0),Lipid / cell envelope,8.831320560925435e-10,MSSA-enriched,True
+meta_R_PAPA160pp,"Phosphatidate phosphatase (periplasmic, n-C16:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PAPA161,Phosphatidate phosphatase (n-C16:1),Lipid / cell envelope,8.831320560925435e-10,MSSA-enriched,True
+meta_R_PAPA161pp,"Phosphatidate phosphatase (periplasmic, n-C16:1)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PAPA180,Phosphatidate phosphatase (n-C18:0),Lipid / cell envelope,8.831320560925435e-10,MSSA-enriched,True
+meta_R_PAPA180pp,"Phosphatidate phosphatase (periplasmic, n-C18:0)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PAPA181,Phosphatidate phosphatase (n-C18:1),Lipid / cell envelope,8.831320560925435e-10,MSSA-enriched,True
+meta_R_PAPA181pp,"Phosphatidate phosphatase (periplasmic, n-C18:1)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PAPSR,Phosphoadenylyl-sulfate reductase (thioredoxin),Transport,0.16675054063677522,Not significant,False
+meta_R_PAPSSH,PAPSSH,Unassigned,0.16675054063677522,Not significant,False
+meta_R_PCADYOX,Protocatechuate 3 4 dioxygenase,Energy / redox,2.1240248391701484e-12,MRSA-enriched,True
+meta_R_PCNO,Propanoyl-CoA:NADP+ 2-oxidoreductase,Energy / redox,9.783336608811274e-17,MRSA-enriched,True
+meta_R_PDBL_4,PDBL_4,Unassigned,0.018328957265054735,MRSA-enriched,True
+meta_R_PDC,PDC,Unassigned,0.7151642756261155,Not significant,False
+meta_R_PDXPP,Pyridoxine 5-phosphate phosphatase,Transport,0.029592090626920215,MRSA-enriched,True
+meta_R_PEALtabc,Phenylethanol extrusiont via ABC system,Transport,0.6640829214161705,Not significant,False
+meta_R_PEAMNO,Phenethylamine oxidase,Energy / redox,0.5094296607406447,Not significant,False
+meta_R_PEAMNO2pp,Phenethylamine pqq  oxidoreductase  deaminating ,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_PEAOpp,PhenylethylalcoholPQQ oxidoreductase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_PEAt,Phenylethylalcohol transport,Transport,0.7151642756261155,Not significant,False
+meta_R_PENAM,Penicillin Amidase,Amino acid / peptide,0.9530765685165835,Not significant,False
+meta_R_PENGt1,Penicillin transport via outer membrane porin,Transport,0.9530765685165835,Not significant,False
+meta_R_PERD,Erythronate 4-phosphate (4per) dehydrogenase,Transport,0.7151642756261155,Not significant,False
+meta_R_PFL,Pyruvate formate lyase,Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_PGCM,Phosphoglucomutase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_PGI1c,"Glucose-6-phosphateisomerase,glycosome",Transport,0.7940640249780232,Not significant,False
+meta_R_PGLCNDH,Phosphogluconate 2 dehydrogenase,Energy / redox,0.0033536965304174606,MRSA-enriched,True
+meta_R_PGLYCP,Phosphoglycolate phosphatase,Other / mixed,0.2698393717459552,Not significant,False
+meta_R_PGLYCP_1,Phosphoglycolate phosphatase,Other / mixed,0.2698393717459552,Not significant,False
+meta_R_PGPP160,Phosphatidylglycerol phosphate phosphatase (n-C16:0),Transport,0.8045649467795569,Not significant,False
+meta_R_PGSA160,Phosphatidylglycerol synthase (n-C16:0),Lipid / cell envelope,0.8045649467795569,Not significant,False
+meta_R_PHEOCTAtexi,8 Phenyloctanoic acid transport via diffusion  extracellular to periplasm ,Transport,0.7151642756261155,Not significant,False
+meta_R_PHEt2rpp,L-phenylalanine reversible transport via proton symport (periplasm),Transport,0.0001823561243960981,MSSA-enriched,True
+meta_R_PHEtipp,L-phenylalanine transport out (periplasm),Transport,0.5530186104365488,Not significant,False
+meta_R_PHNO,PHNO,Unassigned,0.8487676192875079,Not significant,False
+meta_R_PHYCBOXL,L-Phenylalanine carboxy-lyase,Amino acid / peptide,0.7062990179153912,Not significant,False
+meta_R_PHYTSpp,Phytase (periplasm),Transport,0.37092244998340407,Not significant,False
+meta_R_PIBT,PIBT,Unassigned,0.7285659122266981,Not significant,False
+meta_R_PICH,Phenylitaconyl-CoA hydratase,Other / mixed,0.7631683795710429,Not significant,False
+meta_R_PIMEtr,PIMEtr,Unassigned,0.8009342502132059,Not significant,False
+meta_R_PIabc,Phosphate transport via ABC system,Transport,0.7151642756261155,Not significant,False
+meta_R_PIt2rpp,Phosphate reversible transport via symport (periplasm),Transport,0.010042954334564683,MSSA-enriched,True
+meta_R_PIt7ipp,Phosphate transport in via three Na+ symporter (periplasm),Transport,0.04022418258680206,MSSA-enriched,True
+meta_R_PKETF,Phosphoketolase (fructose-6-phosphate utilizing),Transport,0.49484424471502236,Not significant,False
+meta_R_PKETX,Phosphoketolase (xylulose-5-phosphate utilizing),Transport,0.008510305287884408,MSSA-enriched,True
+meta_R_PLCD,PLCD,Unassigned,0.006441855716567238,MSSA-enriched,True
+meta_R_PLIPA1A141pp,"Phospholipase A1 (phosphatidate, n-C14:1) (periplasm)",Transport,0.8670574951420614,Not significant,False
+meta_R_PLIPA1E120pp,"Phospholipase A1 (phosphatidylethanolamine, n-C12:0) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1E141pp,"Phospholipase A1 (phosphatidylethanolamine, n-C14:1) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1E161pp,"Phospholipase A1 (phosphatidylethanolamine, n-C16:1) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1G120pp,"Phospholipase A1 (phosphatidylglycerol, n-C12:0) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1G140pp,"Phospholipase A1 (phosphatidylglycerol, n-C14:0) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1G141pp,"Phospholipase A1 (phosphatidylglycerol, n-C14:1) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1G160pp,"Phospholipase A1 (phosphatidylglycerol, n-C16:0) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1G161pp,"Phospholipase A1 (phosphatidylglycerol, n-C16:1) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1G180pp,"Phospholipase A1 (phosphatidylglycerol, n-C18:0) (periplasm)",Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PLIPA1G181d11pp,Phospholipase A1  phosphatidylglycerol  n C181   periplasm ,Transport,0.2698393717459552,Not significant,False
+meta_R_PLIPA1G181pp,"Phospholipase A1 (phosphatidylglycerol, n-C18:1) (periplasm)",Transport,0.00010353843685029143,MSSA-enriched,True
+meta_R_PLPS,Pyridoxal-5-phosphate synthase,Transport,0.5636412195473642,Not significant,False
+meta_R_PLPS_1,Pyridoxal-5-phosphate synthase,Transport,0.5636412195473642,Not significant,False
+meta_R_PNP,Purine nucleoside phosphorylase,Nucleotide / folate,0.0001594631600592433,MSSA-enriched,True
+meta_R_PNTOt2,Pantothenate reversible transport via proton symport,Transport,0.7151642756261155,Not significant,False
+meta_R_POAACR,Peroxyaminoacrylate reductase,Energy / redox,0.14628486122014348,Not significant,False
+meta_R_POX3,Pyruvate:menaquinone oxidoreductase,Energy / redox,0.21746341868231447,Not significant,False
+meta_R_PPA2,Inorganic triphosphatase,Other / mixed,0.8045649467795569,Not significant,False
+meta_R_PPAKr,Propionate kinase,Nucleotide / folate,0.406555405619932,Not significant,False
+meta_R_PPAP_Et,Propanoyl phosphate transport (transport mechanism unknown - evidence from biolog data),Transport,0.789516125473557,Not significant,False
+meta_R_PPATabc,PPATabc,Transport,0.8487676192875079,Not significant,False
+meta_R_PPCSCT,Propanoyl-CoA: succinate CoA-transferase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_PPDD,Propanediol dehydratase,Other / mixed,0.530634321495719,Not significant,False
+meta_R_PPDOy,"Propane-1,2-diol:NADP+ 1-oxidoreductase",Energy / redox,0.8630224240366927,Not significant,False
+meta_R_PPGPPDP,"Guanosine-3',5'-bis(diphosphate) 3'-diphosphatase",Transport,0.5636412195473642,Not significant,False
+meta_R_PPK50_B,Polyphosphate utilization  GDP dependent ,Transport,0.5636412195473642,Not significant,False
+meta_R_PPK50r,Polyphosphate kinase  PolyP synthesis ,Transport,0.5636412195473642,Not significant,False
+meta_R_PPM,Phosphopentomutase,Other / mixed,0.668500231444742,Not significant,False
+meta_R_PPM2,Phosphopentomutase 2 (deoxyribose),Carbohydrate / central carbon,0.668500231444742,Not significant,False
+meta_R_PPNCL,Phosphopantothenate-cysteine ligase,Amino acid / peptide,0.6529541667565859,Not significant,False
+meta_R_PPNCL2,Phosphopantothenate-cysteine ligase,Amino acid / peptide,2.598576691065421e-07,MRSA-enriched,True
+meta_R_PPNCL3,4'-Phosphopantothenate:L-cysteine ligase,Amino acid / peptide,2.598576691065421e-07,MRSA-enriched,True
+meta_R_PPND,Prephenate dehydrogenase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_PPND2,Prephenate dehydrogenase  NADP ,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_PPNDH,Prephenate dehydratase,Amino acid / peptide,0.5887246720691373,Not significant,False
+meta_R_PPNDH2,PPNDH2,Unassigned,5.86835381923024e-13,MRSA-enriched,True
+meta_R_PPPGO,Protoporphyrinogen oxidase (aerobic),Energy / redox,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PPPGO2,"Protoporphyrinogen oxidase (anaerobic, menaquinone)",Energy / redox,0.004067059396865367,MSSA-enriched,True
+meta_R_PPPGO3,Protoporphyrinogen oxidase (anaerobic),Energy / redox,0.26962453879462384,Not significant,False
+meta_R_PPRDNDH,Piperideine dehydrogenase,Energy / redox,0.7528669687969022,Not significant,False
+meta_R_PPRGL,Phosphoribosylamine---glycine ligase,Amino acid / peptide,8.482716372631074e-05,MSSA-enriched,True
+meta_R_PPYRDC,Phenylpyruvate decarboxylase,Carbohydrate / central carbon,0.14256385672970046,Not significant,False
+meta_R_PRAMPC,Phosphoribosyl-AMP cyclohydrolase,Nucleotide / folate,0.7405864489916391,Not significant,False
+meta_R_PRAMPC_1,Phosphoribosyl AMP cyclohydrolase,Nucleotide / folate,0.7405864489916391,Not significant,False
+meta_R_PRATPP_1,Phosphoribosyl-ATP pyrophosphatase,Nucleotide / folate,0.7405864489916391,Not significant,False
+meta_R_PRCOA1,MNXR76960,Unassigned,0.7151642756261155,Not significant,False
+meta_R_PRDX,Peroxidase (multiple substrates),Energy / redox,0.0013181888413147233,MRSA-enriched,True
+meta_R_PRO1x,Proline oxidase  L proline  NAD ,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_PROD2,Proline dehydrogenase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_PROt4,Na+/Proline-L symporter,Transport,0.668500231444742,Not significant,False
+meta_R_PSCVT,3-phosphoshikimate 1-carboxyvinyltransferase,Other / mixed,7.991587530581463e-05,MSSA-enriched,True
+meta_R_PSUDS,Pseudouridylate synthase,Other / mixed,0.00042035325322849757,MSSA-enriched,True
+meta_R_PTA2,Phosphate acetyltransferase,Transport,0.6157731036334857,Not significant,False
+meta_R_PTAILE,2 oxobutanoyl coa phosphotransacetylation,Unassigned,0.8244692816213782,Not significant,False
+meta_R_PTAVAL,Isobutyryl phosphotransacetylase,Lipid / cell envelope,0.8548652945000547,Not significant,False
+meta_R_PTHRP,Phospho-threonine phosphatase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_PTOLDOX,Benzoate 1 2 dioxygenase,Energy / redox,3.392657277799752e-05,MSSA-enriched,True
+meta_R_PTRCAT1,Putrescine acetyltransferase,Other / mixed,0.007715056157614428,MSSA-enriched,True
+meta_R_PTRCORNt7pp,Putrescine/ornithine antiporter (periplasm),Transport,0.8045649467795569,Not significant,False
+meta_R_PTRCTA,Putrescine Transaminase,Amino acid / peptide,0.9961127661996921,Not significant,False
+meta_R_PTRCTA2,Putrescine Transaminase  pyruvate ,Amino acid / peptide,0.5820063564970982,Not significant,False
+meta_R_PUNP1,Purine-nucleoside phosphorylase (Adenosine),Nucleotide / folate,0.629789118928921,Not significant,False
+meta_R_PUNP2,Purine-nucleoside phosphorylase (Deoxyadenosine),Nucleotide / folate,9.764068429810873e-06,MSSA-enriched,True
+meta_R_PUNP3,Purine-nucleoside phosphorylase (Guanosine),Nucleotide / folate,0.8045649467795569,Not significant,False
+meta_R_PUNP4,Purine-nucleoside phosphorylase (Deoxyguanosine),Nucleotide / folate,0.0006778566971699276,MSSA-enriched,True
+meta_R_PUNP5,Purine-nucleoside phosphorylase (Inosine),Nucleotide / folate,0.005076802281796306,MSSA-enriched,True
+meta_R_PUNP6,Purine-nucleoside phosphorylase (Deoxyinosine),Nucleotide / folate,6.864902908820523e-05,MSSA-enriched,True
+meta_R_PUNP7,Purine-nucleoside phosphorylase (Xanthosine),Nucleotide / folate,0.668500231444742,Not significant,False
+meta_R_PXMO,Toluene monooxygenase  pWW0 ,Energy / redox,3.392657277799752e-05,MSSA-enriched,True
+meta_R_PYAM5PO,Pyridoxamine 5'-phosphate oxidase,Transport,0.8045649467795569,Not significant,False
+meta_R_PYDXNK,Pyridoxine kinase,Nucleotide / folate,0.029592090626920215,MRSA-enriched,True
+meta_R_PYDXS,Pyridoxal 5-phosphate synthase,Transport,0.018328957265054735,MRSA-enriched,True
+meta_R_PYK2,Pyruvate kinase(2),Nucleotide / folate,1.1434767534682842e-09,MSSA-enriched,True
+meta_R_PYK4,Pyruvate kinase(4),Nucleotide / folate,0.00044295490718651006,MSSA-enriched,True
+meta_R_PYNP1,Pyrimidine-nucleoside phosphorylase (cytosine),Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_PYNP2r,Pyrimidine-nucleoside phosphorylase (uracil),Nucleotide / folate,0.21746341868231447,Not significant,False
+meta_R_PYOVDM1,Pyoverdine maduration I,Cofactor / vitamin,0.009598267470806415,MSSA-enriched,True
+meta_R_PYOVDM2,Pyoverdine maduration 2,Cofactor / vitamin,0.009598267470806415,MSSA-enriched,True
+meta_R_PYRDC,Pyruvate decarboxylase,Carbohydrate / central carbon,0.7151642756261155,Not significant,False
+meta_R_PYROX,Pyrimidine oxygenase,Energy / redox,0.14628486122014348,Not significant,False
+meta_R_PYROX_1,Pyruvate oxidase,Energy / redox,0.0011098858789562911,MRSA-enriched,True
+meta_R_P_Xylt1,P xylene  outer membrane porin transport,Transport,3.392657277799752e-05,MSSA-enriched,True
+meta_R_QMO2,Quinol monooxygenase (Ubiquinol-8),Energy / redox,0.011395416552007369,MRSA-enriched,True
+meta_R_QMO3,Quinol monooxygenase (menaquinol 8),Energy / redox,1.0656346760252884e-06,MSSA-enriched,True
+meta_R_QSDH,QSDH,Unassigned,0.1631671190972023,Not significant,False
+meta_R_QUIDH,Quinate dehydrogenase  pyrroloquinoline quinone ,Energy / redox,0.5176972841813541,Not significant,False
+meta_R_QUIDHy,Quinate dehydrogenase  NADP ,Energy / redox,0.7389798994648608,Not significant,False
+meta_R_QUIN_Et,Quinate transport (transport mechanism unknown - evidence from biolog data),Transport,0.6765179594190428,Not significant,False
+meta_R_R15BPK,"Ribose-1,5-bisphosphokinase",Nucleotide / folate,2.2516251846889245e-08,MSSA-enriched,True
+meta_R_R1PK,Ribose 1-phosphokinase,Nucleotide / folate,2.2516251846889245e-08,MSSA-enriched,True
+meta_R_RAFFINt2,Raffinose transport in via proton symport,Transport,0.5939473338064596,Not significant,False
+meta_R_RAFFabc,Raffinose transport via ABC system (import),Transport,0.6280089877970917,Not significant,False
+meta_R_RAFGH,Raffinose galactohydrolase,Other / mixed,0.0011861729324061086,MRSA-enriched,True
+meta_R_RAFH,Raffinose hydrolyzing enzyme,Unassigned,0.859418300957076,Not significant,False
+meta_R_RBK_Dr_1,D-ribulokinase (reversible),Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_RBK_L1,L-ribulokinase (L-ribulose),Nucleotide / folate,0.5636412195473642,Not significant,False
+meta_R_RBTDG,Ribitol dehydrogenase,Energy / redox,0.00028592822296373424,MRSA-enriched,True
+meta_R_RECOAH10,3 hydroxyacyl Coa dehydratase   3R  3 hydroxynonanoyl CoA ,Lipid / cell envelope,0.494334350929726,Not significant,False
+meta_R_RECOAH12,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyphenylnonanoyl CoA ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_RECOAH13,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyphenyloctanoyl CoA ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_RECOAH15,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyphenylhexanoyl CoA ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_RECOAH19,3 hydroxyacyl Coa dehydratase   3R  3 hydroxy 6 acetylthiohexanoyl CoA,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RECOAH2,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyhexanoyl CoA ,Lipid / cell envelope,0.9993876408204737,Not significant,False
+meta_R_RECOAH21,3 hydroxyacyl Coa dehydratase   3R  3 hydroxy  7Z  tetradecenyl CoA ,Lipid / cell envelope,0.746757672949677,Not significant,False
+meta_R_RECOAH22,3 hydroxyacyl Coa dehydratase   3R  3 hydroxy  5Z  dodedecenyl CoA ,Lipid / cell envelope,0.746757672949677,Not significant,False
+meta_R_RECOAH23,3 hydroxyacyl Coa dehydratase   3R  3 hydroxy  5Z  tetradecenyl CoA ,Lipid / cell envelope,0.6157731036334857,Not significant,False
+meta_R_RECOAH24,3 hydroxyacyl Coa dehydratase   3R  3 hydroxy 5Z 8Z  tetradecedienyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RECOAH25,3 hydroxyacyl Coa dehydratase   R  3 hydroxy  6Z  dodedecenyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RECOAH26,3 hydroxyacyl Coa dehydratase   R  3 hydroxy  4Z  decenyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RECOAH3,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyoctanoyl CoA ,Lipid / cell envelope,0.03762693736800921,MRSA-enriched,True
+meta_R_RECOAH4,3 hydroxyacyl Coa dehydratase   3R  3 hydroxydecanoyl CoA ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_RECOAH5,3 hydroxyacyl Coa dehydratase   3R  3 hydroxydodecanoyl CoA ,Lipid / cell envelope,0.8045649467795569,Not significant,False
+meta_R_RECOAH6,3 hydroxyacyl Coa dehydratase   3R  3 hydroxytetradecanoyl CoA ,Lipid / cell envelope,0.5636412195473642,Not significant,False
+meta_R_RECOAH7,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyhexadecanoyl CoA ,Lipid / cell envelope,0.668500231444742,Not significant,False
+meta_R_RECOAH8,3 hydroxyacyl Coa dehydratase   3R  3 hydroxypentanoyl CoA ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_RECOAH9,3 hydroxyacyl Coa dehydratase   3R  3 hydroxyheptanoyl CoA ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE100,R hydroxy acyl CoA thioesterase  C100 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE120,R hydroxy acyl CoA thioesterase  C120 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE121,R hydroxy acyl CoA thioesterase  C121 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE121d6,R hydroxy acyl CoA thioesterase  C121d6 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE140,R hydroxy acyl CoA thioesterase  C140 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE141,R hydroxy acyl CoA thioesterase  C141 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE141d5,R hydroxy acyl CoA thioesterase  C141 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE142,R hydroxy acyl CoA thioesterase  C142 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE160,R hydroxy acyl CoA thioesterase  C160 ,Lipid / cell envelope,0.8045649467795569,Not significant,False
+meta_R_RHACOAE50,R hydroxy acyl CoA thioesterase  C50 ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_RHACOAE60,R hydroxy acyl CoA thioesterase  C60 ,Lipid / cell envelope,0.12430567224803848,Not significant,False
+meta_R_RHACOAE70,R hydroxy acyl CoA thioesterase  C70 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAE90,R hydroxy acyl CoA thioesterase  C90 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAEP101,R hydroxy phenyl acyl CoA thioesterase  C101 ,Lipid / cell envelope,0.406555405619932,Not significant,False
+meta_R_RHACOAEP80,R hydroxy phenyl acyl CoA thioesterase  Phenyl C80 ,Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_RHACOAR100, 3R  3 Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_RHACOAR101, 3R  3 Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.406555405619932,Not significant,False
+meta_R_RHACOAR120, R  Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.8045649467795569,Not significant,False
+meta_R_RHACOAR121d5, R  Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.746757672949677,Not significant,False
+meta_R_RHACOAR121d6, R  Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.406555405619932,Not significant,False
+meta_R_RHACOAR140, 3R  3 Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_RHACOAR141d5, R  Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.6157731036334857,Not significant,False
+meta_R_RHACOAR141d7, R  Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.746757672949677,Not significant,False
+meta_R_RHACOAR142, R  Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.406555405619932,Not significant,False
+meta_R_RHACOAR60, 3R  3 Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.45485345281126777,Not significant,False
+meta_R_RHACOAR70, 3R  3 Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.406555405619932,Not significant,False
+meta_R_RHACOAR80, 3R  3 Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.0009755208931770207,MSSA-enriched,True
+meta_R_RHACOAR90, 3R  3 Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.406555405619932,Not significant,False
+meta_R_RHACOART60, R  Hydroxyacyl CoANADP oxidoreductase,Energy / redox,0.406555405619932,Not significant,False
+meta_R_RHCYS,5 deoxyribos 5 ylhomocysteinase,Unassigned,0.001007813446943814,MSSA-enriched,True
+meta_R_RIBabc,D-ribose transport via ABC system,Transport,0.6264547406064334,Not significant,False
+meta_R_RMN_Et,L-Rhamnose transport (transport mechanism unknown - evidence from biolog data),Transport,0.0005863985748029064,MRSA-enriched,True
+meta_R_RMNabc,L-rhamnose transport (ATP-dependent),Transport,0.0005863985748029064,MRSA-enriched,True
+meta_R_RNMK,Ribosylnicotinamide kinase,Nucleotide / folate,0.2986753573770587,Not significant,False
+meta_R_RNTR2_2,RNTR2_2,Unassigned,0.7828381802021915,Not significant,False
+meta_R_RNTR3_2,RNTR3_2,Unassigned,0.6159355319824252,Not significant,False
+meta_R_RNTR4_2,RNTR4_2,Unassigned,0.9487976739851348,Not significant,False
+meta_R_RU5PP,Ribulose-5-Phosphate Phosphatase,Transport,0.002119230788433903,MSSA-enriched,True
+meta_R_Rbtt2,Ribitol transport in via proton symporter,Transport,0.00028592822296373424,MRSA-enriched,True
+meta_R_S6PG,Salicin 6 phosphate glucohydrolase,Transport,0.00010353843685029143,MSSA-enriched,True
+meta_R_SALADC2,Sulfinoalanine decarboxylase,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_SALCHS2FEexs,Salmochelin s2 Fe III sequestration,Unassigned,0.7538123386040606,Not significant,False
+meta_R_SALCHS4FER1,Salmochelin S4 Fe III reduction Fe III unloading ,Unassigned,0.8045649467795569,Not significant,False
+meta_R_SALCHS4FER3,Salmochelin S4 Fe III reduction Fe III unloading ,Unassigned,0.49446889431702085,Not significant,False
+meta_R_SALCHS4FEexs,Salmochelin S4 Fe III binding spontaneous ,Unassigned,0.4605247435004932,Not significant,False
+meta_R_SALCHS4FEtonex,Salmochelin S4 Fe III transport via ton system extracellular ,Transport,0.4674067812062341,Not significant,False
+meta_R_SALCHS4Hpp,Salmochelin s4 hydrolase,Other / mixed,0.527914134396012,Not significant,False
+meta_R_SALCOD,Salicylate NADH oxygen oxidoreductase 1-hydroxylating  ,Energy / redox,0.16240632818937806,Not significant,False
+meta_R_SALCpts,Salicin transport via PEP:Pyr PTS,Transport,0.00010353843685029143,MSSA-enriched,True
+meta_R_SALCt,SALCt,Unassigned,0.527914134396012,Not significant,False
+meta_R_SALSYN,Salicylate synthase,Other / mixed,0.6854612756449538,Not significant,False
+meta_R_SAOR,SAOR,Unassigned,0.17603902482365819,Not significant,False
+meta_R_SARCOX,Sarcosine oxidase,Energy / redox,0.6178946182855315,Not significant,False
+meta_R_SARCOX2,Sarcosine oxidase  tetrahydrofolate dependent ,Energy / redox,0.742984201718024,Not significant,False
+meta_R_SBP,Sedoheptulose-bisphosphatase,Carbohydrate / central carbon,0.00017237072278209774,MSSA-enriched,True
+meta_R_SBTD_D2,D sorbitol dehydrogenase  D fructose producing ,Energy / redox,0.5931321397263112,Not significant,False
+meta_R_SBTptspp,D-sorbitol transport via PEP:Pyr PTS (periplasm),Transport,0.005834689059566685,MRSA-enriched,True
+meta_R_SBTt2,D sorbitol transport in via proton symport,Transport,0.16309026368208973,Not significant,False
+meta_R_SELR,Selenate reductase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_SELTt,"Selenite transport via diffusion, cytosol",Transport,0.5691215289848578,Not significant,False
+meta_R_SELt,SELt,Unassigned,0.0005069070415583493,MSSA-enriched,True
+meta_R_SERD_D,D-serine deaminase,Amino acid / peptide,0.7528669687969022,Not significant,False
+meta_R_SERD_L,L-serine deaminase,Amino acid / peptide,0.21746341868231447,Not significant,False
+meta_R_SERR,Serine racemase,Amino acid / peptide,0.9961127661996921,Not significant,False
+meta_R_SERt2rpp,L-serine reversible transport via proton symport (periplasm),Transport,0.7151642756261155,Not significant,False
+meta_R_SERt4pp,L-serine via sodium symport (periplasm),Transport,0.8045649467795569,Not significant,False
+meta_R_SFGTHi,S-Formylglutathione hydralase,Amino acid / peptide,7.487265583376154e-05,MSSA-enriched,True
+meta_R_SHCHCS2,"2-succinyl-6-hydroxy-2,4-cyclohexadiene 1-carboxylate synthase",Other / mixed,0.7151642756261155,Not significant,False
+meta_R_SHCHD2,Sirohydrochlorin dehydrogenase (NAD),Energy / redox,0.8045649467795569,Not significant,False
+meta_R_SHCHF,Sirohydrochlorin ferrochelatase,Unassigned,0.8045649467795569,Not significant,False
+meta_R_SHGO,S-2-hydroxyglutarate oxidase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_SKDH_1,SKDH_1,Unassigned,6.864902908820523e-05,MSSA-enriched,True
+meta_R_SMIA1abc,Siderophore Mediated Iron Acquisition: Staphyloferrin A transport via ABC,Transport,0.2698393717459552,Not significant,False
+meta_R_SO4t2,Sulfate transport in via proton symport,Transport,0.45752717949145466,Not significant,False
+meta_R_SORD_D,D sorbitol dehydrogenase,Energy / redox,0.1319795155879542,Not significant,False
+meta_R_SPMDt3pp,Spermidine transport out via proton antiport (periplasm),Transport,0.3362732611996515,Not significant,False
+meta_R_SPMS,Spermidine synthase,Other / mixed,6.864902908820523e-05,MSSA-enriched,True
+meta_R_SPODM_1,Superoxide dismutase,Other / mixed,0.07080691401000763,Not significant,False
+meta_R_SPP,Sucrose-phosphate phosphatase,Transport,0.9961127661996921,Not significant,False
+meta_R_SPS,Sucrose phosphate synthase,Transport,0.8045649467795569,Not significant,False
+meta_R_SPTc,Serine-pyruvate aminotransferase,Amino acid / peptide,0.2028425314074176,Not significant,False
+meta_R_SR3,SR3,Unassigned,0.7285659122266981,Not significant,False
+meta_R_SR5,SR5,Unassigned,0.01573214386793043,MSSA-enriched,True
+meta_R_SRB_Lt,L sorbose reversible transport,Transport,0.1319795155879542,Not significant,False
+meta_R_STFRNBt,STFRNBt,Unassigned,0.2698393717459552,Not significant,False
+meta_R_STFRNS,Staphyloferrin B Synthase,Other / mixed,0.6529541667565859,Not significant,False
+meta_R_SUCBZL,O-succinylbenzoate-CoA ligase,Aromatic / other degradation,0.4408369120856728,Not significant,False
+meta_R_SUCBZT1,Succinyl:benzoate CoA transferase,Aromatic / other degradation,0.07903327105511097,Not significant,False
+meta_R_SUCCt,Succinate transport via diffusion,Transport,0.6714539880892771,Not significant,False
+meta_R_SUCCt1pp,Succinate transport via diffusion in (periplasm),Transport,0.837655275569492,Not significant,False
+meta_R_SUCD1,Succinate dehydrogenase,Energy / redox,0.7151642756261155,Not significant,False
+meta_R_SUCDi,Succinate dehydrogenase (irreversible),Energy / redox,0.6529541667565859,Not significant,False
+meta_R_SUCFUMt,Succinate:fumarate antiporter,Transport,0.1631671190972023,Not significant,False
+meta_R_SUCMALt,SUCMALt,Unassigned,0.0738346282361228,Not significant,False
+meta_R_SUCOAACTr,Succinyl-CoA:acetate CoA transferase,Carbohydrate / central carbon,0.8151851362809059,Not significant,False
+meta_R_SUCR,Sucrose hydrolyzing enzyme,Carbohydrate / central carbon,0.668500231444742,Not significant,False
+meta_R_SUCRabc,Sucrose transport in via ABC transport,Transport,0.5636412195473642,Not significant,False
+meta_R_SUCRabcpp_syn,Sucrose ABC transporter (periplasm),Transport,0.7151642756261155,Not significant,False
+meta_R_SUCRt2,Sucrose transport in via proton symport,Transport,0.05125544722590108,Not significant,False
+meta_R_SULAabc,Sulfoacetate transport via ABC system,Transport,0.014048200746370063,MRSA-enriched,True
+meta_R_SULFDH,Sulfide dehydrogenase,Energy / redox,0.6529541667565859,Not significant,False
+meta_R_SULR2pp,Sulfite reductase (menaquinol) periplasmic,Transport,0.7151642756261155,Not significant,False
+meta_R_SULR_syn,Ferredoxin-sulfite reductase,Energy / redox,0.7616617892008964,Not significant,False
+meta_R_SULabc,Sulfate transport via ABC system,Transport,0.7626110856772212,Not significant,False
+meta_R_St,Sulfur diffusion,Transport,6.864902908820523e-05,MRSA-enriched,True
+meta_R_T6PK,Tagatose-6-phosphate kinase,Transport,0.7151642756261155,Not significant,False
+meta_R_TARTR_L_Et,L-tartrate transport (transport mechanism unknown - evidence from biolog data),Transport,0.07368999225292235,Not significant,False
+meta_R_TARTRt7,Tartrate/succinate antiporter,Transport,0.406555405619932,Not significant,False
+meta_R_TARTRt7pp,Tartrate/succinate antiporter (periplasm),Transport,0.6698421363879683,Not significant,False
+meta_R_TARTt2_3pp,D-tartrate transport via proton symport (3 H) (periplasm),Transport,0.8009342502132059,Not significant,False
+meta_R_TAURabc,Taurine transport via ABC system,Transport,0.7512080219702038,Not significant,False
+meta_R_TCBO,Tricarballylate oxidase,Energy / redox,0.6529541667565859,Not significant,False
+meta_R_TCBt2ex,Tricarballylate transport into periplasm,Transport,0.6529541667565859,Not significant,False
+meta_R_TCBt2pp,Tricarballylate transport in via proton symport,Transport,0.6529541667565859,Not significant,False
+meta_R_TDP,Thiamin pyrophosphatase,Other / mixed,0.059734400635643614,Not significant,False
+meta_R_TETDHpp1,Tetrathionate Dehydrogenase menaquinone 8  periplasm ,Transport,0.07921405845560762,Not significant,False
+meta_R_TETDHpp2,Tetrathionate Dehydrogenase Demethylmenaquinol 8 periplasm ,Transport,0.048860629967344846,MRSA-enriched,True
+meta_R_TETDHpp3,Tetrathionate Dehydrogenase ubiquinone 8  periplasm ,Transport,0.2028425314074176,Not significant,False
+meta_R_TGBPA,Tagatose-bisphosphate aldolase,Transport,0.7151642756261155,Not significant,False
+meta_R_TGTpts,TGTpts,Unassigned,0.6529541667565859,Not significant,False
+meta_R_THFAT,Tetrahydrofolate aminomethyltransferase,Nucleotide / folate,0.16240632818937806,Not significant,False
+meta_R_THFOR1,"5,6,7,8-Tetrahydrofolate:NAD+ oxidoreductase",Energy / redox,0.5830393766522249,Not significant,False
+meta_R_THFOR2,"5,6,7,8-Tetrahydrofolate:NADP+ oxidoreductase",Energy / redox,0.00423322220039525,MSSA-enriched,True
+meta_R_THMDP,Acidphosphatase,Other / mixed,0.7151642756261155,Not significant,False
+meta_R_THMDt2,Thymidine transport in via proton symport,Transport,0.5636412195473642,Not significant,False
+meta_R_THMP,Thiamin phosphatase,Other / mixed,0.11028715341507118,Not significant,False
+meta_R_THMt6,Thymine transport inout via proton symport,Transport,0.746757672949677,Not significant,False
+meta_R_THMtrbc,Thiamine transprot (passive - red blood cell),Cofactor / vitamin,0.7151642756261155,Not significant,False
+meta_R_THRA,Threonine aldolase,Amino acid / peptide,0.3001477818240248,Not significant,False
+meta_R_THRA2,L-allo-Threonine Aldolase,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_THRD,L-threonine dehydrogenase,Energy / redox,0.5636412195473642,Not significant,False
+meta_R_THRPDC,L threonine phosphate decarboxylase,Transport,0.8045649467795569,Not significant,False
+meta_R_THRS_2,Threonine synthase,Amino acid / peptide,0.4093664563594545,Not significant,False
+meta_R_THYMt,Thymine reversible transport via facilated diffusion,Transport,0.5379006931696682,Not significant,False
+meta_R_THZPSN,Thiazole phosphate synthesis,Transport,0.5923028807998335,Not significant,False
+meta_R_THZPSN2,Thiazole phosphate synthesis,Transport,0.7799761989038768,Not significant,False
+meta_R_THZPSN_1,Thiazole phosphate synthesis,Transport,0.9312297061962715,Not significant,False
+meta_R_THZSN,THZSN,Unassigned,0.9487976739851348,Not significant,False
+meta_R_TMAMt,TMAMt,Unassigned,0.01573214386793043,MSSA-enriched,True
+meta_R_TMDS3,Thymidylate synthase (FAD dependent),Nucleotide / folate,0.3991934800358772,Not significant,False
+meta_R_TMDSf,TMDSf,Unassigned,0.8895764774164556,Not significant,False
+meta_R_TMPK,Thiamine-phosphate kinase,Transport,0.1224656645477496,Not significant,False
+meta_R_TOLt2pp,Toluene transport in via proton symport,Transport,0.9424338882111444,Not significant,False
+meta_R_TOLt6,Toluene transport out via proton antiport  periplasmexternal ,Transport,0.7084828522767243,Not significant,False
+meta_R_TOLt7,Toluene  transport out via proton antiport  cytosolperiplasm ,Transport,0.16240632818937806,Not significant,False
+meta_R_TRE6PS,"Alpha,alpha-trehalose-phosphate synthase (UDP-forming)",Transport,0.7151642756261155,Not significant,False
+meta_R_TRE6P_Et,"Alpha,alpha'-Trehalose 6-phosphate transport (transport mechanism unknown - evidence from biolog data)",Transport,0.3721188973648228,Not significant,False
+meta_R_TREH,"Alpha,alpha-trehalase",Amino acid / peptide,0.6854612756449538,Not significant,False
+meta_R_TREP,TREP,Carbohydrate / central carbon,0.009598267470806415,MSSA-enriched,True
+meta_R_TREabc,Trehalose  transport via ABC system,Transport,0.7151642756261155,Not significant,False
+meta_R_TRPAS2,Tryptophanase (L-tryptophan),Amino acid / peptide,0.5636412195473642,Not significant,False
+meta_R_TRPTA,Tryptophan transaminase,Amino acid / peptide,0.668500231444742,Not significant,False
+meta_R_TRPt2rpp,L-tryptophan reversible transport via proton symport (periplasm),Transport,6.82392414464486e-05,MSSA-enriched,True
+meta_R_TRPtipp,L-tryptophan transport out (periplasm),Transport,0.7151642756261155,Not significant,False
+meta_R_TRSARr,Tartronate semialdehyde reductase,Energy / redox,0.7389712179687986,Not significant,False
+meta_R_TRSARyr,Tartronate semialdehyde reductase (NADP),Energy / redox,0.859418300957076,Not significant,False
+meta_R_TRYPTAOX,Tryptamine:oxygen oxidoreductase(deaminating)(flavin-containing),Energy / redox,0.7151642756261155,Not significant,False
+meta_R_TSULP,Thiosulfate permease,Transport,0.668500231444742,Not significant,False
+meta_R_TSULR3e,Thiosulfate Reductase,Transport,8.914742265790963e-05,MRSA-enriched,True
+meta_R_TSULabc,Thiosulfate transport via ABC system,Transport,0.4102727595350932,Not significant,False
+meta_R_TTDCAt2pp,Tetradecanoate transport via proton symport,Transport,8.072905071339217e-07,MSSA-enriched,True
+meta_R_TTONR1pp,Trithionate Reductase,Energy / redox,0.7512744461438385,Not significant,False
+meta_R_TTRCYCt2pp,Tetracycline transport,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_TTRCYCt7pp,Tetracycline Efflux  MSF ,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_TTRCYCtm,Tetracyline/H+ Antiport,Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_TYRt2rpp,L-tyrosine reversible transport via proton symport (periplasm),Transport,0.00010778810524722218,MSSA-enriched,True
+meta_R_TYRtipp,L-tyrosine transport out (periplasm),Transport,0.2698393717459552,Not significant,False
+meta_R_UACCpts,UACCpts,Unassigned,0.6834467005581957,Not significant,False
+meta_R_UAG2EMA,UDP-N-acetyl-D-glucosamine 2-epimerase (Hydrolysis),Nucleotide / folate,0.7151642756261155,Not significant,False
+meta_R_UAGDP,UDP-N-acetylglucosamine diphosphorylase,Nucleotide / folate,0.5070809549629239,Not significant,False
+meta_R_UAGPT2,UDP-N-acetylglucosamine-N-acetylmuramyl-(pentapeptide)pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,Nucleotide / folate,0.5867191845919657,Not significant,False
+meta_R_UAGPT2_1,UDP-N-acetylglucosamine-N-acetylmuramyl-(pentapeptide)pyrophosphoryl-undecaprenol N-acetylglucosamine transferase,Nucleotide / folate,0.5867191845919657,Not significant,False
+meta_R_UDCPDPex,Undecaprenyl-diphosphatase (periplasm),Transport,0.7151642756261155,Not significant,False
+meta_R_UDCPPtexi,Undecaprenyl phosphate transport (external to cytoplasm),Transport,6.864902908820523e-05,MSSA-enriched,True
+meta_R_UGLT,UDPglucose--hexose-1-phosphate uridylyltransferase,Transport,0.0017620938508330136,MRSA-enriched,True
+meta_R_UM3PL,UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase,Nucleotide / folate,0.8330336981145866,Not significant,False
+meta_R_UM4PCP,"UDP-N-acetylmuramoyl-L-alanyl-D-gamma-glutamyl-meso-2,6-diaminopimelate-D-alanine L,D-carboxypeptidase",Nucleotide / folate,1.051346163464842e-12,MSSA-enriched,True
+meta_R_UM4PL,UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate-D-alanine ligase,Nucleotide / folate,1.051346163464842e-12,MSSA-enriched,True
+meta_R_UMPt6,UMP transport in via proton symport,Transport,0.6529541667565859,Not significant,False
+meta_R_UNK5,2 keto 4 methylthiobutyrate transamination,Amino acid / peptide,6.864902908820523e-05,MSSA-enriched,True
+meta_R_UPP3MT,Uroporphyrinogen methyltransferase,Cofactor / vitamin,0.21746341868231447,Not significant,False
+meta_R_URACPAH,Peroxyureidoacrylate hydrolase,Other / mixed,0.14628486122014348,Not significant,False
+meta_R_URAt,Uracil transport via facilated diffusion,Transport,0.8487676192875079,Not significant,False
+meta_R_UREASE,Urea carboxylase,Unassigned,0.3721188973648228,Not significant,False
+meta_R_UREA_1,Urease,Unassigned,0.6529541667565859,Not significant,False
+meta_R_VACOAI,Vinylacetyl-CoA Delta-isomerase,Other / mixed,0.651226704609428,Not significant,False
+meta_R_VACOAI_2,VACOAI_2,Unassigned,0.651226704609428,Not significant,False
+meta_R_VALTA,Valine transaminase,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_VALt2rpp,L-valine reversible transport via proton symport (periplasm),Transport,0.00018946902977509436,MRSA-enriched,True
+meta_R_VALt3pp,L-valine transport out via proton antiport (periplasm),Transport,0.00018738117363306038,MRSA-enriched,True
+meta_R_VANKpp,Vanillateproton symport transport,Transport,0.3014971800831878,Not significant,False
+meta_R_VCACT,Acetyl-CoA C-acyltransferase (3-oxovaleryl-CoA),Lipid / cell envelope,0.15581842798102927,Not significant,False
+meta_R_VCOAD,Acyl-CoA dehydrogenase (pentanoyl-CoA),Energy / redox,0.5756719667932564,Not significant,False
+meta_R_VECOAH,3-hydroxyacyl-CoA dehydratase (3-hydroxypentanoyl-CoA),Lipid / cell envelope,0.7151642756261155,Not significant,False
+meta_R_VNDH,VanillinNAD oxidoreductase,Energy / redox,0.3014971800831878,Not significant,False
+meta_R_VNLNpp,Vanillinproton symport transport,Transport,0.3014971800831878,Not significant,False
+meta_R_VNTDM,Vanillateoxygen oxidoreductase  demethylating ,Energy / redox,0.3014971800831878,Not significant,False
+meta_R_VPAMTr,Valine-pyruvate aminotransferase,Amino acid / peptide,2.4460117714849915e-18,MSSA-enriched,True
+meta_R_X5PL3E,L-xylulose 5-phosphate 3-epimerase,Transport,8.453686192690132e-05,MSSA-enriched,True
+meta_R_XTSNt2,Xanthosine transport in via proton symport,Transport,0.7743177541721654,Not significant,False
+meta_R_XYL3abc,Xylotriose ABC transport,Transport,0.1510726025623821,Not significant,False
+meta_R_XYLANabc,Oligo-xylan ABC transport,Transport,0.8254491230485884,Not significant,False
+meta_R_XYLI1,Xylose isomerase,Carbohydrate / central carbon,0.8444813447773679,Not significant,False
+meta_R_XYLK,Xylulokinase,Nucleotide / folate,0.8444813447773679,Not significant,False
+meta_R_XYLOS1,Exo-xylosidase,Unassigned,0.8254491230485884,Not significant,False
+meta_R_XYLOS2,Exo-xylosidase,Unassigned,0.1510726025623821,Not significant,False
+meta_R_XYLabc,D-xylose transport via ABC system,Transport,0.1510726025623821,Not significant,False
+meta_R_XYLt,D xylose reversible transport,Transport,0.8330336981145866,Not significant,False
+meta_R_XYLt2,D-xylose transport in via proton symport,Transport,0.3721188973648228,Not significant,False
+meta_R_YUMPS,YUMP synthetase,Unassigned,0.00042035325322849757,MSSA-enriched,True
+meta_R_ZN2t3pp,Zinc (Zn+2) transport out via proton antiport (periplasm),Transport,0.4130388952054302,Not significant,False
+meta_R_ZN2t4pp,Zinc transport out via antiport (periplasm),Transport,0.006084911282505198,MSSA-enriched,True
+meta_R_ZN2t5,Zinc  Zn2  transport out via proton antiport  cytosolexternal ,Transport,0.7178635768518214,Not significant,False
+meta_R_ZN2t6,Zinc  Zn2  transport out via proton antiport  periplasmexternal ,Transport,1.2100845730787395e-10,MSSA-enriched,True
+meta_R_araphe1,Aromatic amino acid aminotransferase phenylalanine,Amino acid / peptide,0.15555674618824267,Not significant,False
+meta_R_araphe2,Aromatic amino acid aminotransferase phenylalanine,Amino acid / peptide,0.8631857533009905,Not significant,False
+meta_R_araphe3,Aromatic amino acid aminotransferase phenylalanine,Amino acid / peptide,1.7665381642150012e-05,MRSA-enriched,True
+meta_R_aratry1,Aromatic amino acid aminotransferase tryptophan,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_aratry2,Aromatic amino acid aminotransferase tryptophan,Amino acid / peptide,0.8045649467795569,Not significant,False
+meta_R_aratyr1,Aromatic amino acid aminotransferase tyrosine,Amino acid / peptide,0.5569494260055462,Not significant,False
+meta_R_aratyr2,Aromatic amino acid aminotransferase tyrosine,Amino acid / peptide,0.8254491230485884,Not significant,False
+meta_R_aratyr3,Aromatic amino acid aminotransferase tyrosine,Amino acid / peptide,0.9134691172229843,Not significant,False
+meta_R_aratyr4,Aromatic amino acid aminotransferase tyrosine,Amino acid / peptide,0.5124158997343463,Not significant,False
+meta_R_r0817,Amino Acid-Polyamine-Organocation (APC) TCDB:2.A.3.3.2,Transport,0.15946085436358823,Not significant,False
+meta_R_r0963,Facilitated diffusion,Transport,0.6782249860786942,Not significant,False
+meta_R_r2535,Major Facilitator(MFS) TCDB:2.A.1.44.1,Transport,0.09229168684848363,Not significant,False

@@ -1,0 +1,4 @@
+typing_method,total_genomes,assigned,unassigned,coverage_percent,unique_types
+mlst_st,3699,3470,229,93.80913760475804,303
+mlst_cc,3699,3133,566,84.698567180319,36
+spa_type,3699,3377,322,91.29494457961611,778

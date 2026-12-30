@@ -1,0 +1,4 @@
+dataset,total_accessions,overlap,missing,extra,exact_match
+PANAROO,3699,3699,0,0,True
+CHECKM2 QUALITY REPORT,3801,3699,0,102,False
+METADATA,134273,3699,0,130574,False

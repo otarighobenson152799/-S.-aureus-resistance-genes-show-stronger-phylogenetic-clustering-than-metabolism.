@@ -1,0 +1,7 @@
+tree,tips,unique_tips,matched,missing,extra,match_percent
+saureus_core_140genes_48core_optimized.treefile,3301,3301,3301,398,0,89.24
+saureus_core_140genes.treefile,3301,3301,3301,398,0,89.24
+veryfasttree_core414.nwk,3699,3699,3699,0,0,100.0
+veryfasttree_core414_boot.nwk,3699,3699,3699,0,0,100.0
+meca_tree.treefile,99,99,0,3699,99,0.0
+meca_tree.contree,99,99,0,3699,99,0.0

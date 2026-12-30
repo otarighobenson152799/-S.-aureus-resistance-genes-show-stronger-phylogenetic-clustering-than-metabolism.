@@ -1,0 +1,17 @@
+reaction,MecC_present,MecC_absent,MecC_prevalence,MecA_present,MecA_absent,MecA_prevalence,odds_ratio,p_value,p_adjusted,is_metabolic,reaction_name,direction,short_name
+meta_R_ECOAH37,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxy  6Z  dodedecenyl CoA ,MecC-enriched,"3-HAD (C12:1, 6Z)"
+meta_R_ECOAH36,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxy  5Z 8Z  tetradec dienyl CoA ,MecC-enriched,"3-HAD (C14:2, 5Z/8Z)"
+meta_R_ECOAH31,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxy  5Z  tetradecenyl CoA ,MecC-enriched,"3-HAD (C14:1, 5Z)"
+meta_R_ECOAH28,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxy  5Z  dodedecenyl CoA ,MecC-enriched,"3-HAD (C12:1, 5Z)"
+meta_R_ECOAH27,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxy  7Z  tetradecenyl CoA ,MecC-enriched,"3-HAD (C14:1, 7Z)"
+meta_R_ECOAH23,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxy 6 acetylthiohexanoyl CoA ,MecC-enriched,3-HAD (C6-acetyl)
+meta_R_ECOAH15,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxynonanoyl CoA ,MecC-enriched,3-HAD (C9)
+meta_R_ECOAH14,9,0,1.0,15,1675,0.008875739644970414,inf,4.108499808631869e-18,4.907374771421399e-16,True,3 hydroxyacyl CoA dehydratase  3 hydroxyheptanoyl CoA ,MecC-enriched,3-HAD (C7)
+meta_R_LALDO3,0,9,0.0,1583,107,0.9366863905325444,0.0,2.3955226221772852e-11,1.4856847031772585e-09,True,L-Lactaldehyde:NADP+ 1-oxidoreductase,MecA-enriched,L-Lactaldehyde oxidoreductase
+meta_R_RHACOAR80,0,9,0.0,1463,227,0.8656804733727811,0.0,1.6851050723059494e-08,9.534147119625767e-07,True, 3R  3 Hydroxyacyl CoANADP oxidoreductase,MecA-enriched,3-HAD oxidoreductase
+meta_R_ECOAH3,0,9,0.0,1457,233,0.8621301775147929,0.0,2.1205073834264257e-08,1.179075226129349e-06,True,3-hydroxyacyl-CoA dehydratase (3-hydroxyoctanoyl-CoA),MecA-enriched,3-HAD (C8)
+meta_R_ECOAH6,2,7,0.2222222222222222,1487,203,0.8798816568047337,0.03900470746469401,1.1633458363570642e-05,0.000551733870919343,True,3-hydroxyacyl-CoA dehydratase (3-hydroxytetradecanoyl-CoA),MecA-enriched,3-HAD (C14)
+meta_R_CTECOAI6,2,7,0.2222222222222222,1485,205,0.878698224852071,0.039442039442039445,1.2414825767063193e-05,0.0005802581608518666,True,3-cis-2-trans-enoyl-CoA isomerase,MecA-enriched,Enoyl-CoA isomerase
+meta_R_ACACT6r_1,2,7,0.2222222222222222,1483,207,0.8775147928994083,0.03988055100664676,1.324014697402349e-05,0.0005930482498781355,True,Acetyl CoA C acyltransferase  dodecanoyl CoA ,MecA-enriched,ACAT (C12)
+meta_R_ECOAH5_1,2,7,0.2222222222222222,1483,207,0.8775147928994083,0.03988055100664676,1.324014697402349e-05,0.0005930482498781355,True,3 hydroxyacyl CoA dehydratase  3 hydroxydodecanoyl CoA ,MecA-enriched,3-HAD (C12)
+meta_R_ACOAD5_1,2,7,0.2222222222222222,1483,207,0.8775147928994083,0.03988055100664676,1.324014697402349e-05,0.0005930482498781355,True,Acyl CoA dehydrogenase  dodecanoyl CoA ,MecA-enriched,ACAD (C12)

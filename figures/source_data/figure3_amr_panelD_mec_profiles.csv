@@ -1,0 +1,5 @@
+profile,genomes,percent,display
+None detected,2000,54.068667207353336,Neither detected
+mecA,1689,45.6609894566099,mecA-only
+mecC,9,0.24330900243309003,mecC-only
+mecA+mecC2,1,0.027034333603676672,mecA+mecC2

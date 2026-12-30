@@ -1,0 +1,3 @@
+test,variable,MRSA_median,MSSA_median,p_two_sided,note
+Mann-Whitney U,n_reactions,1626.0,1621.0,0.0034491232326630617,unadjusted; lineage-confounded
+Mann-Whitney U,predicted growth (glucose),7.643911597834767,7.570575526202211,1.8429040587698537e-12,unadjusted; lineage-confounded

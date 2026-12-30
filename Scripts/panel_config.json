@@ -1,0 +1,572 @@
+{
+  "panels": {
+    "Figure 1A_Study design and genomic data integration": {
+      "output": "Figure 1A_Study design and genomic data integration.png",
+      "masters": [
+        "Figure1/68_generate_figure1_refined.py"
+      ],
+      "crop_source": "figures/main/Figure1_mechanistic_architecture.png",
+      "crop": [
+        0,
+        0.045,
+        1,
+        0.512
+      ]
+    },
+    "Figure 1B_Integrated mechanistic model of MRSA\u2013MSSA metabolic divergence (hypothesis)": {
+      "output": "Figure 1B_Integrated mechanistic model of MRSA\u2013MSSA metabolic divergence (hypothesis).png",
+      "masters": [
+        "Figure1/68_generate_figure1_refined.py"
+      ],
+      "crop_source": "figures/main/Figure1_mechanistic_architecture.png",
+      "crop": [
+        0,
+        0.515,
+        1,
+        0.995
+      ]
+    },
+    "Figure 2A_Reaction divergence after CC adjustment": {
+      "output": "Figure 2A_Reaction divergence after CC adjustment.png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2A_reaction_divergence.png"
+    },
+    "Figure 2B_Functional classes of CC-adjusted reactions": {
+      "output": "Figure 2B_Functional classes of CC-adjusted reactions.png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2B_functional_classes.png"
+    },
+    "Figure 2B1_Functional class counts": {
+      "output": "Figure 2B1_Functional class counts.png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2B1_functional_class_counts.png"
+    },
+    "Figure 2B2_Proportion significant (tested background)": {
+      "output": "Figure 2B2_Proportion significant (tested background).png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2B2_functional_class_enrichment.png"
+    },
+    "Figure 2C_Within-CC MRSA\u2013MSSA differences": {
+      "output": "Figure 2C_Within-CC MRSA\u2013MSSA differences.png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2C_within_CC.png"
+    },
+    "Figure 2D_Reaction repertoire size": {
+      "output": "Figure 2D_Reaction repertoire size.png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2D_repertoire_size.png"
+    },
+    "Figure 2E_Predicted growth capacity (in silico)": {
+      "output": "Figure 2E_Predicted growth capacity (in silico).png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2E_predicted_growth.png"
+    },
+    "Figure 2F_Lineage adjustment reshapes the reaction signal": {
+      "output": "Figure 2F_Lineage adjustment reshapes the reaction signal.png",
+      "masters": [
+        "Figure2/35_generate_figure2_v3.py",
+        "Figure2/36_export_figure2_panels.py"
+      ],
+      "source": "figures/main/figure_2/labeled/Figure2F_lineage_flow.png"
+    },
+    "Figure 3A_Acquired AMR determinant prevalence in MRSA and MSSA": {
+      "output": "Figure 3A_Acquired AMR determinant prevalence in MRSA and MSSA.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3A_acquired_AMR.png"
+    },
+    "Figure 3B_AMR-associated gene prevalence by antimicrobial class": {
+      "output": "Figure 3B_AMR-associated gene prevalence by antimicrobial class.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3B_class_annotations.png"
+    },
+    "Figure 3C_SCCmec type distribution across major clonal complexes": {
+      "output": "Figure 3C_SCCmec type distribution across major clonal complexes.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3C_sccmec_cc.png"
+    },
+    "Figure 3D_AMR profiles and SCCmec composition": {
+      "output": "Figure 3D_AMR profiles and SCCmec composition.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3D_AMR_profiles_SCCmec.png"
+    },
+    "Figure 3D1_Profile size": {
+      "output": "Figure 3D1_Profile size.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3D1_profile_size.png"
+    },
+    "Figure 3D2_MRSA\u2013MSSA": {
+      "output": "Figure 3D2_MRSA\u2013MSSA.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3D2_MRSA_MSSA.png"
+    },
+    "Figure 3D3_AMR genes": {
+      "output": "Figure 3D3_AMR genes.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3D3_AMR_genes.png"
+    },
+    "Figure 3D4_SCCmec composition": {
+      "output": "Figure 3D4_SCCmec composition.png",
+      "masters": [
+        "Figure3/51_generate_figure3_v5.py",
+        "Figure3/53_export_figure3_panels.py"
+      ],
+      "source": "figures/main/figure_3/labeled/Figure3D4_SCCmec_composition.png"
+    },
+    "Figure 4A_Phylogenetic signal of AMR genes": {
+      "output": "Figure 4A_Phylogenetic signal of AMR genes.png",
+      "masters": [
+        "Figure4/62_generate_figure4_main.py"
+      ],
+      "crop_source": "figures/main/Figure4_phylogenetic_structure.png",
+      "crop": [
+        0,
+        0.04,
+        0.49,
+        0.43
+      ]
+    },
+    "Figure 4B_Phylogenetic signal of differential metabolic reactions": {
+      "output": "Figure 4B_Phylogenetic signal of differential metabolic reactions.png",
+      "masters": [
+        "Figure4/62_generate_figure4_main.py"
+      ],
+      "crop_source": "figures/main/Figure4_phylogenetic_structure.png",
+      "crop": [
+        0.49,
+        0.04,
+        1,
+        0.43
+      ]
+    },
+    "Figure 4C_Core-genome phylogeny annotated with selected traits (n = 3,699 genomes)": {
+      "output": "Figure 4C_Core-genome phylogeny annotated with selected traits (n = 3,699 genomes).png",
+      "masters": [
+        "Figure4/66_generate_figure4_panelC_circular.py"
+      ],
+      "source": "figures/main/Figure4C_phylogeny.png"
+    },
+    "Figure 5A_Clonal-complex distribution": {
+      "output": "Figure 5A_Clonal-complex distribution.png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0,
+        0.04,
+        0.49,
+        0.245
+      ]
+    },
+    "Figure 5B_MLST sequence-type distribution": {
+      "output": "Figure 5B_MLST sequence-type distribution.png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0.49,
+        0.04,
+        1,
+        0.245
+      ]
+    },
+    "Figure 5C_spa-type distribution": {
+      "output": "Figure 5C_spa-type distribution.png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0,
+        0.25,
+        0.49,
+        0.5
+      ]
+    },
+    "Figure 5D_Population-typing coverage (n=3,699)": {
+      "output": "Figure 5D_Population-typing coverage (n=3,699).png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0.49,
+        0.25,
+        1,
+        0.5
+      ]
+    },
+    "Figure 5E_Study-collection geography (n=3,369 with country)": {
+      "output": "Figure 5E_Study-collection geography (n=3,369 with country).png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0,
+        0.51,
+        0.49,
+        0.72
+      ]
+    },
+    "Figure 5F_Top 15 countries": {
+      "output": "Figure 5F_Top 15 countries.png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0.49,
+        0.51,
+        1,
+        0.72
+      ]
+    },
+    "Figure 5G_Annual collection by host (n=3,321 with year)": {
+      "output": "Figure 5G_Annual collection by host (n=3,321 with year).png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0,
+        0.74,
+        0.49,
+        0.965
+      ]
+    },
+    "Figure 5H_Host distribution (n=3,699)": {
+      "output": "Figure 5H_Host distribution (n=3,699).png",
+      "masters": [
+        "Figure5/57_generate_figure5_population_geography.py"
+      ],
+      "crop_source": "figures/main/Figure5_population_geography.png",
+      "crop": [
+        0.49,
+        0.74,
+        1,
+        0.965
+      ]
+    },
+    "Figure S1A_Genome size": {
+      "output": "Figure S1A_Genome size.png",
+      "masters": [
+        "Supplementary/03_generate_figure1.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS1_genome_quality.png",
+      "crop": [
+        0.0,
+        0.055,
+        0.34,
+        0.515
+      ]
+    },
+    "Figure S1B_GC content": {
+      "output": "Figure S1B_GC content.png",
+      "masters": [
+        "Supplementary/03_generate_figure1.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS1_genome_quality.png",
+      "crop": [
+        0.33,
+        0.055,
+        0.67,
+        0.515
+      ]
+    },
+    "Figure S1C_Assembly continuity": {
+      "output": "Figure S1C_Assembly continuity.png",
+      "masters": [
+        "Supplementary/03_generate_figure1.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS1_genome_quality.png",
+      "crop": [
+        0.66,
+        0.055,
+        1.0,
+        0.515
+      ]
+    },
+    "Figure S1D_Genome completeness": {
+      "output": "Figure S1D_Genome completeness.png",
+      "masters": [
+        "Supplementary/03_generate_figure1.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS1_genome_quality.png",
+      "crop": [
+        0.0,
+        0.515,
+        0.34,
+        1.0
+      ]
+    },
+    "Figure S1E_Genome contamination": {
+      "output": "Figure S1E_Genome contamination.png",
+      "masters": [
+        "Supplementary/03_generate_figure1.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS1_genome_quality.png",
+      "crop": [
+        0.33,
+        0.515,
+        0.67,
+        1.0
+      ]
+    },
+    "Figure S1F_Geographic distribution": {
+      "output": "Figure S1F_Geographic distribution.png",
+      "masters": [
+        "Supplementary/03_generate_figure1.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS1_genome_quality.png",
+      "crop": [
+        0.61,
+        0.515,
+        1.0,
+        1.0
+      ]
+    },
+    "Figure S2A_Unadjusted reaction divergence": {
+      "output": "Figure S2A_Unadjusted reaction divergence.png",
+      "masters": [
+        "Figure2/31_generate_figure2_supplements.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS2_unadjusted_metabolic_divergence.png",
+      "crop": [
+        0.0,
+        0.055,
+        1.0,
+        0.48
+      ]
+    },
+    "Figure S2B_Top 10 MRSA- and 10 MSSA-enriched reactions (unadjusted)": {
+      "output": "Figure S2B_Top 10 MRSA- and 10 MSSA-enriched reactions (unadjusted).png",
+      "masters": [
+        "Figure2/31_generate_figure2_supplements.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS2_unadjusted_metabolic_divergence.png",
+      "crop": [
+        0.0,
+        0.48,
+        1.0,
+        1.0
+      ]
+    },
+    "Figure S3A_SCCmec type by mec determinant": {
+      "output": "Figure S3A_SCCmec type by mec determinant.png",
+      "masters": [
+        "Figure3/45_generate_figure3_supplements_v3.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS3_sccmec_profiles_distribution.png",
+      "crop": [
+        0.0,
+        0.06,
+        0.52,
+        0.94
+      ]
+    },
+    "Figure S3B_SCCmec type distribution": {
+      "output": "Figure S3B_SCCmec type distribution.png",
+      "masters": [
+        "Figure3/45_generate_figure3_supplements_v3.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS3_sccmec_profiles_distribution.png",
+      "crop": [
+        0.51,
+        0.06,
+        1.0,
+        0.94
+      ]
+    },
+    "Figure S4A_mecC local gene context": {
+      "output": "Figure S4A_mecC local gene context.png",
+      "masters": [
+        "Supplementary/69_generate_figureS4_mecc_architecture.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS4_mecc_architecture.png",
+      "crop": [
+        0.0,
+        0.04,
+        1.0,
+        0.51
+      ]
+    },
+    "Figure S4B_SCCmec XI gene profile": {
+      "output": "Figure S4B_SCCmec XI gene profile.png",
+      "masters": [
+        "Supplementary/69_generate_figureS4_mecc_architecture.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS4_mecc_architecture.png",
+      "crop": [
+        0.0,
+        0.5,
+        0.48,
+        0.93
+      ]
+    },
+    "Figure S4C_MecC protein length": {
+      "output": "Figure S4C_MecC protein length.png",
+      "masters": [
+        "Supplementary/69_generate_figureS4_mecc_architecture.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS4_mecc_architecture.png",
+      "crop": [
+        0.51,
+        0.5,
+        1.0,
+        0.93
+      ]
+    },
+    "Figure S5A_Support distribution": {
+      "output": "Figure S5A_Support distribution.png",
+      "masters": [
+        "Supplementary/70_generate_figureS5_tree_support.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS5_core_tree_support.png",
+      "crop": [
+        0.0,
+        0.045,
+        0.49,
+        0.49
+      ]
+    },
+    "Figure S5B_Support by clade size": {
+      "output": "Figure S5B_Support by clade size.png",
+      "masters": [
+        "Supplementary/70_generate_figureS5_tree_support.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS5_core_tree_support.png",
+      "crop": [
+        0.5,
+        0.045,
+        1.0,
+        0.49
+      ]
+    },
+    "Figure S5C_Support threshold": {
+      "output": "Figure S5C_Support threshold.png",
+      "masters": [
+        "Supplementary/70_generate_figureS5_tree_support.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS5_core_tree_support.png",
+      "crop": [
+        0.0,
+        0.49,
+        0.49,
+        0.94
+      ]
+    },
+    "Figure S5D_Cumulative support": {
+      "output": "Figure S5D_Cumulative support.png",
+      "masters": [
+        "Supplementary/70_generate_figureS5_tree_support.py"
+      ],
+      "crop_source": "figures/supplementary/FigureS5_core_tree_support.png",
+      "crop": [
+        0.5,
+        0.49,
+        1.0,
+        0.94
+      ]
+    }
+  },
+  "supplementary": {
+    "Figure S1_Genome collection and quality assessment of 3,699 S. aureus genomes.png": {
+      "output": "Figure S1_Genome collection and quality assessment of 3,699 S. aureus genomes.png",
+      "masters": [
+        "Supplementary/03_generate_figure1.py"
+      ],
+      "source": "figures/supplementary/FigureS1_genome_quality.png"
+    },
+    "Figure S2_Unadjusted reaction divergence and top reaction differences.png": {
+      "output": "Figure S2_Unadjusted reaction divergence and top reaction differences.png",
+      "masters": [
+        "Figure2/31_generate_figure2_supplements.py"
+      ],
+      "source": "figures/supplementary/FigureS2_unadjusted_metabolic_divergence.png"
+    },
+    "Figure S3_SCCmec determinant profiles and SCCmec type distribution.png": {
+      "output": "Figure S3_SCCmec determinant profiles and SCCmec type distribution.png",
+      "masters": [
+        "Figure3/45_generate_figure3_supplements_v3.py"
+      ],
+      "source": "figures/supplementary/FigureS3_sccmec_profiles_distribution.png"
+    },
+    "Figure S4_mecC genomic architecture and SCCmec XI association in nine mecC-only genomes.png": {
+      "output": "Figure S4_mecC genomic architecture and SCCmec XI association in nine mecC-only genomes.png",
+      "masters": [
+        "Supplementary/69_generate_figureS4_mecc_architecture.py"
+      ],
+      "source": "figures/supplementary/FigureS4_mecc_architecture.png"
+    },
+    "Figure S5_Support summary for the 3,699-tip core-genome tree.png": {
+      "output": "Figure S5_Support summary for the 3,699-tip core-genome tree.png",
+      "masters": [
+        "Supplementary/70_generate_figureS5_tree_support.py"
+      ],
+      "source": "figures/supplementary/FigureS5_core_tree_support.png"
+    }
+  },
+  "tables": {
+    "Table S1_ST-stratified metabolic sensitivity analysis": {
+      "master": "Tables/71_build_st_sensitivity_table.py",
+      "outputs": [
+        [
+          "figures/supplementary_tables/Supplementary_Table_S1_ST_sensitivity.xlsx",
+          "Table S1_ST-stratified metabolic sensitivity analysis.xlsx"
+        ],
+        [
+          "figures/supplementary_tables/Supplementary_Table_S1_ST_sensitivity_significant.csv",
+          "Table S1_ST-stratified metabolic sensitivity analysis_significant.csv"
+        ],
+        [
+          "figures/supplementary_tables/Supplementary_Table_S1_ST_sensitivity_full.csv",
+          "Table S1_ST-stratified metabolic sensitivity analysis_full.csv"
+        ]
+      ]
+    }
+  }
+}

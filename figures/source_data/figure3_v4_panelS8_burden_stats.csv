@@ -1,0 +1,2 @@
+MRSA_median,MSSA_median,median_diff,median_ci_low,median_ci_high,MRSA_mean,MSSA_mean,mean_diff,mean_ci_low,mean_ci_high,CC_adjusted_MRSA_minus_MSSA,CC_adjusted_ci_low,CC_adjusted_ci_high,CC_adjusted_p
+6.0,2.0,4.0,4.0,4.0,5.833438885370487,1.796010296010296,4.037428589360191,3.859831142749854,4.215026035970528,3.5372689553617414,3.329362248532358,3.7451756621911247,1.0011743705519594e-208

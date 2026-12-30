@@ -1,0 +1,4 @@
+variable,label,MRSA_n,MSSA_n,MRSA_median,MSSA_median,MRSA_mean,MSSA_mean,mannwhitney_p,note
+n_reactions,Reactions per model,1699,2000,1626.0,1621.0,1588.606827545615,1607.2675,0.0034491232326630617,unadjusted; lineage-confounded
+growth,Predicted growth (glucose),1699,2000,7.643911597834767,7.570575526202211,8.227711908309944,7.91968974658797,1.8429040587698537e-12,unadjusted; lineage-confounded
+growth_lactate,Predicted growth (lactate),1699,2000,6.638402616446787,6.583266670066611,7.185001647810822,6.888995240316936,6.186712649425942e-10,unadjusted; lineage-confounded

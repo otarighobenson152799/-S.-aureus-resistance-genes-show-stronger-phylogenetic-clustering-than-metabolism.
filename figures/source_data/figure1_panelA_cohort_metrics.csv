@@ -1,0 +1,18 @@
+metric,value,note
+source_genomes,3807,SAURUS v0.2.2 complete genomes
+retrieved,3801,NCBI Datasets download; 6 unavailable
+annotated,3801,Bakta v1.12.2
+qc_passed,3699,"CheckM2 >=95% completeness, <=5% contamination"
+pangenome_clusters,13460,"Panaroo strict; 1,999 core clusters"
+core_genes_tree,414,"single-copy core genes in the 3,699-genome phylogeny"
+amr_genes,73,AMRFinderPlus presence/absence
+mecA_positive,1690,AMR matrix
+mecC_positive,9,all SCCmec XI(8E)
+carve_models,3699,CarveMe metabolic models
+nonpseudo_reactions,3225,after excluding biomass + 9 sink reactions
+filtered_metabolic_reactions,2410,"filtered true-metabolic subset shown; tests and BH across 3,225 non-pseudo reactions"
+mlst_assigned,3470,303 unique STs
+cc_assigned,3133,36 unique CCs
+spa_assigned,3377,778 unique spa types
+mrsa_determinant_defined,1699,mecA+ or mecC+
+mssa_determinant_defined,2000,neither mecA nor mecC
