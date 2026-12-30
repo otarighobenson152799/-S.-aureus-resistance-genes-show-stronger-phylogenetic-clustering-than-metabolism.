@@ -33,4 +33,4 @@ python "Scripts/panels/Figure 2A_Reaction divergence after CC adjustment.py"
 
 ## Citation
 
-Otarigho, B. (2026). *Comparative genomics, resistome, and genome-scale metabolic modeling of 3,699 Staphylococcus aureus genomes* (v1.0.0). Zenodo. https://doi.org
+Otarigho, B. (2026). *Comparative genomics, resistome, and genome-scale metabolic modeling of 3,699 Staphylococcus aureus genomes* (v1.0.2). Zenodo. https://doi.org
